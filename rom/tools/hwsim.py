@@ -11,7 +11,7 @@ class Mapper:
     def __init__(self, prg, chr_, model="hw"):
         self.prg, self.chr, self.model = prg, chr_, model
         self.flags = set(model.split(",")) - {"hw"}      # fault injection: emulator-style deviations from the chip
-        self.ctrl = 0x20                       # F-003: behaves as 1 KB layout with zero banks
+        self.ctrl = 0xEF                       # F-003: 1 KB layout with zero banks; F-096: index F, P = 1 at power-on (C = 1 not observable)
         self.reg = {i: 0 for i in (0, 1, 2, 3, 4, 5, 8, 9)}
         self.reg.update({6: 0x1F, 7: 0x1F, 15: 0x1F})   # F-002
         self.mirror = 0                        # F-004 vertical
@@ -20,6 +20,7 @@ class Mapper:
         self.cpu_mode = False
         self.irq_line = True                   # F-001 asserted at power-on, released by $E000
         self.next_exp = None
+        self.read_at = None                    # CPU mode: cycle of the reload clock after an expiry (F-091)
         self.period = 0
         self.pending_ctrl = None
         self.c001_cyc, self.first_pending = None, False
@@ -32,12 +33,32 @@ class Mapper:
         if "hdrmirror" in self.flags: self.mirror = 1        # D3: mirroring taken from the (horizontal) header
 
     def tick(self, cyc):
-        while self.cpu_mode and self.next_exp is not None and self.next_exp <= cyc:
-            if self.enabled:
-                self.irq_line = True
-            elif "lost" in self.flags: self.held = True              # fault: an expiry while disabled is kept
-            self.first_pending = False
-            self.next_exp += self.period
+        """CPU-cycle mode events up to cycle `cyc`: expiries, and the counter's reload clock 3 cycles after an expiry (F-091: the latch for the next interval is read there).
+        A latch of 0 gives no further expiry until a reload finds a nonzero latch, every 4 cycles (F-093, F-094). Fault flags: `latchatexp` reads the latch at the expiry (the old rule),
+        `l0repeat` repeats the interval 4(0+1) for latch 0 (emulator-style)."""
+        while self.cpu_mode:
+            e, r = self.next_exp, self.read_at
+            ev = min([x for x in (e, r) if x is not None], default=None)
+            if ev is None or ev > cyc: break
+            if r is not None and r == ev:
+                lat = self.latch
+                if lat == 0 and "l0repeat" not in self.flags:
+                    self.next_exp, self.read_at = None, r + 4
+                else:
+                    self.next_exp, self.read_at = r + 4 * lat + 1, None
+                    if lat == 0: self.next_exp = r + 1
+            else:
+                if self.enabled:
+                    self.irq_line = True
+                elif "lost" in self.flags: self.held = True              # fault: an expiry while disabled is kept
+                self.first_pending = False
+                if "latchatexp" in self.flags:
+                    self.read_at = None
+                    self.next_exp = e + 4 * (self.latch + 1)
+                    if self.latch == 0 and "l0repeat" not in self.flags: self.next_exp = None
+                else:
+                    self.read_at = e + 3
+                    self.next_exp = None
 
     def a12_set(self, lvl, cyc):
         """PPU A12 changes. A rise counts if A12 was low for >= 16 cycles (F-022, F-051); see edge()."""
@@ -127,6 +148,7 @@ class Mapper:
                 if not ("c001keep" in self.flags and self.next_exp is not None):     # fault: $C001 does not restart the counter
                     self.next_exp = cyc + self.period + 2 - (4 if early else 0) if self.cpu_mode else None   # F-018, F-087
                 self.c001_cyc, self.first_pending = cyc, True
+                self.read_at = None
                 if not self.cpu_mode:
                     self.reload, self.counter, self.latch_c = True, 0, self.latch
                     full = self.a12 == 0 and cyc - self.a12_since >= 15
@@ -157,6 +179,7 @@ class RefMapper:
         self.prg, self.chr = prg, chr_
         self.flags = set()
         self.level, self.done = 0, 0
+        self.rec_w, self.rec_a = [], []            # recorded mapper input events for tools/netlist_replay.py: writes (cycle, addr, data), A12 level changes (cycle, level)
 
     def advance(self, to):
         if to > self.done:
@@ -170,10 +193,12 @@ class RefMapper:
 
     def write(self, a, v, cyc):
         self.advance(cyc)
+        self.rec_w.append((cyc, a, v))
         self.m.write(a, v)
 
     def a12_set(self, lvl, cyc):
         self.advance(cyc + 1)
+        if lvl != self.level: self.rec_a.append((cyc, lvl))
         self.level = lvl
 
     def prg_read(self, a):
@@ -478,12 +503,15 @@ class NES:
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("rom"); ap.add_argument("--model", default="hw")
-    ap.add_argument("--max-cycles", type=int, default=80_000_000); ap.add_argument("--quiet", action="store_true")
+    ap.add_argument("--max-cycles", type=int, default=80_000_000); ap.add_argument("--quiet", action="store_true"); ap.add_argument("--record", help="with --model ref: write the mapper input events (writes, A12 changes, cycle count) to this JSON file")
     o = ap.parse_args()
     nes = NES(open(o.rom, "rb").read(), o.model)
     while nes.cyc < o.max_cycles and not (nes.ram[0x301:0x304] == b"\xde\xb0\x61" and nes.ram[0x300] != 0x80):
         nes.step()
     status = nes.ram[0x300]
+    if o.record and hasattr(nes.map, "rec_w"):
+        import json
+        json.dump({"rom": o.rom, "cycles": nes.cyc, "writes": nes.map.rec_w, "a12": nes.map.rec_a}, open(o.record, "w"))
     if nes.ram[0x300] == 0x80:
         print("TIMEOUT: ROM never reached the results screen; status $%02X pc $%04X" % (status, nes.pc)); return 2
     text = bytes(nes.ram[0x304:0x800]).split(b"\0")[0].decode()

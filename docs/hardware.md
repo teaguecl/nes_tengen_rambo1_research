@@ -28,7 +28,7 @@ Pin numbers for the NES edge connector follow NESdev numbering. (The Tengen silk
 | 19 | Pin 19 (input; tied to GND on the board) | 39 | PRG A17 (out) |
 | 20 | GND | 40 | +5 V |
 
-Pin 19 is an input that is tied to GND on the original board; when it is high every register write stores `$0B` (F-046, F-047, `functional_description.md` section 7).
+Pin 19 is an input that is tied to GND on the original board; when it is high the chip drives D0-D7 with `$0B` itself, so every register write stores `$0B` (F-099, F-046, F-047, `functional_description.md` section 7).
 Pins 15-18 are the integrated CIC (lockout); nothing about them has been measured.
 
 ## Observations from the original board

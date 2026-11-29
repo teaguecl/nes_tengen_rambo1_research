@@ -8,7 +8,7 @@ probe edge cases (IRQ timing, A12 filtering, power-on state, pin 19, PRG /CE beh
 ## Hardware chain
 Mega 2560 -> Mega adapter board -> 40-wire ribbon -> J2 on the cart/jig board -> RAMBO-1 (U1).
 - The Mega powers the cart through J2 pin 1 (+5 V). There is no software power switch on the Mega
-  adapter, so power-on experiments need a manual unplug or the later RP2350 adapter.
+  adapter, so power-on experiments on the Mega need a manual unplug; the RP2350 adapter has a cart power switch (`power`, `cold`).
 - All 17 RAMBO inputs pass through 220 ohm series resistors on the cart. 9 control/PPU inputs have
   10k pull-ups; CPU D0-D7 have 1k pull-ups (R8, copied from the original Tengen board).
   Driving a data line low sinks about 5 mA: fine for the Mega, but V_OL reads slightly above 0 V.
@@ -21,8 +21,8 @@ Mega 2560 -> Mega adapter board -> 40-wire ribbon -> J2 on the cart/jig board ->
 - Flash chips U2/U3 are removed in jig mode, so nothing else drives CPU D0-D7.
 - SW1C (RAMBO pin 19 to GND) normally ON. SW1A/SW1B (flash write enable) OFF.
 - Optional RAMBO pin 19 control: flying lead from Mega D2 (PE4) through 1 kohm to the pin 19 net (SW1 contact 3A),
-  SW1C OFF while it is fitted. Firmware command `p19 0|1|z`; defined in pins.h. Pin 19 is an input; when high every
-  register write stores the constant 0B regardless of data (docs/findings.md F-046). A released pin (`z`) keeps its last level
+  SW1C OFF while it is fitted. Firmware command `p19 0|1|z`; defined in pins.h. Pin 19 is an input; when high the chip itself drives D0-D7 with 0B, so every
+  register write stores 0B regardless of data (F-046, F-099): keep it high only briefly (the Mega would fight the chip), `dz` reads the bus with the Mega released. A released pin (`z`) keeps its last level
   (F-047), so use `p19 0` for the low state. Leave it driven low (`p19 0`) when not experimenting with it.
 - Configure every Mega pin to a defined state at the very start of setup(); the cart pull-ups hold
   the RAMBO inputs idle (M2, R/W, /ROMSEL high) until then.
@@ -43,8 +43,14 @@ Mega 2560 -> Mega adapter board -> 40-wire ribbon -> J2 on the cart/jig board ->
 - Keep a small command interpreter: write register, read outputs, clock M2 N times, pulse A12 N times,
   dump state. Experiments should be scripts of these commands, with results logged as text/CSV.
 - Treat NESdev mapper 64 docs as hypotheses to verify, not facts.
+- Experiments for "takes effect at the next X" rules sweep the write time across X in one-cycle steps and carry a written prediction (tools/gen_boundary_sweeps.py,
+  docs/inferred_rules.md). Before changing the model run `python3 -I tools/netlist/regress.py` (needs iverilog) and rom/tools/run_checks.sh.
+- Tag provenance: [V]/[C] measured, [I] inferred, [S] die schematic only. A schematic reading never becomes [V].
 
-## Later: RP2350 adapter
-Plan: docs/rp2350_adapter_plan.md (not built yet).
-Same J2 pinout via level shifters, Olimex RP2350-PICO2-BB48 (still being sourced).
-Firmware rule there: enable cart power (GPIO4) before enabling drivers (GPIO15), disable drivers first.
+## RP2350 adapter (built; bring-up passed 2026-11-02)
+Plan and progress: docs/rp2350_adapter_plan.md (section 13); bring-up: docs/rp2350_bringup.md; firmware and scripts: firmware/rp2350_jig/.
+Same J2 pinout via 74HCT541 drivers and 74LVC541A readers, Olimex RP2350-PICO2-BB48. A PIO engine places bus edges at 6.7 ns steps
+(F-078 to F-090). It can only read the chip's outputs, not the CPU data bus D0-D7 (the data path is driver-only), so experiments that
+need to read D0-D7 (e.g. experiments/58) run on the Mega. Experiments are Python scripts (firmware/rp2350_jig/tools/), not the Mega's
+`experiments/*.txt` command files.
+Firmware rule: enable cart power (GPIO4) before enabling drivers (GPIO15), disable drivers first.

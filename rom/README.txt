@@ -17,10 +17,10 @@ Contents
   Output of the tests
   Failure codes and INFO lines
   Test ROMs
-    g1_power_on   power-on state                 (5 tests)
+    g1_power_on   power-on state                 (6 tests)
     g2_banking    banking and register decode    (14 tests)
     g3_bus        bus behavior                   (7 tests)
-    g4_cpu_irq    CPU-cycle IRQ                  (13 tests)
+    g4_cpu_irq    CPU-cycle IRQ                  (15 tests)
     g5_a12_irq    A12-mode (scanline) IRQ        (12 tests)
     g6_raster     rendering and raster splits    (11 tests)
   Emulator notes
@@ -141,8 +141,14 @@ interrupt first, so that only the mapper can pull /IRQ.
    write to $C000, the first interrupt must arrive after about 1026 cycles
    (latch $FF); the ROM times it with a 13-cycle loop and accepts 936 to 1118
    cycles. Code 2: GOT = loop passes counted (0 = no interrupt), EXP = 79.
+ 6 $8001 FIRST WRITES RF       The control register powers up as index F with P = 1 (F-096):
+   $8001 = 5 with NO earlier $8000 write must change the $8000 window to
+   bank 5, leave $C000 at $1F and CHR bank 0 unchanged. Last test (it changes
+   RF). Code 2: GOT = byte at $8000 (EXP 5; $1F means a chip that wrote R0
+   instead). Code 3: $C000 window not $1F. Code 4: CHR window 0 not bank 0.
+   Added 2026-11-15; the first five tests were run on the console in 2026-11.
 
-Real hardware, after power-up: 5 of 5 pass. After a reset, test 1 fails
+Real hardware, after power-up: tests 1 to 5 passed on the console (2026-11-01); test 6 passed on the RP2350 adapter's cold starts (F-096) and on the console (REV 2, cold power-on, 2026-11-29, all 6 pass). G4 REV 2 (tests 14 and 15) all 15 pass on the console, 2026-11-29. After a reset, test 1 fails
 (CODE 02 GOT 00 EXP 01), which is the expected consequence of the reset button
 not resetting the chip, not a fault.
 
@@ -319,10 +325,30 @@ delay routine that takes exactly 32q+11 cycles.
    or B (2). An emulator that restarts the CPU counter the same way whatever
    the A12 filter holds fails with GOT = 0.
 
-Real hardware: 13 of 13 pass (tests 11 and 12 were added later, findings
-F-071 and F-072, and passed on the console on 2026-11-01). Test 13 (F-087)
-passes on the hardware model and the reference model and on the console
-(13 of 13, 2026-11-02).
+14 LATCH 0: ONE EXPIRY       Latch 0 in CPU mode gives ONE interrupt per $C001 and then none
+   (F-093). L = 0, enabled; a handler acknowledges, re-enables and counts every
+   interrupt (it stops re-enabling after 8, so a chip that repeats every 4
+   cycles cannot starve the program); 400 cycles of NOPs. The chip: exactly 1.
+   Control: L = 8 repeats (period 36, longer than the handler), at least 5.
+   Code 2: GOT = count with L = 0 (expected 1; 8 = it repeats; 0 = none).
+   Code 3: control GOT < 5. Chip behaviour measured on the jig (run 64).
+15 LATCH READ AT EXPIRY+3     The latch for the next interval is read 3 cycles after an
+   expiry (F-091, F-092). L = 9, interrupt disabled at the chip, so the first
+   expiry (cycle 42 after $C001) is lost; $C000 := 1 is written in cycle W =
+   44, 45, 46 or 47, then $E001 4 cycles later, then a sled. W <= 45: the new
+   latch is used, the next expiry is at 50 and the interrupt comes within
+   the first NOPs. W >= 46: the old latch 9, next expiry 82, the interrupt
+   about 15 NOPs in. A chip that reads the latch at the expiry would put the
+   boundary below 44. Code 2 to 5 = trial W = 44 to 47 wrong; GOT = NOP index
+   ($FF none), EXPECTED 0 (new latch) or 15 (old latch).
+
+Real hardware: tests 1 to 13 pass on the console (tests 11 and 12 were added later,
+findings F-071 and F-072, and passed on the console on 2026-11-01). Test 13
+(F-087) passes on the hardware model and the reference model and on the console
+(13 of 13, 2026-11-02). Tests 14 and 15 (2026-11-15) pass on the hardware model and the
+reference model and fail on the models with the matching fault (`l0repeat`, `latchatexp`);
+they are NOT yet run on a console (the behaviours were measured on the Mega jig, runs 61
+to 64).
 
 
 g5_a12_irq: A12-mode (scanline) IRQ
@@ -517,3 +543,14 @@ Files and further reading
 Revision
 --------
 2026-11-01  First release: six ROMs, all passing on a real RAMBO-1.
+
+Revision history
+----------------
+Every ROM prints "REV n" (with a date from REV 2 on) on the line under its title and the note, so a photo of the result screen identifies the build. The number is
+raised when the test set or an expectation changes, not for cosmetic changes. The MD5 sums are in the top-level README.
+
+  REV 1  2026-11-01/02 (no date printed)  The original six ROMs as run on the console: G1 5 tests, G2 14, G3 7, G4 13, G5 12, G6 11 (62 tests).
+  REV 2  2026-11-15  G1 gains test 6 `$8001 FIRST WRITES RF` (F-096). G4 gains test 14 `LATCH 0: ONE EXPIRY` (F-093) and test 15 `LATCH READ AT EXPIRY+3` (F-091, F-092);
+         G4's measuring code was trimmed (sleds and delay loops) to fit the fixed bank. G2, G3, G5 and G6 are unchanged in content: they stay REV 1, but their bytes changed
+         because the shared runner now prints the revision line. REV 2 of G1 and G4 has not yet run on a console.
+

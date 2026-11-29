@@ -23,7 +23,7 @@ Every claim in the documents carries an evidence marker.
 |---|---|
 | `docs/` | The documents above, pin maps (`j2_*.csv`), the cart netlist, the logic-analyser guide, the RP2350 adapter plan and bring-up notes |
 | `reference/` | `rambo1.py`, a small executable model of the chip (about 200 lines, every rule commented with its finding number), and its unit tests (`test_rambo1.py`) |
-| `rom/` | Six test ROMs (G1 to G6, 62 tests) in ca65 assembly. They print PASS or FAIL and run on a real NES. `rom/tools/hwsim.py` runs them on a software model of the chip, and `rom/tools/run_checks.sh` runs everything |
+| `rom/` | Six test ROMs (G1 to G6, 65 tests) in ca65 assembly. They print PASS or FAIL and run on a real NES. `rom/tools/hwsim.py` runs them on a software model of the chip, and `rom/tools/run_checks.sh` runs everything |
 | `firmware/rambo_jig/` | Arduino Mega 2560 firmware for the first jig |
 | `firmware/rp2350_jig/` | RP2350 adapter firmware (PIO engine) and the host tools for experiments E2 to E10 |
 | `hardware/` | KiCad projects, gerbers and BOMs for the jig board and the two adapters, with a README and the netlist generator |
@@ -58,7 +58,7 @@ Every claim in the documents carries an evidence marker.
 
 - Everything was measured on **one chip** in one NTSC console. Differences between chip revisions or PAL consoles are unknown.
 - Unresolved: the origin of the power-on /IRQ (F-034), the open-drain release time (F-080), the CIC, and pin 19's purpose beyond what F-046 and F-047 show.
-- All six test ROMs pass on the real cart (62 tests).
+- G1 test 6 and G4 tests 14 and 15 (added 2026-11-15) pass on the models and on the console (REV 2 builds, 2026-11-29, photos `docs/images/PXL_20261129_014714111.jpg` for G1 and `PXL_20261129_015105449.jpg` for G4); all 65 tests have now passed on the real cart.
 
 ## Building and running
 
@@ -75,14 +75,16 @@ Without Docker, install the same tools yourself (see the `Dockerfile`) and drop 
 The ready-made images are in `rom/build/` (the six `g*.nes` files).
   Expected MD5 of the six test ROMs (`rom/build/g*.nes`, 524,304 bytes each):
 
-  | Image | Tests | MD5 |
-  |---|---|---|
-  | `g1_power_on.nes` | Power-on state (after a power cycle only) | `1a89a4dbddda0af36ee58ceca1df30f4` |
-  | `g2_banking.nes` | PRG/CHR banking, K/P/C bits, R8/R9, mirroring | `760dfb3409ce149c3a1709a5ff7fed32` |
-  | `g3_bus.nes` | Register decode, /CE, bus conflicts, reads | `fb8c870fffdd3aa76c1b4d2a9c10f47f` |
-  | `g4_cpu_irq.nes` | CPU-cycle IRQ mode and its timing races | `789a5981e2c5eeb491ff50dc27364bac` |
-  | `g5_a12_irq.nes` | A12 (scanline) IRQ, filter, reload | `eef868d8110ecdc8c84e1b7ffd0370ba` |
-  | `g6_raster.nes` | IRQ in real rendering, raster splits | `43c3a9863ed705edf7af60c8efafefa6` |
+  | Image | Rev | Tests | MD5 |
+  |---|---|---|---|
+  | `g1_power_on.nes` | 2 (2026-11-15) | Power-on state (after a power cycle only) | `639b1f9c23c308f16ecf526218084b6e` |
+  | `g2_banking.nes` | 1 | PRG/CHR banking, K/P/C bits, R8/R9, mirroring | `dac2f62556a538ed3ac7711c00e1994c` |
+  | `g3_bus.nes` | 1 | Register decode, /CE, bus conflicts, reads | `da32644a6576916a27efb93fc179fa32` |
+  | `g4_cpu_irq.nes` | 2 (2026-11-15) | CPU-cycle IRQ mode and its timing races | `a0d1a17a9d60f26b6f629caefefb00b7` |
+  | `g5_a12_irq.nes` | 1 | A12 (scanline) IRQ, filter, reload | `d60a4c729fcdf72093827196c8319767` |
+  | `g6_raster.nes` | 1 | IRQ in real rendering, raster splits | `ad94ebbda90f12c8b31d8d55b7b16de5` |
+
+  Each ROM prints its revision ("REV n", with a date for REV 2) on the line under its title, so a photo of the screen identifies the build. The revision history (what changed in each) is in `rom/README.txt`. The MD5 of all six changed on 2026-11-15 because the shared runner now prints the revision line.
 
   Check with `./drun.sh "cd rom && md5sum build/g*.nes"`. A different cc65 version could change the bytes; the sums above were made with ca65 V2.18 - Ubuntu 2.19-1, which is what the image installs.
 - **Checks without hardware:** `./drun.sh rom/tools/run_checks.sh`

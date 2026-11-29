@@ -1,8 +1,8 @@
 # Tengen RAMBO-1 (337006): functional description
 
-**DRAFT 0.5, 2026-11-02.** This document explains how the chip works as a system. It is derived from
-`docs/findings.md` (F-001 to F-090), which is the reference for exact values
-and evidence; this document is the narrative: what blocks the chip contains, what each one does, and how a program sees them. Evidence markers are defined at the top of `docs/findings.md`: **[V]** verified on the jig, **[I]** inferred,
+**DRAFT 0.6, 2026-11-15.** This document explains how the chip works as a system. It is derived from
+`docs/findings.md` (F-001 to F-099), which is the reference for exact values
+and evidence; this document is the narrative: what blocks the chip contains, what each one does, and how a program sees them. Inferred or thinly measured rules are listed in `docs/inferred_rules.md`. Evidence markers are defined at the top of `docs/findings.md`: **[V]** verified on the jig, **[S]** read from the die schematic only (not measured; `docs/die_schematics.md`), **[I]** inferred,
 **[U]** unknown, **[C]** confirmed by a test ROM on a real NES (v0.2). All statements come from one chip, measured on the jig
 at whole-M2-cycle resolution (about 2 us per bus step, not the 280 ns half-cycle of a real NES) and then confirmed in a real
 console with six test ROMs (`rom/README.txt`); the CPU-cycle interrupt was measured there to 1-cycle resolution. Propagation delays in the console were then measured with a logic analyser to +-5 ns (`docs/timing_measurements.md`, F-064 to F-076). Setup and hold, the write window, output delays, the filter threshold and the power-on state were finally measured with an RP2350 adapter that places bus edges to 6.7 ns (F-078 to F-090).
@@ -18,7 +18,7 @@ It does five jobs:
 3. It controls nametable mirroring through one output (CIRAM A10).
 4. It counts either PPU scanlines (through PPU A12) or CPU cycles, and raises an interrupt (/IRQ) when a programmed count
    expires.
-5. It contains the cartridge's lockout (CIC) function on pins 15-18 **[I]**. This was not exercised; nothing in
+5. It contains the cartridge's lockout (CIC) function on pins 15-18 **[I][S]** (the schematic draws it as a 4-bit CPU with its own ROM and RAM). It was not exercised; nothing in
    this document describes it.
 
 Its register scheme is the MMC3's with extensions (this document's structure follows the measured behaviour, not
@@ -145,6 +145,8 @@ Without any program running, the chip comes up in a defined state **[V]** (F-001
   the banks are unspecified at power-on does not hold for this chip: they measured $1F on every cold start.
 - CHR: every output is 0, in the 1 KB layout (CHR A10 does not follow PPU A10 until K is cleared).
 - Mirroring: vertical, even if the iNES header says horizontal.
+- Control register `$8000`: **index F, P = 1** (K = 1 as above), **[V]** (F-096): a `$8001` write before any `$8000` write lands in RF (the PRG bank at `$8000`), not in a CHR register. C is not observable.
+- The power-on state is **intrinsic to the chip's cells**, not captured from the data bus: holding D0 to D7 low as the supply rises changes nothing **[V]** (F-095). The netlist suggests "flip-flops start 1, latches start 0" **[S][U]**.
 - IRQ latch: $FF, and the counter is already running in CPU-cycle mode, so a program that enables /IRQ (`$E001`) without ever writing `$C001` gets a first interrupt about 1018 M2 cycles after power-on **[V]** (F-088). A12 pulses before the first `$C001` do nothing. The A12 filter is not full at power-on (about 8 M2 falls after a short power cycle, 2 to 5 after seconds off), so the first pulses can count early (F-085).
 - **/IRQ is asserted** until the program writes $E000. It is not the counter expiring. Whether this is a stored flag or
   a property of the enable logic is **[U]** (F-034). A program should therefore write $E000 early, as the MMC3
@@ -171,7 +173,7 @@ clock arrives about 5 M2 cycles later, when the counter takes the latch; the int
 CPU at 1-cycle resolution **[C]** (F-058): the first-expiry time is exactly linear in L, 4 cycles per step, from L = 0 up to 255,
 with no special case at L = 0 or 1. **Exception [V] (F-087):** if the mode is switched from A12 to CPU with the A12 filter below 16 at the `$C001` write, the first expiry comes 4 cycles early, 4(L+1)-2 after the write; a CPU to CPU rewrite is not early. The counter
 takes the latch value as it stands when it loads: a $C000 write up to 5 cycles after $C001 sets the first interval; a
-later write only changes later intervals.
+later write only changes later intervals. After an expiry the latch for the next interval is read **3 cycles after the expiry** **[V]** (F-091, F-092; L = 0 to 63): a $C000 write up to that cycle is used, a later one waits for the following interval. **With latch 0 there is no repeat at all [V] (F-093):** one expiry per `$C001`, as in A12 mode (6.3); a later nonzero latch resumes counting at the next reload clock (F-094).
 
 ### 6.3 A12 (scanline) mode
 
@@ -191,7 +193,8 @@ after a filter that rejects the rapid A12 toggling during sprite fetches:
   **[V]** (F-055); the repeat period is L+1 for every latch **[V]** (F-056); all of this holds with the pulses made by the
   console's own PPU address register **[C]** (F-059).
 - A $C000 write before the first counted pulse sets the first interval; a later one is used from the next reload **[C]**
-  (F-038, F-059).
+  (F-038, F-059). With latch 0 (one expiry per `$C001`, F-075) the counter keeps reloading 0 at every counted pulse; a nonzero `$C000` written up to and including the clocking cycle of a pulse is taken by that pulse's reload, one cycle later by the next pulse, for a full or a not full filter **[V]** (F-092, run 68).
+- The enable flag is tested at the assertion fall, one fall after the clocking fall: an `$E001` or `$E000` written in the clocking cycle or the next one is in time, one cycle later is too late **[V]** to the cycle (F-074, run 69).
 
 ### 6.4 A12 mode in a running picture
 
@@ -230,11 +233,10 @@ enabling **[V]** (F-020, F-029, F-031, F-032). Neither $E000 nor $E001 changes t
 
 ## 7. Pin 19
 
-Pin 19 is an input (it has clamp diodes like the other inputs) and is tied to ground on the Tengen board **[V]**
-(F-043). With it low, or never driven, the chip behaves as described above **[V]** (F-044, F-045). With it high, every
-register write stores the constant $0B whatever data is on the bus, so the chip cannot be programmed normally
-**[V]** (F-046). Treat this as a test mode. A released pin keeps its last level **[V]** (F-047), so it should be tied
-to ground in any design. Its role in manufacturing or in the original design is **[U]**.
+Pin 19 is an input (it has clamp diodes like the other inputs) and is tied to ground on the Tengen board **[V]** (F-043). With it low, or never driven, the chip behaves as described above **[V]** (F-044, F-045).
+With it high **the chip drives D0-D7 itself with the constant $0B** **[V]** (F-099): the released data bus reads $0B (and $FF with pin 19 low, from the pull-ups). Every register write then stores $0B whatever the CPU sends **[V]** (F-046), because the register inputs read the data pins and see the chip's own byte.
+The die schematic shows what this is: a **test mode that outputs CIC internals on the data pins** (the CIC ROM address and RAM bits, through eight 2:1 muxes selected by a CIC state latch, enabled by an active-low `D_OE`), and that also feeds the CIC reset **[S]**. The $0B byte is that internal state; whether it changes with the CIC clock and reset (pins 18, 17) is not tested.
+A released pin keeps its last level **[V]** (F-047), so it should be tied to ground in any design. Do not drive the data bus while pin 19 is high.
 
 ## 8. What the chip does not do
 
@@ -251,15 +253,15 @@ Observed to be absent **[V]**:
 
 The following remain open, in rough order of value:
 
-1. Power-on origin of the asserted /IRQ (it is low before M2 starts, F-065, so it does not need M2). The power-on counter state is now known (CPU mode, latch `$FF`, running: F-088).
+1. Power-on origin of the asserted /IRQ (it is low before M2 starts, F-065, so it does not need M2; the die schematic suggests the enable latch and the /IRQ flip-flop both start at 1 **[S][U]**). The power-on state is not captured from the data bus (F-095); the register values fit "flip-flops start 1, latches 0" **[S][U]**, which predicted the `$8000` power-on value (F-096). The counter's start phase depends on power history (first expiry 1014 to 1019, F-097, F-098); the cells involved are fitted, not proven (`docs/die_schematics.md` section 12).
 2. The chip's own output delays and margins below a few ns: the adapter's buffers add about 15 ns (F-083). Voltage levels, edge rates and DC parameters were not measured. (Setup and hold, the closing edge and the shortest window are settled: F-081, F-082; per-register transparency: F-089; back-to-back writes and read-modify-write: **[C]**, F-063.)
-3. The integrated CIC (pins 15-18, the lockout function; lines on cart header J3): protocol, timing, region behaviour, whether and how it can be disabled. Nothing about it has been measured.
+3. The integrated CIC (pins 15-18, the lockout function; lines on cart header J3; the die schematics show it as a 4-bit CPU with its own ROM and RAM **[S]**, `docs/die_schematics.md`): protocol, timing, region behaviour, whether and how it can be disabled. Nothing about it has been measured.
 4. Chip-to-chip and console-to-console variation: one chip and one console were tested; the CPU/PPU alignment changes at each power-up (the G5 gap threshold of 16 cycles was seen on one alignment, so the ROM does not assert 16 and 17).
-5. What pin 19 is for, and its power-on behaviour when held high from before power-up. Pin 19 and the CIC were not exercised from a console.
-6. Hidden registers or bits that reach no output pin (`$A001` function, indices 10-14, `$8000` bit 4). A program in a console cannot see them either (F-062).
+5. What the byte on D0-D7 with pin 19 high encodes (F-099: $0B, CIC test outputs **[S]**; its dependence on the CIC clock and reset is not tested; pin 19 matches the role of a CIC's lock/key pin, `docs/die_schematics.md` section 13), and pin 19's power-on behaviour when held high from before power-up. Pin 19 and the CIC were not exercised from a console.
+6. Hidden registers or bits that reach no output pin (`$A001` function, indices 10-14, `$8000` bit 4, `$A000` bit 1, a sixth PRG bank bit that reaches only an unbonded pad: the last two are **[S]**, from the die schematic). A program in a console cannot see them either (F-062). The power-on value of `$8000` bit 7 (C) is not observable.
 7. PAL consoles and Famicom differences.
 
-Closed since v0.1: address aliasing over A1-A12 (not decoded, F-063); why exactly one interrupt appears in eight frames with both pattern tables at $1000 (latch 0 expires only once per `$C001`, F-075); when the A12-mode enable flag is tested (F-074); the PRG and CHR output delays (F-068, F-076).
+Closed since v0.5: the latch read time in CPU mode (3 cycles after an expiry, F-091, F-092); latch 0 in CPU mode (one expiry, a nonzero latch resumes, F-093, F-094); the A12-mode enable race to the cycle (F-074, run 69); the power-on `$8000` register (F-096); what pin 19 does (F-099); the F-085 L = 0 anomaly (a stimulus artefact). Closed since v0.1: address aliasing over A1-A12 (not decoded, F-063); why exactly one interrupt appears in eight frames with both pattern tables at $1000 (latch 0 expires only once per `$C001`, F-075); when the A12-mode enable flag is tested (F-074); the PRG and CHR output delays (F-068, F-076).
 
 ## 10. Revision history
 
@@ -270,3 +272,4 @@ Closed since v0.1: address aliasing over A1-A12 (not decoded, F-063); why exactl
 | 0.3 | 2026-11-01 | Logic-analyser timing (F-064 to F-072): register write transparency per register, /IRQ timing, enable/disable in the expiry cycle; from datasheet v0.5 |
 | 0.4 | 2026-11-01 | A12-mode enable flag tested at the assertion fall (F-074), latch 0 expires only on the reload after `$C001` (F-075; explains the single interrupt of G6 test 11), PRG output delay (F-076); from datasheet v0.6 |
 | 0.5 | 2026-11-02 | The datasheet was retired: its markers, measurement conditions and evidence index moved to `docs/findings.md`; open questions merged into section 9 and updated for F-081 to F-090 |
+| 0.6 | 2026-11-15 | Findings to F-099 and the die-schematic cross-check (`docs/die_schematics.md`, `hdl/`): the latch is read 3 cycles after an expiry and latch 0 gives one expiry in CPU mode (F-091 to F-094); A12-mode latch-0 resume and enable race to the cycle (F-092, F-074); power-on `$8000` = index F, P = 1 and no bus capture (F-095, F-096), counter start depends on history (F-097, F-098); pin 19 makes the chip drive D0-D7 with $0B (F-099); marker [S] added; open questions revised |

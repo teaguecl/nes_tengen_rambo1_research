@@ -2,7 +2,7 @@
 """Reference model of the Tengen RAMBO-1 (337006, iNES mapper 64), reverse engineered from one chip.
 
 Every rule below comes from docs/findings.md (finding IDs in the comments) and is described in docs/functional_description.md and
-docs/functional_description.md. Nothing here is from a manufacturer. The model has no I/O: it is the chip's behaviour as a
+docs/functional_description.md. Nothing here is from a manufacturer. Every rule comes from a measurement ([V]/[C]) or an inference from one ([I]); a rule taken only from the die schematic would be tagged [S] (none is, today) - see docs/die_schematics.md. The model has no I/O: it is the chip's behaviour as a
 state machine, meant to be read, ported to an emulator or an HDL, and used as a test oracle.
 
 TIME. The model counts M2 cycles (CPU cycles). In every M2 cycle the caller does, in this order:
@@ -26,7 +26,7 @@ class Rambo1:
 
     # ------------------------------------------------------------------ power-on (F-001 to F-004, F-034 to F-036)
     def power_on(self):
-        self.ctrl = 0x20                       # $8000 value seen by the outputs: K = 1 (1 KB CHR layout), P = 0, C = 0, index 0
+        self.ctrl = 0xEF                       # $8000 at power-on (F-096): K = 1 (1 KB CHR layout, F-003), P = 1 and index F (a $8001 write before any $8000 write lands in RF, measured); C = 1 is not observable (no CHR bank differs) [S][U]
         self.reg = {i: 0 for i in self.CHR_REGS}            # all CHR outputs bank 0
         self.reg.update({6: 0x1F, 7: 0x1F, 15: 0x1F})        # PRG windows all bank $1F
         self.mirror = 0                        # vertical
@@ -43,12 +43,14 @@ class Rambo1:
         self._t = 8                            # CPU mode: cycles since the $C001 write cycle (None = timer off); at power-on the first expiry is at M2 fall 1018 (F-088)
         self._lat_c = 0xFF                     # latch value captured 5 cycles after $C001 (F-028)
         self._next = 4 * (0xFF + 1) + 2        # CPU mode: t of the next expiry
+        self._rl_t = None                      # CPU mode: t at which the latch is read for the interval after an expiry (F-091)
+        self._exp_t = None
 
     # ------------------------------------------------------------------ CPU writes
     def write(self, addr, value):
         """A CPU write cycle at addr ($8000-$FFFF; /ROMSEL low). Decode uses A0, A13, A14 only (F-063: A1-A12 ignored)."""
         if self.pin19:
-            value = 0x0B                       # F-046
+            value = 0x0B                       # F-046: pin 19 high makes the chip drive D0-D7 with $0B itself (F-099), and the registers latch that
         sel, odd = (addr >> 13) & 3, addr & 1
         if sel == 0:
             if not odd:
@@ -86,8 +88,10 @@ class Rambo1:
             self._t = -1                       # the cycle() that ends this write cycle makes t = 0
             self._lat_c = None
             self._next = None
+            self._rl_t = None
         else:
             self._t = None                     # a pending CPU-mode expiry is cancelled (F-057)
+            self._rl_t = None
             self.reload = True
             if self.filt == 16:
                 self.filt = 17                 # F-052: only if the filter is full; the next rising edge then does not clock
@@ -113,13 +117,24 @@ class Rambo1:
         if self._t is not None:
             self._t += 1
             early = getattr(self, '_early', False)
+            if self._rl_t is not None and self._t == self._rl_t:
+                # F-091: the latch for the next interval is read 3 cycles after the expiry (the counter's reload clock). F-093: a latch of 0 is not counted:
+                # no further expiry until a reload finds a nonzero latch (the counter reloads at every 4th cycle meanwhile), as in A12 mode (F-075)
+                if self.latch == 0:
+                    self._next = None
+                    self._rl_t = self._t + 4
+                else:
+                    self._next = self._t + 4 * self.latch + 1
+                    self._rl_t = None
             if self._t == (1 if early else 5):
                 self._lat_c = self.latch       # the first interval takes the latch as it is 5 cycles after the write (F-087: 1 cycle after it, and 4 cycles shorter)
                 self._next = 4 * (self._lat_c + 1) + 2 - (4 if early else 0)
             if self._next is not None and self._t == self._next:
                 if self.enabled:
                     self.irq = True            # an expiry while disabled is lost (F-031)
-                self._next = self._t + 4 * (self.latch + 1)    # repeat period 4(L+1) with the latch at the expiry [I]
+                self._exp_t = self._t
+                self._next = self._t + 4 * (self.latch + 1)    # provisional; the latch is re-read 3 cycles after the expiry (F-091, measured; the die schematic [S] suggested it)
+                self._rl_t = self._t + 3
 
     def _a12_clock(self):
         """One counted A12 pulse (MMC3-style counter). The latch is used at the reload, so the first counted pulse after $C001

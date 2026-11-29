@@ -1,9 +1,9 @@
 # Tengen RAMBO-1 (mapper 64): guide for emulator authors
 
-**DRAFT 0.5, 2026-11-02.** For people writing or fixing a NES emulator's mapper 64. Everything here was measured on one RAMBO-1
-chip (337006) on a jig, with a logic analyser in one NTSC console, and on a 150 MHz RP2350 adapter; the evidence is in `docs/findings.md` (F-001 to F-090), the full description in
+**DRAFT 0.6, 2026-11-15.** For people writing or fixing a NES emulator's mapper 64. Everything here was measured on one RAMBO-1
+chip (337006) on a jig, with a logic analyser in one NTSC console, and on a 150 MHz RP2350 adapter; the evidence is in `docs/findings.md` (F-001 to F-099), the full description in
 `docs/functional_description.md` and `docs/fpga_notes.md`. The NESdev wiki page for mapper 64 was used as a hypothesis and
-re-measured, not copied. Evidence markers: **[C]** confirmed by a test ROM on real hardware, **[V]** verified on the jig,
+re-measured, not copied. Rules that are inferred or measured at one value only are listed in `docs/inferred_rules.md`. Evidence markers: **[S]** read from the die schematic and not measured (`docs/die_schematics.md`; never treat as verified), **[C]** confirmed by a test ROM on real hardware, **[V]** verified on the jig,
 **[I]** inferred, **[U]** unknown.
 
 You get these:
@@ -64,9 +64,9 @@ Mirroring: CIRAM A10 = PPU A10 (vertical) or PPU A11 (horizontal) by $A000 bit 0
 After a **power cycle** **[C]** (F-001 to F-004, F-035, F-061): /IRQ is asserted (an interrupt is taken at once if I is clear, until the
 program writes $E000); all three switchable PRG windows are bank $1F; every CHR window is bank 0 in the 1 KB layout (K = 1);
 mirroring is vertical, whatever the iNES header says; the IRQ latch is $FF (a counter started without writing $C000 expires
-after about 1026 cycles).
+after about 1026 cycles). **The control register `$8000` powers up as index F with P = 1 (K = 1 as above) [V] (F-096):** a `$8001` write before any `$8000` write sets RF, the PRG bank at `$8000` (not a CHR register, which is what a power-up index of 0 would do). C is not observable. Only a program that writes `$8001` first would notice. None of this comes from the data bus at power-up: holding D0 to D7 low as the supply rises changes nothing (F-095).
 
-**The counter is already running at power-on [C] (F-088):** the chip powers up in CPU-cycle mode with latch $FF and counts M2 cycles from the first one, without any `$C001` write. Once /IRQ is enabled (`$E001`) the first expiry is at M2 cycle 1018 (1019 in some starts), counting the first cycle as 1, not 1026 as after a `$C001`. A12 pulses before the first `$C001` are ignored. The A12 filter is not full at power-on either (about 8 M2 falls after a short power cycle, fewer after seconds off, F-085), which matters only for the first pulses. A game or test ROM that enables the interrupt and does not write `$C001` within about a thousand cycles of power-on gets an interrupt there. After a reset (not a power cycle) the registers, including this counter's state, are not cleared.
+**The counter is already running at power-on [C] (F-088):** the chip powers up in CPU-cycle mode with latch $FF and counts M2 cycles from the first one, without any `$C001` write. Once /IRQ is enabled (`$E001`) the first expiry is at M2 cycle **about 1018, give or take 4** (1019 after a short powered history, 1014 to 1015 after minutes of power: F-098), counting the first cycle as 1, not 1026 as after a `$C001`. A12 pulses before the first `$C001` are ignored. The A12 filter is not full at power-on either (about 8 M2 falls after a short power cycle, fewer after seconds off, F-085; up to 10 after the chip had been powered for 10 s or more before the cycle, F-100), which matters only for the first pulses. A game or test ROM that enables the interrupt and does not write `$C001` within about a thousand cycles of power-on gets an interrupt there. After a reset (not a power cycle) the registers, including this counter's state, are not cleared.
 
 **The power-on /IRQ takes seconds to appear [C] (F-079):** a released /IRQ stays released through a power-off of up to about 5 s (longer if the cart had been powered for 30 s or more), so a short power cycle may not give the asserted /IRQ; the registers clear much faster. **The supply must really collapse for the power-on state [C] (F-078):** with the cart's supply left at about 1 V (switched off but not discharged) the chip kept its registers for a minute or more; a real console that is switched off and on quickly may do the same. For an emulator this only matters if you model very short power cycles; a cold start with the supply down for a moment gives the state below.
 
@@ -81,7 +81,8 @@ With t counting M2 cycles after the cycle that wrote $C001 **[V]** (F-018 to F-0
 
 - The first expiry is at **t = 4(L+1) + 2**, exactly linear in L for L = 0 to 255 (**no special case for L = 0 or 1**). L is the latch as it is
   5 cycles after $C001: a $C000 write up to 5 cycles after the $C001 write sets the first interval.
-- Then every **4(L+1)** cycles, with the latch as it is at each expiry.
+- Then every **4(L+1)** cycles, with the latch as it is **3 cycles after** the previous expiry **[V]** (F-091, F-092; measured for L = 0 to 63: a `$C000` written up to 3 cycles after an expiry is used for the next interval, one cycle later is not).
+- **Latch 0 is special in CPU mode too [V] (F-093):** with L = 0 only the first expiry after `$C001` happens (at 6 cycles); there is no repeat every 4 cycles. A reload that finds a nonzero latch resumes counting: the next expiry is 4L+1 cycles after that reload clock (reload clocks every 4 cycles, at 3 cycles after the first expiry and every 4th cycle after; **[V]**, F-094). Same rule as A12 mode (F-075).
 - /IRQ asserts at an expiry only if enabled; **an expiry while disabled is lost** (nothing is remembered). **A `$E000` or `$E001` write in the same CPU cycle as the expiry counts [C] (F-071, F-072):** apply the cycle's writes before the expiry check of that cycle, as `reference/rambo1.py` does.
 - $E000 and $E001 do not disturb the counter. $C001 restarts it and does not release an asserted /IRQ.
 - **Early first expiry [V] (F-087, G4 test 13 on the console):** if the mode is switched from A12 to CPU while the A12 filter is below 16 (A12 high or toggling in the last 16 M2 cycles), the first expiry is at t = 4(L+1) - 2, four cycles earlier. A CPU to CPU rewrite is not early, and neither is a switch with the filter full. The reference model does this.
@@ -112,9 +113,10 @@ Consequences you can check against the tests:
   24 always counted. The adapter confirmed exactly 16 for M2 periods of 300 to 1500 ns; the filter counts M2 falls, not time, and an A12 glitch between falls does not count (F-084, F-081).
 - A $C000 written before the first counted pulse sets the first interval; written later it is used from the next reload **[C]** (F-038).
 - **The enable flag is tested one fall after the clocking fall [C] (F-074):** an `$E001` written in the clocking cycle or in the next cycle enables the interrupt in time; an `$E000`
-  written in either cycle prevents it (the chip does not remember an expiry that happened while disabled). A write one cycle later is too late. In CPU mode the flag is tested at the expiry fall itself (F-071).
+  written in either cycle prevents it (the chip does not remember an expiry that happened while disabled). A write one cycle later is too late. **Measured to the cycle on the jig [V] (run 69: 32 of 32 segments, for L = 0 and L = 2):** with d = 0 the clocking cycle, a write at d <= 1 is in time (`$E001` enables, `$E000` prevents), d >= 2 is too late. In CPU mode the flag is tested at the expiry fall itself (F-071).
 - **Latch 0 is special [C] (F-075):** only the reload that follows `$C001` expires. After that, with L = 0, the pulses do not expire again until the next `$C001` (the automatic reload at zero does not expire).
   Latches 1 and above are unaffected (period L + 1). An emulator that expires on every reload to 0 gives an interrupt on every line for L = 0; the chip gives one.
+- **A nonzero latch written later resumes counting [V] (F-092, run 68):** the counter reloads from the latch at every counted pulse while it holds 0 (no expiry); a `$C000` written up to and including the clocking cycle of a pulse is taken by that pulse's reload, one cycle later by the next pulse. The same with the filter full or not full at `$C001`.
 - A12 mode ignores A12 edges while CPU mode is selected, and a mode switch carries nothing over: a pending CPU-mode expiry is
   cancelled by a $C001 write of 0 up to 21 cycles after the CPU-mode write (**[V]** F-057), and A12 then expires at pulse L+2 (**[C]**).
 
@@ -221,14 +223,14 @@ Most of the work is here. The A12-mode counter looks like an MMC3's but differs 
 | Latch 0 | (rev) IRQ on every clock | **one expiry per `$C001`** (the reload that follows `$C001`); after that no expiry until the next `$C001` (F-075). Latch 1 and up: period L+1 as on the MMC3 |
 | /IRQ timing | at the clock | **one M2 fall after the clocking fall**, and only if the interrupt is enabled at that fall: an `$E001` in the clocking cycle or the next one is in time, an `$E000` in either prevents it (F-050, F-074) |
 | Expiry while disabled | lost | lost (F-031) |
-| CPU-cycle mode | none | **new**: first expiry 4(L+1)+2 M2 cycles after the `$C001` cycle, then every 4(L+1), latch read at each expiry (F-018, F-019, F-028). Linear for every L, no special case for 0 or 1. `$E000`/`$E001` in the expiry cycle count (F-071, F-072). The one subtle case: an A12 to CPU switch while the A12 filter is below 16 expires 4 cycles early (F-087) |
+| CPU-cycle mode | none | **new**: first expiry 4(L+1)+2 M2 cycles after the `$C001` cycle, then every 4(L+1), the latch read 3 cycles after each expiry (F-018, F-019, F-028, F-091). Linear for every L, no special case for 0 or 1. `$E000`/`$E001` in the expiry cycle count (F-071, F-072). The one subtle case: an A12 to CPU switch while the A12 filter is below 16 expires 4 cycles early (F-087) |
 | Mode switch | not applicable | nothing carries over; a pending CPU-mode expiry is cancelled by an A12-mode `$C001` (F-057) |
 
 Because the filter is counted in M2 falls, an emulator that feeds the mapper only A12 rising edges must also tell it how many M2 cycles A12 had been low. section 3 shows how to wire this from the PPU; `reference/rambo1.py` has `cycle(a12)` (called once per M2 fall with the A12 level) as the model to copy.
 
 ### 4A.5 Power-on and reset
 
-MMC3 emulators usually start with arbitrary or zeroed registers. The RAMBO-1 has a measured state (section 1.3): PRG R6, R7, RF all `$1F`, CHR registers 0 with **K = 1**, vertical mirroring, latch `$FF`, **/IRQ asserted**, and the counter already running in CPU-cycle mode (first expiry at M2 cycle about 1018). The reset button changes nothing in the mapper (F-061).
+MMC3 emulators usually start with arbitrary or zeroed registers. The RAMBO-1 has a measured state (section 1.3): PRG R6, R7, RF all `$1F`, CHR registers 0 with **K = 1**, vertical mirroring, latch `$FF`, **/IRQ asserted**, **`$8000` = index F with P = 1 and K = 1** (F-096), and the counter already running in CPU-cycle mode (first expiry at M2 cycle about 1018). The reset button changes nothing in the mapper (F-061).
 
 ### 4A.6 Porting checklist
 
@@ -254,14 +256,14 @@ purpose. Each ROM prints a list on screen and puts its result in RAM so that a h
 
 The screen is green when all passed and red otherwise; the beeper gives one beep for a pass or N beeps for failure code N. A test that
 depends on another that failed is shown as SKIP. A failing line is followed by `CODE cc GOT gg EXP ee AT aa`.
-`INFO` lines are discovery output and never failures. (G1 to G5 take only a few frames of emulated time; G6 needs 380.)
+`INFO` lines are discovery output and never failures. (G1 to G5 take only a few frames of emulated time; G6 needs 380.) **Every ROM prints its revision ("REV n", with a date from REV 2) on the line under its title**; the revision history and the MD5 sums are in `rom/README.txt` and the top-level README. REV 2 (2026-11-15) added G1 test 6 and G4 tests 14 and 15, listed below.
 
 | ROM | Tests | Needs | Frames to finish |
 |---|---|---|---|
-| `g1_power_on` | power-on state | a power cycle (a reset gives false failures) | a few |
+| `g1_power_on` | power-on state, including that `$8001` written before any `$8000` lands in RF (REV 2, F-096) | a power cycle (a reset gives false failures) | a few |
 | `g2_banking` | banking, widths, R8/R9, unused indices, mirroring | any start | a few |
 | `g3_bus` | no bus conflict, read-modify-write, aliasing, /ROMSEL, reads | PRG ROM output enable = RAMBO /CE (always true in an emulator) | a few |
-| `g4_cpu_irq` | CPU-cycle IRQ to one cycle, races in the expiry cycle, early expiry after a mode switch | any start | a few |
+| `g4_cpu_irq` | CPU-cycle IRQ to one cycle, races in the expiry cycle, early expiry after a mode switch, latch 0 gives one expiry, the latch is read 3 cycles after an expiry (REV 2: tests 14 and 15, F-093, F-091) | any start | a few |
 | `g5_a12_irq` | A12-mode IRQ, filter, latch timing, mode switches | any start | a few |
 | `g6_raster` | rendering: interrupt line, PPU configurations, counts, demo | any start | about 380 (6 s, of which the demo is 4 s) |
 
@@ -277,7 +279,8 @@ interrupt delivery (for example one that polls /IRQ once per instruction at the 
 - Anything finer than one M2 cycle other than the delays in `docs/timing_measurements.md` and `docs/fpga_notes.md`. Setup and hold are under 10 ns (F-081, F-082); the chip's own output delays, voltage levels and edge rates are not known.
 - **Not covered by the test ROMs:** F-074 (in A12 mode the enable flag is tested one M2 fall after the clocking fall) was found with the timing probe and a logic analyser; no test ROM checks it, and none can from the CPU side (analysis in `docs/test_rom_design.md` section 17); `reference/test_rambo1.py` (`A12EnableTiming`) does.
   F-071, F-072 and F-075 are checked by G4 tests 11 and 12 and G5 tests 11 and 12, which pass on the console (F-077); F-087 by G4 test 13, also confirmed on the console. An emulator can be checked against all of them with `reference/test_rambo1.py`.
-- The CIC (pins 15-18) and pin 19 behaviour from a console.
+- The CIC (pins 15-18) behaviour from a console. Pin 19 (a test input, tied to GND on carts; with it high the chip drives D0 to D7 with $0B, F-099) is irrelevant to an emulator.
+- **Not yet run on a console:** G1 test 6 and G4 tests 14 and 15 (REV 2). They pass on the software models and the behaviours were measured on the jig and the adapter (F-091, F-093, F-096).
 - Chip-to-chip variation (one chip tested), PAL timing (an NTSC console only), and multi-console CPU/PPU alignment effects.
 
 ## 7. Revision history
@@ -289,3 +292,4 @@ interrupt delivery (for example one that polls /IRQ once per instruction at the 
 | 0.3 | 2026-11-01 | A12 mode: the enable flag is tested one fall after the clocking fall (F-074); latch 0 expires only on the reload after `$C001` (F-075); reference model and clock pseudo-code changed |
 | 0.4 | 2026-11-02 | New section 4A for MMC3 implementers (differences and a porting checklist); findings to F-090 |
 | 0.5 | 2026-11-02 | Section 5 (existing emulators against the chip) removed; later sections renumbered; F-085 and F-087 added to sections 1.3 and 2.1; stale statements about setup and hold, the filter and the check count corrected |
+| 0.6 | 2026-11-15 | Findings to F-099. CPU mode: the latch is read 3 cycles after an expiry (F-091, F-092), latch 0 gives one expiry and a nonzero latch resumes counting (F-093, F-094); A12 mode: latch-0 resume (F-092) and the enable race measured to the cycle (F-074, run 69); power-on: `$8000` = index F, P = 1 (F-096), the state is not captured from the data bus (F-095), the first expiry is about 1018 +-4 and depends on power history (F-097, F-098); pin 19 is a test input (F-099); test ROMs REV 2 (G1 test 6, G4 tests 14 and 15). Reference model changed accordingly; the rules marked [I] or measured at one value only are in `docs/inferred_rules.md` |

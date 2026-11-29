@@ -424,6 +424,39 @@ class C001FilterNotFull(unittest.TestCase):
 class PowerOnCounter(unittest.TestCase):
     """F-088: the counter runs in CPU mode from power-on, latch FF, first expiry at M2 fall 1018 (the $E000 write cycle is fall 1)."""
 
+    def test_cpu_mode_reads_the_latch_three_cycles_after_an_expiry(self):         # F-091 (experiment 61): L = 9, first expiry at t = 42, $C000 <- 1 written at t = T
+        def second_expiry(T):
+            b = Bus(); b.wr(0xE000, 0); b.wr(0xC000, 9); b.wr(0xC001, 1)           # t = 0 is the $C001 write cycle
+            seen = []
+            for t in range(1, 100):
+                if t == T: b.wr(0xC000, 1)
+                else: b.idle()
+                if t == 49: b.m.write(0xE001, 0)                                   # enable just before the second expiry, as the experiment does
+                if t >= 49 and b.m.irq: return t
+            return None
+        # the experiment 61 script writes $E001 in cycle 49 and watches /IRQ afterwards; the model's irq flag follows the same rule
+        for T in (30, 38, 42, 43, 44, 45): self.assertEqual(second_expiry(T), 50, T)
+        for T in (46, 47, 48): self.assertEqual(second_expiry(T), 82, T)
+
+    def test_cpu_mode_latch_zero_expires_once_per_c001(self):                  # F-093 (experiment 64): L = 0 gives the first expiry only, like A12 mode (F-075)
+        def count(L, change=None):
+            b = Bus(); b.wr(0xE000, 0); b.wr(0xC000, L); b.wr(0xC001, 1); b.wr(0xE001, 0)
+            n = 0
+            for r in range(14):
+                if change and r == 0: b.wr(0xC000, change)
+                b.wr(0xE000, 0); b.wr(0xE001, 0); b.idle(3)
+                n += b.m.irq
+            return n
+        self.assertEqual(count(0), 1)                    # one expiry, then silence
+        self.assertEqual(count(1), 7)                    # controls: latches above 0 repeat
+        self.assertEqual(count(2), 4)
+
+    def test_8001_before_any_8000_writes_rf(self):                               # F-096: power-on $8000 = index F, P = 1 (measured on 4 cold starts)
+        b = Bus(); b.wr(0x8001, 0x05)
+        self.assertEqual(b.m.prg_bank(0x8000), 0x05)                              # P = 1: RF is the $8000 window
+        self.assertEqual(b.m.prg_bank(0xC000), 0x1F)                              # R6 untouched
+        self.assertEqual(b.m.chr_bank(0x0000), 0x00)                              # R0 untouched
+
     def test_first_expiry_without_c001(self):
         m = Rambo1()
         m.write(0xE000, 0); m.cycle(0)
