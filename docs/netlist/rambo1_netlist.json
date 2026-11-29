@@ -1,0 +1,11141 @@
+{
+ "insts": {
+  "A1": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_CPU_D6_IN",
+    "Z": "p1_300"
+   },
+   "type": "BUF"
+  },
+  "A10": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D7_IN",
+    "LE": "/WR_REG1",
+    "Q": "REG1_D7",
+    "XQ": "p2_648"
+   },
+   "type": "LATCH"
+  },
+  "A11": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D7_IN",
+    "LE": "/WR_REG8",
+    "Q": "REG8_D7",
+    "XQ": "p2_888"
+   },
+   "type": "LATCH"
+  },
+  "A12": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_664",
+    "A": "p5_255",
+    "B": "p5_269",
+    "D0": "REG0_D7",
+    "D1": "REG8_D7",
+    "D2": "REG1_D7",
+    "D3": "REG9_D7",
+    "Z": "CHRMUXA7"
+   },
+   "type": "MUX41N"
+  },
+  "A13": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D2_IN",
+    "LE": "/WR_REG2",
+    "Q": "REG2_D2",
+    "XQ": "p2_716"
+   },
+   "type": "LATCH"
+  },
+  "A14": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D2_IN",
+    "LE": "/WR_REG3",
+    "Q": "REG3_D2",
+    "XQ": "p2_764"
+   },
+   "type": "LATCH"
+  },
+  "A15": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D2_IN",
+    "LE": "/WR_REG5",
+    "Q": "REG5_D2",
+    "XQ": "p2_860"
+   },
+   "type": "LATCH"
+  },
+  "A16": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D3_IN",
+    "LE": "/WR_REG0",
+    "Q": "REG0_D3",
+    "XQ": "p2_616"
+   },
+   "type": "LATCH"
+  },
+  "A17": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D3_IN",
+    "LE": "/WR_REG1",
+    "Q": "REG1_D3",
+    "XQ": "p2_664"
+   },
+   "type": "LATCH"
+  },
+  "A18": {
+   "page": 1,
+   "pins": {
+    "A": "p1_370",
+    "Z": "/WR_REG8"
+   },
+   "type": "INV"
+  },
+  "A19": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D3_IN",
+    "LE": "/WR_REG8",
+    "Q": "REG8_D3",
+    "XQ": "p2_904"
+   },
+   "type": "LATCH"
+  },
+  "A2": {
+   "page": 1,
+   "pins": {
+    "A": "p1_602",
+    "Z": "PIN_CPU_D6_OUT"
+   },
+   "type": "BUF"
+  },
+  "A20": {
+   "page": 5,
+   "pins": {
+    "A": "p5_545",
+    "Z": "/PIN_PRG_A16"
+   },
+   "type": "INV"
+  },
+  "A21": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_1012",
+    "CLK": "/WR_REG7",
+    "D": "CPU_D2_IN",
+    "Q": "REG7_D2"
+   },
+   "type": "DFF"
+  },
+  "A22": {
+   "page": 1,
+   "pins": {
+    "A": "p1_406",
+    "Z": "/WR_REG1"
+   },
+   "type": "INV"
+  },
+  "A23": {
+   "page": 5,
+   "pins": {
+    "A": "p5_557",
+    "Z": "/PIN_NC_39_40"
+   },
+   "type": "INV"
+  },
+  "A24": {
+   "page": 5,
+   "pins": {
+    "A": "p5_609",
+    "B": "p5_509",
+    "S": "CPU_A13",
+    "Z": "p5_545"
+   },
+   "type": "MUX21"
+  },
+  "A25": {
+   "page": 5,
+   "pins": {
+    "A": "CPU_A14",
+    "B": "REG7_D2",
+    "Z": "p5_504"
+   },
+   "type": "OR_2"
+  },
+  "A26": {
+   "page": 5,
+   "pins": {
+    "A": "CPU_A14",
+    "B": "REG7_D3",
+    "Z": "p5_509"
+   },
+   "type": "OR_2"
+  },
+  "A27": {
+   "page": 5,
+   "pins": {
+    "A": "p5_573",
+    "B": "p5_504",
+    "S": "CPU_A13",
+    "Z": "p5_549"
+   },
+   "type": "MUX21"
+  },
+  "A28": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_CPU_A13",
+    "Z": "CPU_A13"
+   },
+   "type": "BUF"
+  },
+  "A29": {
+   "page": 5,
+   "pins": {
+    "A": "p5_591",
+    "B": "p5_522",
+    "S": "CPU_A13",
+    "Z": "p5_524"
+   },
+   "type": "MUX21"
+  },
+  "A3": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D2_IN",
+    "LE": "/WR_REG0",
+    "Q": "REG0_D2",
+    "XQ": "p2_620"
+   },
+   "type": "LATCH"
+  },
+  "A30": {
+   "page": 5,
+   "pins": {
+    "A": "p5_524",
+    "Z": "/PIN_PRG_A17"
+   },
+   "type": "INV"
+  },
+  "A31": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_CPU_A14",
+    "Z": "CPU_A14"
+   },
+   "type": "BUF"
+  },
+  "A32": {
+   "page": 5,
+   "pins": {
+    "A": "p5_564",
+    "B": "p5_478",
+    "S": "CPU_A13",
+    "Z": "p5_557"
+   },
+   "type": "MUX21"
+  },
+  "A33": {
+   "page": 5,
+   "pins": {
+    "A": "p5_541",
+    "Z": "/PIN_PRG_A14"
+   },
+   "type": "INV"
+  },
+  "A34": {
+   "page": 5,
+   "pins": {
+    "A": "p5_582",
+    "B": "p5_483",
+    "S": "CPU_A13",
+    "Z": "p5_553"
+   },
+   "type": "MUX21"
+  },
+  "A35": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_992",
+    "CLK": "/WR_REG7",
+    "D": "CPU_D5_IN",
+    "Q": "REG7_D5"
+   },
+   "type": "DFF"
+  },
+  "A36": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_1007",
+    "CLK": "/WR_REG7",
+    "D": "CPU_D0_IN",
+    "Q": "REG7_D0"
+   },
+   "type": "DFF"
+  },
+  "A37": {
+   "page": 1,
+   "pins": {
+    "A": "p1_302",
+    "Z": "CPU_D7_IN"
+   },
+   "type": "BUF"
+  },
+  "A38": {
+   "page": 5,
+   "pins": {
+    "A": "CPU_A14",
+    "B": "REG7_D5",
+    "Z": "p5_478"
+   },
+   "type": "OR_2"
+  },
+  "A39": {
+   "page": 1,
+   "pins": {
+    "A": "p1_298",
+    "Z": "CPU_D5_IN"
+   },
+   "type": "BUF"
+  },
+  "A4": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_CPU_A0",
+    "Z": "CPU_A0"
+   },
+   "type": "BUF"
+  },
+  "A40": {
+   "page": 5,
+   "pins": {
+    "A": "CPU_A14",
+    "B": "REG7_D0",
+    "Z": "p5_483"
+   },
+   "type": "OR_2"
+  },
+  "A41": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_CPU_D5_IN",
+    "Z": "p1_298"
+   },
+   "type": "BUF"
+  },
+  "A42": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_CPU_D7_IN",
+    "Z": "p1_302"
+   },
+   "type": "BUF"
+  },
+  "A43": {
+   "page": 1,
+   "pins": {
+    "A": "p1_590",
+    "Z": "PIN_CPU_D7_OUT"
+   },
+   "type": "BUF"
+  },
+  "A5": {
+   "page": 1,
+   "pins": {
+    "A": "p1_300",
+    "Z": "CPU_D6_IN"
+   },
+   "type": "BUF"
+  },
+  "A6": {
+   "page": 1,
+   "pins": {
+    "A": "p1_560",
+    "Z": "/PIN_PRGCE"
+   },
+   "type": "INV"
+  },
+  "A7": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D2_IN",
+    "LE": "/WR_REG1",
+    "Q": "REG1_D2",
+    "XQ": "p2_668"
+   },
+   "type": "LATCH"
+  },
+  "A8": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_654",
+    "A": "p5_255",
+    "B": "p5_269",
+    "D0": "REG0_D2",
+    "D1": "REG8_D2",
+    "D2": "REG1_D2",
+    "D3": "REG9_D2",
+    "Z": "CHRMUXA2"
+   },
+   "type": "MUX41N"
+  },
+  "A9": {
+   "page": 5,
+   "pins": {
+    "A": "p5_549",
+    "Z": "/PIN_PRG_A15"
+   },
+   "type": "INV"
+  },
+  "B1": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D6_IN",
+    "LE": "/WR_REG9",
+    "Q": "REG9_D6",
+    "XQ": "p2_940"
+   },
+   "type": "LATCH"
+  },
+  "B10": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D7_IN",
+    "LE": "/WR_REG9",
+    "Q": "REG9_D7",
+    "XQ": "p2_936"
+   },
+   "type": "LATCH"
+  },
+  "B11": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D2_IN",
+    "LE": "/WR_REG4",
+    "Q": "REG4_D2",
+    "XQ": "p2_812"
+   },
+   "type": "LATCH"
+  },
+  "B12": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_715",
+    "A": "PPU_A10_BUF",
+    "B": "p5_737",
+    "D0": "REG2_D2",
+    "D1": "REG3_D2",
+    "D2": "REG4_D2",
+    "D3": "REG5_D2",
+    "Z": "CHRMUXB2"
+   },
+   "type": "MUX41N"
+  },
+  "B13": {
+   "page": 5,
+   "pins": {
+    "A": "CHRMUXA2",
+    "B": "CHRMUXB2",
+    "S": "p5_845",
+    "Z": "p5_818"
+   },
+   "type": "MUX21"
+  },
+  "B14": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D3_IN",
+    "LE": "/WR_REG9",
+    "Q": "REG9_D3",
+    "XQ": "p2_952"
+   },
+   "type": "LATCH"
+  },
+  "B15": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_796",
+    "A": "p5_255",
+    "B": "p5_269",
+    "D0": "REG0_D3",
+    "D1": "REG8_D3",
+    "D2": "REG1_D3",
+    "D3": "REG9_D3",
+    "Z": "CHRMUXA3"
+   },
+   "type": "MUX41N"
+  },
+  "B16": {
+   "page": 1,
+   "pins": {
+    "A": "NREG_D3",
+    "B": "p1_357",
+    "Z": "p1_347"
+   },
+   "type": "NOR_2"
+  },
+  "B17": {
+   "page": 1,
+   "pins": {
+    "A": "p1_398",
+    "Z": "/WR_REG9"
+   },
+   "type": "INV"
+  },
+  "B18": {
+   "page": 1,
+   "pins": {
+    "A": "p1_400",
+    "B": "p1_362",
+    "Z": "p1_370"
+   },
+   "type": "NOR_2"
+  },
+  "B19": {
+   "page": 1,
+   "pins": {
+    "A": "p1_400",
+    "B": "p1_407",
+    "Z": "p1_398"
+   },
+   "type": "NOR_2"
+  },
+  "B2": {
+   "page": 1,
+   "pins": {
+    "A": "p1_292",
+    "Z": "CPU_D2_IN"
+   },
+   "type": "BUF"
+  },
+  "B20": {
+   "page": 1,
+   "pins": {
+    "A": "p1_410",
+    "B": "p1_357",
+    "Z": "p1_356"
+   },
+   "type": "NOR_2"
+  },
+  "B21": {
+   "page": 1,
+   "pins": {
+    "A": "p1_347",
+    "Z": "/WR_REG7"
+   },
+   "type": "INV"
+  },
+  "B22": {
+   "page": 1,
+   "pins": {
+    "A": "NREG_D3",
+    "B": "p1_407",
+    "Z": "p1_406"
+   },
+   "type": "NOR_2"
+  },
+  "B23": {
+   "page": 1,
+   "pins": {
+    "A": "p1_356",
+    "Z": "/WR_REGF"
+   },
+   "type": "INV"
+  },
+  "B24": {
+   "page": 1,
+   "pins": {
+    "A": "NREG_D3",
+    "Z": "p1_410"
+   },
+   "type": "INV"
+  },
+  "B25": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_1027",
+    "CLK": "/WR_REGF",
+    "D": "CPU_D2_IN",
+    "Q": "REGF_D2"
+   },
+   "type": "DFF"
+  },
+  "B26": {
+   "page": 5,
+   "pins": {
+    "A": "REG6_D2",
+    "B": "REGF_D2",
+    "S": "p5_125",
+    "Z": "p5_573"
+   },
+   "type": "MUX21"
+  },
+  "B27": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_463",
+    "CLK": "/WR_REG6",
+    "D": "CPU_D5_IN",
+    "Q": "REG6_D5"
+   },
+   "type": "DFF"
+  },
+  "B28": {
+   "page": 5,
+   "pins": {
+    "A": "REG6_D5",
+    "B": "REGF_D5",
+    "S": "p5_125",
+    "Z": "p5_564"
+   },
+   "type": "MUX21"
+  },
+  "B29": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_997",
+    "CLK": "/WR_REGF",
+    "D": "CPU_D5_IN",
+    "Q": "REGF_D5"
+   },
+   "type": "DFF"
+  },
+  "B3": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D4_IN",
+    "LE": "/WR_REG9",
+    "Q": "REG9_D4",
+    "XQ": "p2_948"
+   },
+   "type": "LATCH"
+  },
+  "B30": {
+   "page": 5,
+   "pins": {
+    "A": "p5_818",
+    "Z": "/PIN_CHR_A12"
+   },
+   "type": "INV"
+  },
+  "B31": {
+   "page": 5,
+   "pins": {
+    "A": "REG6_D0",
+    "B": "REGF_D0",
+    "S": "p5_125",
+    "Z": "p5_582"
+   },
+   "type": "MUX21"
+  },
+  "B32": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_987",
+    "CLK": "/WR_REG6",
+    "D": "CPU_D0_IN",
+    "Q": "REG6_D0"
+   },
+   "type": "DFF"
+  },
+  "B33": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_1032",
+    "CLK": "/WR_REGF",
+    "D": "CPU_D0_IN",
+    "Q": "REGF_D0"
+   },
+   "type": "DFF"
+  },
+  "B34": {
+   "page": 5,
+   "pins": {
+    "A": "p5_825",
+    "Z": "/PIN_CHR_A16"
+   },
+   "type": "INV"
+  },
+  "B35": {
+   "page": 1,
+   "pins": {
+    "A": "p1_659",
+    "Z": "PIN_CPU_D5_OUT"
+   },
+   "type": "BUF"
+  },
+  "B36": {
+   "page": 5,
+   "pins": {
+    "A": "p5_345",
+    "Z": "/PIN_CHR_A11"
+   },
+   "type": "INV"
+  },
+  "B37": {
+   "page": 3,
+   "pins": {
+    "/Q": "IRQL_D5",
+    "CLK": "/WR_C000",
+    "D": "CPU_D5_IN",
+    "Q": "p3_834"
+   },
+   "type": "DFF"
+  },
+  "B4": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D2_IN",
+    "LE": "/WR_REG8",
+    "Q": "REG8_D2",
+    "XQ": "p2_908"
+   },
+   "type": "LATCH"
+  },
+  "B5": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D2_IN",
+    "LE": "/WR_REG9",
+    "Q": "REG9_D2",
+    "XQ": "p2_956"
+   },
+   "type": "LATCH"
+  },
+  "B6": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D5_IN",
+    "LE": "/WR_REG3",
+    "Q": "REG3_D5",
+    "XQ": "p2_752"
+   },
+   "type": "LATCH"
+  },
+  "B7": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D5_IN",
+    "LE": "/WR_REG0",
+    "Q": "REG0_D5",
+    "XQ": "p2_603"
+   },
+   "type": "LATCH"
+  },
+  "B8": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D5_IN",
+    "LE": "/WR_REG9",
+    "Q": "REG9_D5",
+    "XQ": "p2_944"
+   },
+   "type": "LATCH"
+  },
+  "B9": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D7_IN",
+    "LE": "/WR_REG0",
+    "Q": "REG0_D7",
+    "XQ": "p2_593"
+   },
+   "type": "LATCH"
+  },
+  "C1": {
+   "page": 1,
+   "pins": {
+    "A": "p1_296",
+    "Z": "CPU_D4_IN"
+   },
+   "type": "BUF"
+  },
+  "C10": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D5_IN",
+    "LE": "/WR_REG4",
+    "Q": "REG4_D5",
+    "XQ": "p2_800"
+   },
+   "type": "LATCH"
+  },
+  "C11": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_724",
+    "A": "PPU_A10_BUF",
+    "B": "p5_737",
+    "D0": "REG2_D5",
+    "D1": "REG3_D5",
+    "D2": "REG4_D5",
+    "D3": "REG5_D5",
+    "Z": "CHRMUXB5"
+   },
+   "type": "MUX41N"
+  },
+  "C12": {
+   "page": 5,
+   "pins": {
+    "A": "CHRMUXA5",
+    "B": "CHRMUXB5",
+    "S": "p5_845",
+    "Z": "p5_811"
+   },
+   "type": "MUX21"
+  },
+  "C13": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D5_IN",
+    "LE": "/WR_REG2",
+    "Q": "REG2_D5",
+    "XQ": "p2_704"
+   },
+   "type": "LATCH"
+  },
+  "C14": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D5_IN",
+    "LE": "/WR_REG5",
+    "Q": "REG5_D5",
+    "XQ": "p2_848"
+   },
+   "type": "LATCH"
+  },
+  "C15": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D6_IN",
+    "LE": "/WR_REG5",
+    "Q": "REG5_D6",
+    "XQ": "p2_844"
+   },
+   "type": "LATCH"
+  },
+  "C16": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D3_IN",
+    "LE": "/WR_REG5",
+    "Q": "REG5_D3",
+    "XQ": "p2_856"
+   },
+   "type": "LATCH"
+  },
+  "C17": {
+   "page": 1,
+   "pins": {
+    "A": "p1_361",
+    "Z": "/WR_REG0"
+   },
+   "type": "INV"
+  },
+  "C18": {
+   "page": 1,
+   "pins": {
+    "A": "NREG_D3",
+    "Z": "p1_400"
+   },
+   "type": "INV"
+  },
+  "C19": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D3_IN",
+    "LE": "/WR_REG3",
+    "Q": "REG3_D3",
+    "XQ": "p2_760"
+   },
+   "type": "LATCH"
+  },
+  "C2": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_CPU_D4_IN",
+    "Z": "p1_296"
+   },
+   "type": "BUF"
+  },
+  "C20": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_1022",
+    "CLK": "/WR_REG7",
+    "D": "CPU_D3_IN",
+    "Q": "REG7_D3"
+   },
+   "type": "DFF"
+  },
+  "C21": {
+   "page": 1,
+   "pins": {
+    "A": "NREG_D3",
+    "B": "p1_362",
+    "Z": "p1_361"
+   },
+   "type": "NOR_2"
+  },
+  "C22": {
+   "page": 1,
+   "pins": {
+    "A": "NREG_D3",
+    "B": "p1_383",
+    "Z": "p1_382"
+   },
+   "type": "NOR_2"
+  },
+  "C23": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_977",
+    "CLK": "/WR_REG6",
+    "D": "CPU_D2_IN",
+    "Q": "REG6_D2"
+   },
+   "type": "DFF"
+  },
+  "C24": {
+   "page": 1,
+   "pins": {
+    "A": "p1_382",
+    "Z": "/WR_REG6"
+   },
+   "type": "INV"
+  },
+  "C25": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_972",
+    "CLK": "/WR_REG6",
+    "D": "CPU_D3_IN",
+    "Q": "REG6_D3"
+   },
+   "type": "DFF"
+  },
+  "C26": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_1042",
+    "CLK": "/WR_REGF",
+    "D": "CPU_D3_IN",
+    "Q": "REGF_D3"
+   },
+   "type": "DFF"
+  },
+  "C27": {
+   "page": 5,
+   "pins": {
+    "A": "REG6_D3",
+    "B": "REGF_D3",
+    "S": "p5_125",
+    "Z": "p5_609"
+   },
+   "type": "MUX21"
+  },
+  "C28": {
+   "page": 5,
+   "pins": {
+    "A": "p5_333",
+    "Z": "/PIN_CHR_A14"
+   },
+   "type": "INV"
+  },
+  "C28B": {
+   "page": 5,
+   "pins": {
+    "A": "REG6_D1",
+    "B": "REGF_D1",
+    "S": "p5_125",
+    "Z": "p5_600"
+   },
+   "type": "MUX21"
+  },
+  "C29": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_982",
+    "CLK": "/WR_REG6",
+    "D": "CPU_D1_IN",
+    "Q": "REG6_D1"
+   },
+   "type": "DFF"
+  },
+  "C3": {
+   "page": 1,
+   "pins": {
+    "A": "p1_639",
+    "Z": "PIN_CPU_D2_OUT"
+   },
+   "type": "BUF"
+  },
+  "C30": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_1037",
+    "CLK": "/WR_REGF",
+    "D": "CPU_D1_IN",
+    "Q": "REGF_D1"
+   },
+   "type": "DFF"
+  },
+  "C31": {
+   "page": 5,
+   "pins": {
+    "A": "p5_811",
+    "Z": "/PIN_CHR_A15"
+   },
+   "type": "INV"
+  },
+  "C32": {
+   "page": 3,
+   "pins": {
+    "/Q": "IRQL_D7",
+    "CLK": "/WR_C000",
+    "D": "CPU_D7_IN",
+    "Q": "p3_839"
+   },
+   "type": "DFF"
+  },
+  "C33": {
+   "page": 3,
+   "pins": {
+    "/Q": "IRQL_D2",
+    "CLK": "/WR_C000",
+    "D": "CPU_D2_IN",
+    "Q": "p3_844"
+   },
+   "type": "DFF"
+  },
+  "C4": {
+   "page": 1,
+   "pins": {
+    "A": "p1_598",
+    "Z": "PIN_CPU_D4_OUT"
+   },
+   "type": "BUF"
+  },
+  "C5": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D6_IN",
+    "LE": "/WR_REG4",
+    "Q": "REG4_D6",
+    "XQ": "p2_796"
+   },
+   "type": "LATCH"
+  },
+  "C6": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D5_IN",
+    "LE": "/WR_REG1",
+    "Q": "REG1_D5",
+    "XQ": "p2_656"
+   },
+   "type": "LATCH"
+  },
+  "C7": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D5_IN",
+    "LE": "/WR_REG8",
+    "Q": "REG8_D5",
+    "XQ": "p2_896"
+   },
+   "type": "LATCH"
+  },
+  "C8": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_760",
+    "A": "p5_255",
+    "B": "p5_269",
+    "D0": "REG0_D5",
+    "D1": "REG8_D5",
+    "D2": "REG1_D5",
+    "D3": "REG9_D5",
+    "Z": "CHRMUXA5"
+   },
+   "type": "MUX41N"
+  },
+  "C9": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_RW",
+    "Z": "RW"
+   },
+   "type": "BUF"
+  },
+  "D1": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_CPU_D2_IN",
+    "Z": "p1_292"
+   },
+   "type": "BUF"
+  },
+  "D10": {
+   "page": 5,
+   "pins": {
+    "A": "CHRMUXA1",
+    "B": "CHRMUXB1",
+    "S": "p5_845",
+    "Z": "p5_345"
+   },
+   "type": "MUX21"
+  },
+  "D11": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D1_IN",
+    "LE": "/WR_REG3",
+    "Q": "REG3_D1",
+    "XQ": "p2_768"
+   },
+   "type": "LATCH"
+  },
+  "D12": {
+   "page": 1,
+   "pins": {
+    "/E": "p1_343",
+    "A": "NREG_D2",
+    "B": "NREG_D1",
+    "C": "NREG_D0",
+    "X0": "p1_362",
+    "X1": "p1_407",
+    "X2": "p1_390",
+    "X3": "p1_428",
+    "X4": "p1_376",
+    "X5": "p1_421",
+    "X6": "p1_383",
+    "X7": "p1_357"
+   },
+   "type": "DEC3"
+  },
+  "D13": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_569",
+    "CLK": "WR_8000",
+    "D": "CPU_D2_IN",
+    "Q": "NREG_D2"
+   },
+   "type": "DFF"
+  },
+  "D14": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_575",
+    "CLK": "WR_8000",
+    "D": "CPU_D3_IN",
+    "Q": "p2_577"
+   },
+   "type": "DFF"
+  },
+  "D15": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_967",
+    "CLK": "/WR_REG6",
+    "D": "CPU_D4_IN",
+    "Q": "REG6_D4"
+   },
+   "type": "DFF"
+  },
+  "D16": {
+   "page": 5,
+   "pins": {
+    "A": "REG6_D4",
+    "B": "REGF_D4",
+    "S": "p5_125",
+    "Z": "p5_591"
+   },
+   "type": "MUX21"
+  },
+  "D17": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_1047",
+    "CLK": "/WR_REGF",
+    "D": "CPU_D4_IN",
+    "Q": "REGF_D4"
+   },
+   "type": "DFF"
+  },
+  "D18": {
+   "page": 2,
+   "pins": {
+    "A": "p2_577",
+    "Z": "NREG_D3"
+   },
+   "type": "BUF"
+  },
+  "D19": {
+   "page": 1,
+   "pins": {
+    "/E": "p1_486",
+    "A": "CPU_A14",
+    "B": "CPU_A13",
+    "C": "CPU_A0",
+    "X0": "p1_477",
+    "X1": "p1_491",
+    "X2": "/WR_A000",
+    "X3": "p1_507",
+    "X4": "p1_479",
+    "X5": "/WR_C001",
+    "X6": "/WR_E000",
+    "X7": "/WR_E001"
+   },
+   "type": "DEC3"
+  },
+  "D2": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_769",
+    "A": "p5_255",
+    "B": "p5_269",
+    "D0": "REG0_D4",
+    "D1": "REG8_D4",
+    "D2": "REG1_D4",
+    "D3": "REG9_D4",
+    "Z": "CHRMUXA4"
+   },
+   "type": "MUX41N"
+  },
+  "D20": {
+   "page": 3,
+   "pins": {
+    "/Q": "IRQL_D3",
+    "CLK": "/WR_C000",
+    "D": "CPU_D3_IN",
+    "Q": "p3_849"
+   },
+   "type": "DFF"
+  },
+  "D21": {
+   "page": 1,
+   "pins": {
+    "A": "p1_625",
+    "Z": "PIN_CPU_D0_OUT"
+   },
+   "type": "BUF"
+  },
+  "D3": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D4_IN",
+    "LE": "/WR_REG1",
+    "Q": "REG1_D4",
+    "XQ": "p2_660"
+   },
+   "type": "LATCH"
+  },
+  "D4": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D1_IN",
+    "LE": "/WR_REG9",
+    "Q": "REG9_D1",
+    "XQ": "p2_960"
+   },
+   "type": "LATCH"
+  },
+  "D5": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_787",
+    "A": "p5_255",
+    "B": "p5_269",
+    "D0": "REG0_D1",
+    "D1": "REG8_D1",
+    "D2": "REG1_D1",
+    "D3": "REG9_D1",
+    "Z": "CHRMUXA1"
+   },
+   "type": "MUX41N"
+  },
+  "D6": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D6_IN",
+    "LE": "/WR_REG3",
+    "Q": "REG3_D6",
+    "XQ": "p2_748"
+   },
+   "type": "LATCH"
+  },
+  "D7": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_706",
+    "A": "PPU_A10_BUF",
+    "B": "p5_737",
+    "D0": "REG2_D6",
+    "D1": "REG3_D6",
+    "D2": "REG4_D6",
+    "D3": "REG5_D6",
+    "Z": "CHRMUXB6"
+   },
+   "type": "MUX41N"
+  },
+  "D8": {
+   "page": 5,
+   "pins": {
+    "A": "CHRMUXA6",
+    "B": "CHRMUXB6",
+    "S": "p5_845",
+    "Z": "p5_825"
+   },
+   "type": "MUX21"
+  },
+  "D9": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_742",
+    "A": "PPU_A10_BUF",
+    "B": "p5_737",
+    "D0": "REG2_D1",
+    "D1": "REG3_D1",
+    "D2": "REG4_D1",
+    "D3": "REG5_D1",
+    "Z": "CHRMUXB1"
+   },
+   "type": "MUX41N"
+  },
+  "E1": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D4_IN",
+    "LE": "/WR_REG8",
+    "Q": "REG8_D4",
+    "XQ": "p2_900"
+   },
+   "type": "LATCH"
+  },
+  "E10": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D0_IN",
+    "LE": "/WR_REG3",
+    "Q": "REG3_D0",
+    "XQ": "p2_772"
+   },
+   "type": "LATCH"
+  },
+  "E11": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D6_IN",
+    "LE": "/WR_REG2",
+    "Q": "REG2_D6",
+    "XQ": "p2_700"
+   },
+   "type": "LATCH"
+  },
+  "E12": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D1_IN",
+    "LE": "/WR_REG4",
+    "Q": "REG4_D1",
+    "XQ": "p2_816"
+   },
+   "type": "LATCH"
+  },
+  "E13": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D1_IN",
+    "LE": "/WR_REG5",
+    "Q": "REG5_D1",
+    "XQ": "p2_864"
+   },
+   "type": "LATCH"
+  },
+  "E14": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D1_IN",
+    "LE": "/WR_REG2",
+    "Q": "REG2_D1",
+    "XQ": "p2_720"
+   },
+   "type": "LATCH"
+  },
+  "E15": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_563",
+    "CLK": "WR_8000",
+    "D": "CPU_D1_IN",
+    "Q": "NREG_D1"
+   },
+   "type": "DFF"
+  },
+  "E16": {
+   "page": 1,
+   "pins": {
+    "A": "p1_430",
+    "Z": "/WR_REG3"
+   },
+   "type": "INV"
+  },
+  "E17": {
+   "page": 1,
+   "pins": {
+    "A": "NREG_D3",
+    "B": "p1_376",
+    "Z": "p1_375"
+   },
+   "type": "NOR_2"
+  },
+  "E18": {
+   "page": 1,
+   "pins": {
+    "A": "NREG_D3",
+    "B": "p1_428",
+    "Z": "p1_430"
+   },
+   "type": "NOR_2"
+  },
+  "E19": {
+   "page": 1,
+   "pins": {
+    "A": "NREG_D3",
+    "B": "p1_390",
+    "Z": "p1_389"
+   },
+   "type": "NOR_2"
+  },
+  "E2": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_778",
+    "A": "p5_255",
+    "B": "p5_269",
+    "D0": "REG0_D6",
+    "D1": "REG8_D6",
+    "D2": "REG1_D6",
+    "D3": "REG9_D6",
+    "Z": "CHRMUXA6"
+   },
+   "type": "MUX41N"
+  },
+  "E20": {
+   "page": 1,
+   "pins": {
+    "A": "NREG_D3",
+    "B": "p1_421",
+    "Z": "p1_420"
+   },
+   "type": "NOR_2"
+  },
+  "E21": {
+   "page": 1,
+   "pins": {
+    "A": "p1_564",
+    "Z": "p1_559"
+   },
+   "type": "INV"
+  },
+  "E22": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_M2",
+    "Z": "M2"
+   },
+   "type": "BUF"
+  },
+  "E23": {
+   "page": 1,
+   "pins": {
+    "A": "p1_564",
+    "B": "RW",
+    "Z": "p1_496"
+   },
+   "type": "NOR_2"
+  },
+  "E24": {
+   "page": 1,
+   "pins": {
+    "A": "p1_496",
+    "B": "M2",
+    "Z": "p1_486"
+   },
+   "type": "NAND_2"
+  },
+  "E25": {
+   "page": 1,
+   "pins": {
+    "A": "WR_8001",
+    "B": "M2",
+    "Z": "p1_343"
+   },
+   "type": "NAND_2"
+  },
+  "E26": {
+   "page": 1,
+   "pins": {
+    "A": "p1_558",
+    "B": "p1_559",
+    "Z": "p1_560"
+   },
+   "type": "NAND_2"
+  },
+  "E27": {
+   "page": 1,
+   "pins": {
+    "A": "M2_BUF",
+    "B": "RW",
+    "Z": "p1_558"
+   },
+   "type": "AND_2"
+  },
+  "E28": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_551",
+    "CLK": "WR_8000",
+    "D": "CPU_D6_IN",
+    "Q": "CFG_D6"
+   },
+   "type": "DFF"
+  },
+  "E29": {
+   "page": 1,
+   "pins": {
+    "A": "M2",
+    "Z": "M2_BUF"
+   },
+   "type": "BUF"
+  },
+  "E3": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D6_IN",
+    "LE": "/WR_REG1",
+    "Q": "REG1_D6",
+    "XQ": "p2_652"
+   },
+   "type": "LATCH"
+  },
+  "E30": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_528",
+    "CLK": "WR_8000",
+    "D": "CPU_D4_IN",
+    "Q": "p2_530"
+   },
+   "type": "DFF"
+  },
+  "E31": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_1017",
+    "CLK": "/WR_REG7",
+    "D": "CPU_D4_IN",
+    "Q": "REG7_D4"
+   },
+   "type": "DFF"
+  },
+  "E32": {
+   "page": 5,
+   "pins": {
+    "A": "CPU_A14",
+    "B": "REG7_D4",
+    "Z": "p5_522"
+   },
+   "type": "OR_2"
+  },
+  "E33": {
+   "page": 1,
+   "pins": {
+    "A": "p1_477",
+    "Z": "WR_8000"
+   },
+   "type": "BUF"
+  },
+  "E34": {
+   "page": 1,
+   "pins": {
+    "A": "p1_491",
+    "Z": "WR_8001"
+   },
+   "type": "INV"
+  },
+  "E35": {
+   "page": 5,
+   "pins": {
+    "A": "p5_600",
+    "B": "p5_539",
+    "S": "CPU_A13",
+    "Z": "p5_541"
+   },
+   "type": "MUX21"
+  },
+  "E36": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_1002",
+    "CLK": "/WR_REG7",
+    "D": "CPU_D1_IN",
+    "Q": "REG7_D1"
+   },
+   "type": "DFF"
+  },
+  "E37": {
+   "page": 5,
+   "pins": {
+    "A": "CPU_A14",
+    "B": "REG7_D1",
+    "Z": "p5_539"
+   },
+   "type": "OR_2"
+  },
+  "E38": {
+   "page": 3,
+   "pins": {
+    "/R": "/WR_E000",
+    "/S": "/WR_E001",
+    "Q": "p3_636"
+   },
+   "type": "LATCHSR"
+  },
+  "E39": {
+   "page": 1,
+   "pins": {
+    "A": "p1_294",
+    "Z": "CPU_D3_IN"
+   },
+   "type": "BUF"
+  },
+  "E4": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D1_IN",
+    "LE": "/WR_REG0",
+    "Q": "REG0_D1",
+    "XQ": "p2_624"
+   },
+   "type": "LATCH"
+  },
+  "E40": {
+   "page": 3,
+   "pins": {
+    "/Q": "IRQL_D0",
+    "CLK": "/WR_C000",
+    "D": "CPU_D0_IN",
+    "Q": "p3_858"
+   },
+   "type": "DFF"
+  },
+  "E41": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_CPU_D0_IN",
+    "Z": "p1_288"
+   },
+   "type": "BUF"
+  },
+  "E42": {
+   "page": 1,
+   "pins": {
+    "A": "p1_288",
+    "Z": "CPU_D0_IN"
+   },
+   "type": "BUF"
+  },
+  "E5": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D1_IN",
+    "LE": "/WR_REG1",
+    "Q": "REG1_D1",
+    "XQ": "p2_672"
+   },
+   "type": "LATCH"
+  },
+  "E6": {
+   "page": 5,
+   "pins": {
+    "A": "p5_553",
+    "Z": "/PIN_PRG_A13"
+   },
+   "type": "INV"
+  },
+  "E7": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D1_IN",
+    "LE": "/WR_REG8",
+    "Q": "REG8_D1",
+    "XQ": "p2_912"
+   },
+   "type": "LATCH"
+  },
+  "E8": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D0_IN",
+    "LE": "/WR_REG9",
+    "Q": "REG9_D0",
+    "XQ": "p2_964"
+   },
+   "type": "LATCH"
+  },
+  "E9": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D0_IN",
+    "LE": "/WR_REG2",
+    "Q": "REG2_D0",
+    "XQ": "p2_724"
+   },
+   "type": "LATCH"
+  },
+  "F1": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D6_IN",
+    "LE": "/WR_REG0",
+    "Q": "REG0_D6",
+    "XQ": "p2_598"
+   },
+   "type": "LATCH"
+  },
+  "F10": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D0_IN",
+    "LE": "/WR_REG5",
+    "Q": "REG5_D0",
+    "XQ": "p2_868"
+   },
+   "type": "LATCH"
+  },
+  "F11": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D3_IN",
+    "LE": "/WR_REG2",
+    "Q": "REG2_D3",
+    "XQ": "p2_712"
+   },
+   "type": "LATCH"
+  },
+  "F12": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D3_IN",
+    "LE": "/WR_REG4",
+    "Q": "REG4_D3",
+    "XQ": "p2_808"
+   },
+   "type": "LATCH"
+  },
+  "F13": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_557",
+    "CLK": "WR_8000",
+    "D": "CPU_D0_IN",
+    "Q": "NREG_D0"
+   },
+   "type": "DFF"
+  },
+  "F14": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_751",
+    "A": "PPU_A10_BUF",
+    "B": "p5_737",
+    "D0": "REG2_D3",
+    "D1": "REG3_D3",
+    "D2": "REG4_D3",
+    "D3": "REG5_D3",
+    "Z": "CHRMUXB3"
+   },
+   "type": "MUX41N"
+  },
+  "F15": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1214",
+    "B": "p4_1215",
+    "Z": "p4_1861"
+   },
+   "type": "XOR_2"
+  },
+  "F16": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1289",
+    "B": "p4_1245",
+    "Z": "p4_1214"
+   },
+   "type": "XOR_2"
+  },
+  "F17": {
+   "page": 1,
+   "pins": {
+    "D": "CPU_D1_IN",
+    "LE": "/WR_A000",
+    "Q": "p1_548",
+    "XQ": "p1_549"
+   },
+   "type": "LATCH"
+  },
+  "F18": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1215",
+    "B": "p4_1245",
+    "Z": "p4_1122"
+   },
+   "type": "NAND_2"
+  },
+  "F19": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1245",
+    "B": "p4_1289",
+    "Z": "p4_1125"
+   },
+   "type": "NAND_2"
+  },
+  "F2": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D6_IN",
+    "LE": "/WR_REG8",
+    "Q": "REG8_D6",
+    "XQ": "p2_892"
+   },
+   "type": "LATCH"
+  },
+  "F20": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1125",
+    "B": "p4_1122",
+    "C": "p4_1118",
+    "Z": "p4_1165"
+   },
+   "type": "NAND_3"
+  },
+  "F21": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1215",
+    "B": "p4_1289",
+    "Z": "p4_1118"
+   },
+   "type": "NAND_2"
+  },
+  "F22": {
+   "page": 1,
+   "pins": {
+    "D": "CPU_D0_IN",
+    "LE": "/WR_A000",
+    "Q": "p1_543",
+    "XQ": "p1_544"
+   },
+   "type": "LATCH"
+  },
+  "F23": {
+   "page": 5,
+   "pins": {
+    "A": "CFG_D6",
+    "B": "CPU_A14",
+    "Z": "p5_125"
+   },
+   "type": "XOR_2"
+  },
+  "F24": {
+   "page": 3,
+   "pins": {
+    "/Q": "IRQL_D6",
+    "CLK": "/WR_C000",
+    "D": "CPU_D6_IN",
+    "Q": "p3_863"
+   },
+   "type": "DFF"
+  },
+  "F25": {
+   "page": 3,
+   "pins": {
+    "/Q": "IRQL_D4",
+    "CLK": "/WR_C000",
+    "D": "CPU_D4_IN",
+    "Q": "p3_868"
+   },
+   "type": "DFF"
+  },
+  "F26": {
+   "page": 1,
+   "pins": {
+    "A": "p1_290",
+    "Z": "CPU_D1_IN"
+   },
+   "type": "BUF"
+  },
+  "F27": {
+   "page": 1,
+   "pins": {
+    "A": "p1_669",
+    "Z": "PIN_CPU_D1_OUT"
+   },
+   "type": "BUF"
+  },
+  "F28": {
+   "page": 1,
+   "pins": {
+    "A": "p1_479",
+    "Z": "/WR_C000"
+   },
+   "type": "BUF"
+  },
+  "F29": {
+   "page": 3,
+   "pins": {
+    "/Q": "IRQL_D1",
+    "CLK": "/WR_C000",
+    "D": "CPU_D1_IN",
+    "Q": "p3_873"
+   },
+   "type": "DFF"
+  },
+  "F3": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D4_IN",
+    "LE": "/WR_REG0",
+    "Q": "REG0_D4",
+    "XQ": "p2_608"
+   },
+   "type": "LATCH"
+  },
+  "F30": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_647",
+    "CLK": "/WR_C001",
+    "D": "CPU_D0_IN",
+    "Q": "p3_649"
+   },
+   "type": "DFF"
+  },
+  "F31": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_CPU_D1_IN",
+    "Z": "p1_290"
+   },
+   "type": "BUF"
+  },
+  "F4": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D0_IN",
+    "LE": "/WR_REG8",
+    "Q": "REG8_D0",
+    "XQ": "p2_916"
+   },
+   "type": "LATCH"
+  },
+  "F5": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D0_IN",
+    "LE": "/WR_REG1",
+    "Q": "REG1_D0",
+    "XQ": "p2_676"
+   },
+   "type": "LATCH"
+  },
+  "F6": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D0_IN",
+    "LE": "/WR_REG0",
+    "Q": "REG0_D0",
+    "XQ": "p2_628"
+   },
+   "type": "LATCH"
+  },
+  "F7": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_683",
+    "A": "PPU_A10_BUF",
+    "B": "p5_737",
+    "D0": "REG2_D0",
+    "D1": "REG3_D0",
+    "D2": "REG4_D0",
+    "D3": "REG5_D0",
+    "Z": "CHRMUXB0"
+   },
+   "type": "MUX41N"
+  },
+  "F8": {
+   "page": 5,
+   "pins": {
+    "A": "CHRMUXA4",
+    "B": "CHRMUXB4",
+    "S": "p5_845",
+    "Z": "p5_333"
+   },
+   "type": "MUX21"
+  },
+  "F9": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D0_IN",
+    "LE": "/WR_REG4",
+    "Q": "REG4_D0",
+    "XQ": "p2_820"
+   },
+   "type": "LATCH"
+  },
+  "G1": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1673",
+    "B": "ROM_A2",
+    "Z": "p4_1714"
+   },
+   "type": "NAND_2"
+  },
+  "G10": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_805",
+    "A": "p5_255",
+    "B": "p5_269",
+    "D0": "p5_434",
+    "D1": "REG8_D0",
+    "D2": "p5_441",
+    "D3": "REG9_D0",
+    "Z": "CHRMUXA0"
+   },
+   "type": "MUX41N"
+  },
+  "G11": {
+   "page": 1,
+   "pins": {
+    "A": "p1_389",
+    "Z": "/WR_REG2"
+   },
+   "type": "INV"
+  },
+  "G12": {
+   "page": 1,
+   "pins": {
+    "A": "p1_375",
+    "Z": "/WR_REG4"
+   },
+   "type": "INV"
+  },
+  "G13": {
+   "page": 5,
+   "pins": {
+    "A": "CHRMUXA0",
+    "B": "CHRMUXB0",
+    "S": "p5_845",
+    "Z": "p5_337"
+   },
+   "type": "MUX21"
+  },
+  "G14": {
+   "page": 5,
+   "pins": {
+    "A": "PPU_A10_BUF",
+    "B": "REG1_D0",
+    "S": "CHRMODE",
+    "Z": "p5_441"
+   },
+   "type": "MUX21"
+  },
+  "G15": {
+   "page": 1,
+   "pins": {
+    "A": "p1_420",
+    "Z": "/WR_REG5"
+   },
+   "type": "INV"
+  },
+  "G16": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_545",
+    "CLK": "WR_8000",
+    "D": "CPU_D7_IN",
+    "Q": "CFG_D7"
+   },
+   "type": "DFF"
+  },
+  "G17": {
+   "page": 2,
+   "pins": {
+    "/Q": "p2_539",
+    "CLK": "WR_8000",
+    "D": "CPU_D5_IN",
+    "Q": "CHRMODE"
+   },
+   "type": "DFF"
+  },
+  "G18": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1828",
+    "Z": "PIN_CPU_D_OE"
+   },
+   "type": "INV"
+  },
+  "G19": {
+   "page": 5,
+   "pins": {
+    "A": "CHRMUXA7",
+    "B": "CHRMUXB7",
+    "S": "p5_845",
+    "Z": "p5_357"
+   },
+   "type": "MUX21"
+  },
+  "G2": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1685",
+    "B": "p4_1683",
+    "Z": "p4_1693"
+   },
+   "type": "NOR_2"
+  },
+  "G20": {
+   "page": 5,
+   "pins": {
+    "A": "CFG_D7",
+    "B": "PPU_A12",
+    "Z": "p5_845"
+   },
+   "type": "XOR_2"
+  },
+  "G21": {
+   "page": 4,
+   "pins": {
+    "A": "/PCRST",
+    "Z": "p4_1572"
+   },
+   "type": "INV"
+  },
+  "G22": {
+   "page": 5,
+   "pins": {
+    "A": "PPU_A11",
+    "Z": "p5_737"
+   },
+   "type": "BUF"
+  },
+  "G23": {
+   "page": 5,
+   "pins": {
+    "A": "PPU_A11",
+    "Z": "p5_269"
+   },
+   "type": "BUF"
+  },
+  "G24": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1412",
+    "B": "J20",
+    "Z": "RAM_CTRL1"
+   },
+   "type": "NAND_2"
+  },
+  "G25": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1437",
+    "Z": "p4_1412"
+   },
+   "type": "BUF"
+  },
+  "G26": {
+   "page": 5,
+   "pins": {
+    "A": "CHRMUXA3",
+    "B": "CHRMUXB3",
+    "S": "p5_845",
+    "Z": "p5_329"
+   },
+   "type": "MUX21"
+  },
+  "G27": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1355",
+    "Z": "p4_1437"
+   },
+   "type": "BUF"
+  },
+  "G28": {
+   "page": 4,
+   "pins": {
+    "A": "J20",
+    "Z": "p4_1470"
+   },
+   "type": "BUF"
+  },
+  "G29": {
+   "page": 1,
+   "pins": {
+    "A": "p1_578",
+    "B": "p1_548",
+    "C": "p1_538",
+    "Z": "p1_520"
+   },
+   "type": "NAND_3"
+  },
+  "G3": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1712",
+    "B": "p4_1714",
+    "Z": "p4_1581"
+   },
+   "type": "XOR_2"
+  },
+  "G30": {
+   "page": 1,
+   "pins": {
+    "A": "p1_578",
+    "B": "p1_434",
+    "Z": "p1_437"
+   },
+   "type": "NAND_2"
+  },
+  "G31": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1113",
+    "B": "L14",
+    "Z": "p4_1114"
+   },
+   "type": "NOR_2"
+  },
+  "G32": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1114",
+    "Z": "p4_1215"
+   },
+   "type": "INV"
+  },
+  "G33": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1166",
+    "Z": "p4_1209"
+   },
+   "type": "INV"
+  },
+  "G34": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1090",
+    "B": "p4_1401",
+    "S": "IR5",
+    "Z": "p4_1245"
+   },
+   "type": "MUX21"
+  },
+  "G35": {
+   "page": 1,
+   "pins": {
+    "A": "p1_548",
+    "B": "p1_538",
+    "Z": "p1_434"
+   },
+   "type": "NAND_2"
+  },
+  "G36": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1185",
+    "B": "p4_1245",
+    "S": "OPX0",
+    "Z": "p4_1181"
+   },
+   "type": "MUX21"
+  },
+  "G37": {
+   "page": 4,
+   "pins": {
+    "A": "p4_887",
+    "B": "p4_1113",
+    "Z": "p4_891"
+   },
+   "type": "NOR_2"
+  },
+  "G38": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1165",
+    "B": "p4_1113",
+    "Z": "p4_1166"
+   },
+   "type": "NOR_2"
+  },
+  "G39": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1162",
+    "B": "p4_1102",
+    "C": "p4_1105",
+    "Z": "p4_1185"
+   },
+   "type": "NAND_3"
+  },
+  "G4": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_ROMSEL",
+    "Z": "p1_564"
+   },
+   "type": "BUF"
+  },
+  "G40": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1227",
+    "B": "p4_1277",
+    "Z": "p4_1162"
+   },
+   "type": "NAND_2"
+  },
+  "G41": {
+   "page": 1,
+   "pins": {
+    "A": "PPU_A10",
+    "B": "p1_538",
+    "S": "p1_543",
+    "Z": "p1_536"
+   },
+   "type": "MUX21"
+  },
+  "G42": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1239",
+    "B": "p4_1227",
+    "Z": "p4_1102"
+   },
+   "type": "NAND_2"
+  },
+  "G43": {
+   "page": 4,
+   "pins": {
+    "A": "p4_925",
+    "Z": "p4_1227"
+   },
+   "type": "INV"
+  },
+  "G44": {
+   "page": 3,
+   "pins": {
+    "A": "p3_613",
+    "Z": "PIN_IRQ_OC"
+   },
+   "type": "INV"
+  },
+  "G45": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1239",
+    "B": "p4_1277",
+    "Z": "p4_1105"
+   },
+   "type": "NAND_2"
+  },
+  "G46": {
+   "page": 3,
+   "pins": {
+    "A": "M2_BUF",
+    "Z": "p3_609"
+   },
+   "type": "INV"
+  },
+  "G47": {
+   "page": 4,
+   "pins": {
+    "A": "p4_921",
+    "B": "p4_1113",
+    "Z": "p4_925"
+   },
+   "type": "NOR_2"
+  },
+  "G48": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1277",
+    "B": "p4_1239",
+    "Z": "p4_1226"
+   },
+   "type": "XOR_2"
+  },
+  "G49": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_605",
+    "CLK": "p3_609",
+    "D": "p3_624",
+    "Q": "p3_607"
+   },
+   "type": "DFF"
+  },
+  "G5": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1683",
+    "B": "p4_1685",
+    "Z": "p4_1643"
+   },
+   "type": "XOR_2"
+  },
+  "G50": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_613",
+    "/RESET": "p3_636",
+    "CLK": "p3_607",
+    "D": "VCC",
+    "Q": "p3_600"
+   },
+   "type": "DFFR"
+  },
+  "G51": {
+   "page": 1,
+   "pins": {
+    "A": "p1_632",
+    "Z": "PIN_CPU_D3_OUT"
+   },
+   "type": "BUF"
+  },
+  "G52": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_555",
+    "/RESET": "/WR_C001",
+    "CLK": "p3_563",
+    "D": "p3_555",
+    "Q": "p3_573"
+   },
+   "type": "DFFR"
+  },
+  "G53": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_CPU_D3_IN",
+    "Z": "p1_294"
+   },
+   "type": "BUF"
+  },
+  "G6": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1714",
+    "B": "p4_1712",
+    "Z": "p4_1718"
+   },
+   "type": "NOR_2"
+  },
+  "G7": {
+   "page": 1,
+   "pins": {
+    "A": "ROM_A2",
+    "B": "ROM_A6",
+    "S": "p1_589",
+    "Z": "p1_602"
+   },
+   "type": "MUX21"
+  },
+  "G8": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1718",
+    "B": "ROM_A4",
+    "Z": "p4_1685"
+   },
+   "type": "NAND_2"
+  },
+  "G9": {
+   "page": 5,
+   "pins": {
+    "A": "PPU_A10_BUF",
+    "B": "REG0_D0",
+    "S": "CHRMODE",
+    "Z": "p5_434"
+   },
+   "type": "MUX21"
+  },
+  "H1": {
+   "page": 1,
+   "pins": {
+    "A": "ROM_A3",
+    "B": "ROM_A7",
+    "S": "p1_589",
+    "Z": "p1_590"
+   },
+   "type": "MUX21"
+  },
+  "H10": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D10",
+    "LE": "p4_687",
+    "Q": "IR10",
+    "XQ": "/IR10"
+   },
+   "type": "LATCH"
+  },
+  "H11": {
+   "page": 4,
+   "pins": {
+    "A": "/IR11",
+    "B": "IR10",
+    "Z": "OP2"
+   },
+   "type": "NOR_2"
+  },
+  "H12": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D11",
+    "LE": "p4_687",
+    "Q": "IR11",
+    "XQ": "/IR11"
+   },
+   "type": "LATCH"
+  },
+  "H13": {
+   "page": 4,
+   "pins": {
+    "A": "IR11",
+    "B": "IR10",
+    "Z": "OP0"
+   },
+   "type": "NOR_2"
+  },
+  "H14": {
+   "page": 4,
+   "pins": {
+    "A": "OP0",
+    "Z": "p4_911"
+   },
+   "type": "INV"
+  },
+  "H15": {
+   "page": 4,
+   "pins": {
+    "A": "p4_911",
+    "B": "/IR2",
+    "Z": "p4_1113"
+   },
+   "type": "NOR_2"
+  },
+  "H16": {
+   "page": 1,
+   "pins": {
+    "A": "p1_578",
+    "B": "p1_572",
+    "Z": "p1_575"
+   },
+   "type": "OR_2"
+  },
+  "H17": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_NC_20-21_IN",
+    "Z": "p1_572"
+   },
+   "type": "BUF"
+  },
+  "H18": {
+   "page": 4,
+   "pins": {
+    "/Q": "p4_1754",
+    "/RESET": "/PCRST",
+    "CLK": "K17",
+    "D": "p4_1188",
+    "Q": "p4_1191"
+   },
+   "type": "DFFR"
+  },
+  "H19": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1191",
+    "B": "p4_1181",
+    "S": "p4_1178",
+    "Z": "p4_1188"
+   },
+   "type": "MUX21"
+  },
+  "H2": {
+   "page": 4,
+   "pins": {
+    "/LD": "p4_1619",
+    "/Q": "p4_1712",
+    "CLK": "PCCLK",
+    "CLR": "p4_1572",
+    "D": "IR3",
+    "IN": "p4_1581",
+    "Q": "ROM_A3"
+   },
+   "type": "CNTCELL"
+  },
+  "H20": {
+   "page": 4,
+   "pins": {
+    "A": "J18_XQ",
+    "B": "p4_1353",
+    "Z": "p4_1355"
+   },
+   "type": "NAND_2"
+  },
+  "H21": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1362",
+    "B": "J18_XQ",
+    "Z": "p4_536"
+   },
+   "type": "NAND_2"
+  },
+  "H22": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1085",
+    "B": "p4_1389",
+    "S": "IR5",
+    "Z": "p4_1251"
+   },
+   "type": "MUX21"
+  },
+  "H23": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1313",
+    "B": "p4_1251",
+    "Z": "p4_1208"
+   },
+   "type": "XOR_2"
+  },
+  "H24": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1313",
+    "B": "p4_1209",
+    "Z": "p4_884"
+   },
+   "type": "NAND_2"
+  },
+  "H25": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1251",
+    "B": "p4_1209",
+    "Z": "p4_885"
+   },
+   "type": "NAND_2"
+  },
+  "H26": {
+   "page": 4,
+   "pins": {
+    "A": "p4_884",
+    "B": "p4_885",
+    "C": "p4_883",
+    "Z": "p4_887"
+   },
+   "type": "NAND_3"
+  },
+  "H27": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1313",
+    "B": "p4_1251",
+    "Z": "p4_883"
+   },
+   "type": "NAND_2"
+  },
+  "H28": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1208",
+    "B": "p4_1209",
+    "Z": "p4_1869"
+   },
+   "type": "XOR_2"
+  },
+  "H29": {
+   "page": 4,
+   "pins": {
+    "D": "RAM_D0_IN",
+    "LE": "p4_536",
+    "Q": "p4_1421",
+    "XQ": "p4_1422"
+   },
+   "type": "LATCH"
+  },
+  "H3": {
+   "page": 1,
+   "pins": {
+    "A": "ROM_A0",
+    "B": "ROM_A4",
+    "S": "p1_589",
+    "Z": "p1_598"
+   },
+   "type": "MUX21"
+  },
+  "H30": {
+   "page": 4,
+   "pins": {
+    "D": "RAM_D3_IN",
+    "LE": "p4_536",
+    "Q": "p4_1416",
+    "XQ": "p4_1417"
+   },
+   "type": "LATCH"
+  },
+  "H31": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1283",
+    "B": "p4_1416",
+    "S": "IR6",
+    "Z": "p4_1277"
+   },
+   "type": "MUX21"
+  },
+  "H32": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1226",
+    "B": "p4_1227",
+    "Z": "p4_1857"
+   },
+   "type": "XOR_2"
+  },
+  "H33": {
+   "page": 1,
+   "pins": {
+    "A": "p1_437",
+    "Z": "/PIN_NC_28_29"
+   },
+   "type": "INV"
+  },
+  "H34": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_PPU_A11",
+    "Z": "p1_538"
+   },
+   "type": "BUF"
+  },
+  "H35": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_435",
+    "/RESET": "p3_432",
+    "CLK": "p3_885",
+    "D": "p3_432",
+    "Q": "p3_440"
+   },
+   "type": "DFFR"
+  },
+  "H36": {
+   "page": 3,
+   "pins": {
+    "A": "M2_BUF",
+    "Z": "p3_885"
+   },
+   "type": "INV"
+  },
+  "H37": {
+   "page": 3,
+   "pins": {
+    "A": "p3_617",
+    "B": "p3_573",
+    "S": "p3_649",
+    "Z": "p3_593"
+   },
+   "type": "MUX21"
+  },
+  "H38": {
+   "page": 1,
+   "pins": {
+    "A": "p1_536",
+    "Z": "/PIN_CIRAM_A10"
+   },
+   "type": "INV"
+  },
+  "H39": {
+   "page": 3,
+   "pins": {
+    "A": "M2_BUF",
+    "Z": "p3_887"
+   },
+   "type": "INV"
+  },
+  "H4": {
+   "page": 1,
+   "pins": {
+    "A": "p1_575",
+    "Z": "/PIN_NC_11_12"
+   },
+   "type": "INV"
+  },
+  "H40": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_563",
+    "/RESET": "/WR_C001",
+    "CLK": "M2_BUF",
+    "D": "p3_563",
+    "Q": "p3_565"
+   },
+   "type": "DFFR"
+  },
+  "H41": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_617",
+    "CLK": "M2_BUF",
+    "D": "p3_616",
+    "Q": "p3_619"
+   },
+   "type": "DFF"
+  },
+  "H5": {
+   "page": 4,
+   "pins": {
+    "/LD": "p4_1619",
+    "/Q": "p4_1683",
+    "CLK": "PCCLK",
+    "CLR": "p4_1572",
+    "D": "IR5",
+    "IN": "p4_1643",
+    "Q": "ROM_A5"
+   },
+   "type": "CNTCELL"
+  },
+  "H6": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D4_IN",
+    "LE": "/WR_REG2",
+    "Q": "REG2_D4",
+    "XQ": "p2_708"
+   },
+   "type": "LATCH"
+  },
+  "H7": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D4_IN",
+    "LE": "/WR_REG3",
+    "Q": "REG3_D4",
+    "XQ": "p2_756"
+   },
+   "type": "LATCH"
+  },
+  "H8": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_697",
+    "A": "PPU_A10_BUF",
+    "B": "p5_737",
+    "D0": "REG2_D4",
+    "D1": "REG3_D4",
+    "D2": "REG4_D4",
+    "D3": "REG5_D4",
+    "Z": "CHRMUXB4"
+   },
+   "type": "MUX41N"
+  },
+  "H9": {
+   "page": 4,
+   "pins": {
+    "A": "/IR11",
+    "B": "IR10",
+    "Z": "p4_1086"
+   },
+   "type": "NAND_2"
+  },
+  "J1": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1586",
+    "B": "p4_1673",
+    "Z": "p4_1590"
+   },
+   "type": "XNOR"
+  },
+  "J10": {
+   "page": 4,
+   "pins": {
+    "A": "IR3",
+    "B": "/OP3",
+    "C": "/IR10",
+    "D": "p4_1131",
+    "Z": "p4_562"
+   },
+   "type": "NAND_4"
+  },
+  "J11": {
+   "page": 4,
+   "pins": {
+    "A": "/IR0",
+    "B": "p4_1086",
+    "Z": "p4_1090"
+   },
+   "type": "NOR_2"
+  },
+  "J12": {
+   "page": 4,
+   "pins": {
+    "A": "IR4",
+    "B": "/OP3",
+    "C": "/IR11",
+    "Z": "p4_1178"
+   },
+   "type": "AND_3"
+  },
+  "J13": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D8",
+    "LE": "p4_687",
+    "Q": "IR8",
+    "XQ": "/IR8"
+   },
+   "type": "LATCH"
+  },
+  "J14": {
+   "page": 4,
+   "pins": {
+    "A": "/IR8",
+    "B": "/IR7",
+    "Z": "OPX3"
+   },
+   "type": "NOR_2"
+  },
+  "J15": {
+   "page": 4,
+   "pins": {
+    "A": "IR7",
+    "B": "IR8",
+    "C": "IR9",
+    "Z": "OPX0"
+   },
+   "type": "NOR_3"
+  },
+  "J16": {
+   "page": 4,
+   "pins": {
+    "A": "OPX0",
+    "B": "IR8",
+    "C": "OP3",
+    "Z": "p4_1362"
+   },
+   "type": "NOR_3"
+  },
+  "J17": {
+   "page": 4,
+   "pins": {
+    "A": "J20",
+    "Z": "p4_1131"
+   },
+   "type": "INV"
+  },
+  "J18": {
+   "page": 4,
+   "pins": {
+    "D": "p4_1334",
+    "LE": "p4_1266",
+    "Q": "J18",
+    "XQ": "J18_XQ"
+   },
+   "type": "LATCH"
+  },
+  "J19": {
+   "page": 1,
+   "pins": {
+    "A": "J18",
+    "Z": "p1_589"
+   },
+   "type": "INV"
+  },
+  "J2": {
+   "page": 4,
+   "pins": {
+    "/LD": "p4_1619",
+    "/Q": "p4_1586",
+    "CLK": "PCCLK",
+    "CLR": "p4_1572",
+    "D": "IR2",
+    "IN": "p4_1590",
+    "Q": "ROM_A2"
+   },
+   "type": "CNTCELL"
+  },
+  "J20": {
+   "page": 4,
+   "pins": {
+    "A": "M26_XQ",
+    "B": "p4_1380",
+    "Z": "J20"
+   },
+   "type": "NOR_2"
+  },
+  "J21": {
+   "page": 4,
+   "pins": {
+    "A": "J20",
+    "B": "M29_XQ",
+    "Z": "p4_1380"
+   },
+   "type": "NOR_2"
+  },
+  "J22": {
+   "page": 4,
+   "pins": {
+    "A": "OPX0",
+    "Z": "p4_1467"
+   },
+   "type": "INV"
+  },
+  "J23": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1754",
+    "Z": "CARRY"
+   },
+   "type": "INV"
+  },
+  "J24": {
+   "page": 4,
+   "pins": {
+    "A": "/IR7",
+    "B": "p4_1467",
+    "C": "M29_XQ",
+    "D": "/OP3",
+    "E": "p4_1470",
+    "Z": "RAM_CTRL2"
+   },
+   "type": "NAND_5"
+  },
+  "J25": {
+   "page": 4,
+   "pins": {
+    "A": "K17_XQ",
+    "B": "/OP3",
+    "Z": "p4_1255"
+   },
+   "type": "NAND_2"
+  },
+  "J26": {
+   "page": 4,
+   "pins": {
+    "A": "/OP3",
+    "B": "J18_XQ",
+    "C": "OPX3",
+    "Z": "p4_1476"
+   },
+   "type": "NAND_3"
+  },
+  "J27": {
+   "page": 4,
+   "pins": {
+    "A": "OPX3",
+    "B": "M29_XQ",
+    "Z": "p4_1353"
+   },
+   "type": "NAND_2"
+  },
+  "J28": {
+   "page": 4,
+   "pins": {
+    "A": "L21",
+    "B": "p4_1326",
+    "Z": "p4_1334"
+   },
+   "type": "NAND_2"
+  },
+  "J29": {
+   "page": 1,
+   "pins": {
+    "A": "RAM_CTRL2",
+    "B": "RAM_D0_IN",
+    "S": "p1_589",
+    "Z": "p1_625"
+   },
+   "type": "MUX21"
+  },
+  "J3": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1630",
+    "B": "p4_1718",
+    "Z": "p4_1634"
+   },
+   "type": "XNOR"
+  },
+  "J30": {
+   "page": 3,
+   "pins": {
+    "A": "PPU_A12",
+    "Z": "p3_426"
+   },
+   "type": "INV"
+  },
+  "J31": {
+   "page": 4,
+   "pins": {
+    "D": "p4_1861",
+    "LE": "p4_1255",
+    "Q": "RAM_D0_IN",
+    "XQ": "p4_1863"
+   },
+   "type": "LATCH"
+  },
+  "J32": {
+   "page": 1,
+   "pins": {
+    "A": "RAM_CTRL1",
+    "B": "RAM_D1_IN",
+    "S": "p1_589",
+    "Z": "p1_669"
+   },
+   "type": "MUX21"
+  },
+  "J33": {
+   "page": 4,
+   "pins": {
+    "D": "p4_1869",
+    "LE": "p4_1255",
+    "Q": "RAM_D1_IN",
+    "XQ": "p4_1871"
+   },
+   "type": "LATCH"
+  },
+  "J34": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1295",
+    "B": "p4_1421",
+    "S": "IR6",
+    "Z": "p4_1289"
+   },
+   "type": "MUX21"
+  },
+  "J35": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1319",
+    "B": "p4_1431",
+    "S": "IR6",
+    "Z": "p4_1313"
+   },
+   "type": "MUX21"
+  },
+  "J36": {
+   "page": 4,
+   "pins": {
+    "D": "RAM_D1_IN",
+    "LE": "p4_536",
+    "Q": "p4_1431",
+    "XQ": "p4_1432"
+   },
+   "type": "LATCH"
+  },
+  "J37": {
+   "page": 4,
+   "pins": {
+    "D": "RAM_D2_IN",
+    "LE": "p4_536",
+    "Q": "p4_1426",
+    "XQ": "p4_1427"
+   },
+   "type": "LATCH"
+  },
+  "J38": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_427",
+    "/RESET": "VCC",
+    "CLK": "p3_885",
+    "D": "p3_426",
+    "Q": "p3_432"
+   },
+   "type": "DFFR"
+  },
+  "J39": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_443",
+    "/RESET": "p3_440",
+    "CLK": "p3_885",
+    "D": "p3_440",
+    "Q": "p3_448"
+   },
+   "type": "DFFR"
+  },
+  "J4": {
+   "page": 4,
+   "pins": {
+    "/LD": "p4_1619",
+    "/Q": "p4_1630",
+    "CLK": "PCCLK",
+    "CLR": "p4_1572",
+    "D": "IR4",
+    "IN": "p4_1634",
+    "Q": "ROM_A4"
+   },
+   "type": "CNTCELL"
+  },
+  "J40": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_539",
+    "/RESET": "p3_536",
+    "CLK": "p3_887",
+    "D": "p3_536",
+    "Q": "p3_544"
+   },
+   "type": "DFFR"
+  },
+  "J41": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_547",
+    "/RESET": "p3_544",
+    "CLK": "p3_887",
+    "D": "p3_544",
+    "Q": "p3_616"
+   },
+   "type": "DFFR"
+  },
+  "J5": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D4_IN",
+    "LE": "/WR_REG5",
+    "Q": "REG5_D4",
+    "XQ": "p2_852"
+   },
+   "type": "LATCH"
+  },
+  "J6": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D4_IN",
+    "LE": "/WR_REG4",
+    "Q": "REG4_D4",
+    "XQ": "p2_804"
+   },
+   "type": "LATCH"
+  },
+  "J7": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D7_IN",
+    "LE": "/WR_REG3",
+    "Q": "REG3_D7",
+    "XQ": "p2_744"
+   },
+   "type": "LATCH"
+  },
+  "J8": {
+   "page": 4,
+   "pins": {
+    "A": "OP3",
+    "Z": "/OP3"
+   },
+   "type": "INV"
+  },
+  "J9": {
+   "page": 4,
+   "pins": {
+    "A": "/IR11",
+    "B": "/IR10",
+    "Z": "OP3"
+   },
+   "type": "NOR_2"
+  },
+  "K1": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1599",
+    "B": "p4_1693",
+    "Z": "p4_1603"
+   },
+   "type": "XNOR"
+  },
+  "K10": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1508",
+    "Z": "p4_1619"
+   },
+   "type": "INV"
+  },
+  "K11": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D9",
+    "LE": "p4_687",
+    "Q": "IR9",
+    "XQ": "/IR9"
+   },
+   "type": "LATCH"
+  },
+  "K12": {
+   "page": 4,
+   "pins": {
+    "A": "/IR7",
+    "B": "p4_1748",
+    "Z": "p4_1730"
+   },
+   "type": "NAND_2"
+  },
+  "K13": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D7",
+    "LE": "p4_687",
+    "Q": "IR7",
+    "XQ": "/IR7"
+   },
+   "type": "LATCH"
+  },
+  "K14": {
+   "page": 4,
+   "pins": {
+    "A": "IR9",
+    "B": "CARRY",
+    "C": "VCC",
+    "Z": "p4_1514"
+   },
+   "type": "AND_3"
+  },
+  "K14_1": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1514",
+    "B": "/OP3",
+    "Z": "p4_1508"
+   },
+   "type": "NOR_2"
+  },
+  "K15": {
+   "page": 4,
+   "pins": {
+    "A": "/IR2",
+    "B": "p4_1086",
+    "Z": "p4_1080"
+   },
+   "type": "NOR_2"
+  },
+  "K16": {
+   "page": 4,
+   "pins": {
+    "A": "/IR6",
+    "B": "p4_1748",
+    "Z": "p4_1725"
+   },
+   "type": "NAND_2"
+  },
+  "K17": {
+   "page": 4,
+   "pins": {
+    "D": "p4_1782",
+    "LE": "p4_1266",
+    "Q": "K17",
+    "XQ": "K17_XQ"
+   },
+   "type": "LATCH"
+  },
+  "K18": {
+   "page": 4,
+   "pins": {
+    "/Q": "p4_1746",
+    "/RESET": "/CICRST2",
+    "CLK": "L21_XQ",
+    "D": "VCC",
+    "Q": "p4_1748"
+   },
+   "type": "DFFR"
+  },
+  "K19": {
+   "page": 1,
+   "pins": {
+    "A": "L19_XQ",
+    "B": "RAM_D2_IN",
+    "S": "p1_589",
+    "Z": "p1_639"
+   },
+   "type": "MUX21"
+  },
+  "K2": {
+   "page": 5,
+   "pins": {
+    "A": "p5_618",
+    "Z": "p5_255"
+   },
+   "type": "INV"
+  },
+  "K20": {
+   "page": 4,
+   "pins": {
+    "A": "L21",
+    "B": "M29",
+    "Z": "p4_1782"
+   },
+   "type": "NAND_2"
+  },
+  "K21": {
+   "page": 4,
+   "pins": {
+    "D": "p4_1857",
+    "LE": "p4_1255",
+    "Q": "RAM_D3_IN",
+    "XQ": "p4_1859"
+   },
+   "type": "LATCH"
+  },
+  "K22": {
+   "page": 1,
+   "pins": {
+    "A": "L21",
+    "B": "RAM_D3_IN",
+    "S": "p1_589",
+    "Z": "p1_632"
+   },
+   "type": "MUX21"
+  },
+  "K23": {
+   "page": 4,
+   "pins": {
+    "D": "p4_1865",
+    "LE": "p4_1255",
+    "Q": "RAM_D2_IN",
+    "XQ": "p4_1867"
+   },
+   "type": "LATCH"
+  },
+  "K24": {
+   "page": 4,
+   "pins": {
+    "/R": "/PCRST",
+    "D": "RAM_D2_IN",
+    "LE": "p4_1476",
+    "Q": "p4_1560",
+    "XQ": "p4_868"
+   },
+   "type": "LATCHR"
+  },
+  "K25": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1307",
+    "B": "p4_1426",
+    "S": "IR6",
+    "Z": "p4_1301"
+   },
+   "type": "MUX21"
+  },
+  "K26": {
+   "page": 4,
+   "pins": {
+    "/R": "/PCRST",
+    "D": "RAM_D0_IN",
+    "LE": "p4_1476",
+    "Q": "p4_1567",
+    "XQ": "p4_878"
+   },
+   "type": "LATCHR"
+  },
+  "K27": {
+   "page": 4,
+   "pins": {
+    "A": "/IR9",
+    "B": "p4_868",
+    "Z": "p4_1307"
+   },
+   "type": "NOR_2"
+  },
+  "K28": {
+   "page": 4,
+   "pins": {
+    "A": "/IR9",
+    "B": "p4_863",
+    "Z": "p4_1283"
+   },
+   "type": "NOR_2"
+  },
+  "K29": {
+   "page": 4,
+   "pins": {
+    "A": "/IR9",
+    "B": "p4_878",
+    "Z": "p4_1295"
+   },
+   "type": "NOR_2"
+  },
+  "K3": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1672",
+    "B": "p4_1674",
+    "Z": "p4_1673"
+   },
+   "type": "NOR_2"
+  },
+  "K30": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_451",
+    "/RESET": "p3_448",
+    "CLK": "p3_885",
+    "D": "p3_448",
+    "Q": "p3_456"
+   },
+   "type": "DFFR"
+  },
+  "K31": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_459",
+    "/RESET": "p3_456",
+    "CLK": "p3_885",
+    "D": "p3_456",
+    "Q": "p3_464"
+   },
+   "type": "DFFR"
+  },
+  "K32": {
+   "page": 4,
+   "pins": {
+    "A": "/IR9",
+    "B": "p4_873",
+    "Z": "p4_1319"
+   },
+   "type": "NOR_2"
+  },
+  "K33": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_523",
+    "/RESET": "p3_520",
+    "CLK": "p3_887",
+    "D": "p3_520",
+    "Q": "p3_528"
+   },
+   "type": "DFFR"
+  },
+  "K34": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_531",
+    "/RESET": "p3_528",
+    "CLK": "p3_887",
+    "D": "p3_528",
+    "Q": "p3_536"
+   },
+   "type": "DFFR"
+  },
+  "K4": {
+   "page": 4,
+   "pins": {
+    "/LD": "p4_1619",
+    "/Q": "p4_1599",
+    "CLK": "PCCLK",
+    "CLR": "p4_1572",
+    "D": "p4_1725",
+    "IN": "p4_1603",
+    "Q": "ROM_A6"
+   },
+   "type": "CNTCELL"
+  },
+  "K5": {
+   "page": 4,
+   "pins": {
+    "/LD": "p4_1619",
+    "/Q": "p4_1672",
+    "CLK": "PCCLK",
+    "CLR": "p4_1572",
+    "D": "IR0",
+    "IN": "p4_1672",
+    "Q": "ROM_A0"
+   },
+   "type": "CNTCELL"
+  },
+  "K6": {
+   "page": 5,
+   "pins": {
+    "A": "CHRMODE",
+    "B": "PPU_A10",
+    "Z": "p5_618"
+   },
+   "type": "NAND_2"
+  },
+  "K7": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D7_IN",
+    "LE": "/WR_REG2",
+    "Q": "REG2_D7",
+    "XQ": "p2_696"
+   },
+   "type": "LATCH"
+  },
+  "K8": {
+   "page": 5,
+   "pins": {
+    "A": "PPU_A10",
+    "Z": "PPU_A10_BUF"
+   },
+   "type": "BUF"
+  },
+  "K9": {
+   "page": 5,
+   "pins": {
+    "/Z": "p5_733",
+    "A": "PPU_A10_BUF",
+    "B": "p5_737",
+    "D0": "REG2_D7",
+    "D1": "REG3_D7",
+    "D2": "REG4_D7",
+    "D3": "REG5_D7",
+    "Z": "CHRMUXB7"
+   },
+   "type": "MUX41N"
+  },
+  "L1": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D7_IN",
+    "LE": "/WR_REG4",
+    "Q": "REG4_D7",
+    "XQ": "p2_792"
+   },
+   "type": "LATCH"
+  },
+  "L10": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1769",
+    "B": "OP2",
+    "C": "IR4",
+    "Z": "p4_1766"
+   },
+   "type": "NAND_3"
+  },
+  "L11": {
+   "page": 4,
+   "pins": {
+    "A": "p4_940",
+    "Z": "p4_1015"
+   },
+   "type": "BUF"
+  },
+  "L12": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1752",
+    "B": "IR1",
+    "Z": "p4_1760"
+   },
+   "type": "XNOR"
+  },
+  "L13": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1760",
+    "B": "OP0",
+    "Z": "p4_1764"
+   },
+   "type": "NAND_2"
+  },
+  "L14": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1764",
+    "B": "p4_1766",
+    "Z": "L14"
+   },
+   "type": "NAND_2"
+  },
+  "L15": {
+   "page": 4,
+   "pins": {
+    "A": "p4_940",
+    "Z": "p4_687"
+   },
+   "type": "BUF"
+  },
+  "L16": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D6",
+    "LE": "p4_687",
+    "Q": "IR6",
+    "XQ": "/IR6"
+   },
+   "type": "LATCH"
+  },
+  "L17": {
+   "page": 4,
+   "pins": {
+    "A": "L19",
+    "B": "RAM_CTRL1",
+    "Z": "p4_1811"
+   },
+   "type": "OR_2"
+  },
+  "L18": {
+   "page": 4,
+   "pins": {
+    "A": "M29",
+    "B": "L19_XQ",
+    "Z": "p4_940"
+   },
+   "type": "NAND_2"
+  },
+  "L19": {
+   "page": 4,
+   "pins": {
+    "D": "p4_1328",
+    "LE": "p4_1266",
+    "Q": "L19",
+    "XQ": "L19_XQ"
+   },
+   "type": "LATCH"
+  },
+  "L2": {
+   "page": 5,
+   "pins": {
+    "A": "p5_337",
+    "Z": "/PIN_CHR_A10"
+   },
+   "type": "INV"
+  },
+  "L20": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1326",
+    "B": "L21_XQ",
+    "Z": "p4_1328"
+   },
+   "type": "NAND_2"
+  },
+  "L21": {
+   "page": 4,
+   "pins": {
+    "/Q": "L21_XQ",
+    "/RESET": "/CICRST2",
+    "CLK": "p4_1266",
+    "D": "M29",
+    "Q": "L21"
+   },
+   "type": "DFFR"
+  },
+  "L22": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1075",
+    "B": "p4_1397",
+    "S": "IR5",
+    "Z": "p4_1239"
+   },
+   "type": "MUX21"
+  },
+  "L23": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1080",
+    "B": "p4_1393",
+    "S": "IR5",
+    "Z": "p4_1233"
+   },
+   "type": "MUX21"
+  },
+  "L24": {
+   "page": 4,
+   "pins": {
+    "D": "RAMBANK",
+    "LE": "p4_1811",
+    "Q": "RAM_A4",
+    "XQ": "p4_1810"
+   },
+   "type": "LATCH"
+  },
+  "L25": {
+   "page": 4,
+   "pins": {
+    "/R": "/PCRST",
+    "D": "CARRY",
+    "LE": "p4_1555",
+    "Q": "RAMBANK",
+    "XQ": "p4_1554"
+   },
+   "type": "LATCHR"
+  },
+  "L26": {
+   "page": 4,
+   "pins": {
+    "A": "p4_891",
+    "Z": "p4_1221"
+   },
+   "type": "INV"
+  },
+  "L27": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1220",
+    "B": "p4_1221",
+    "Z": "p4_1865"
+   },
+   "type": "XOR_2"
+  },
+  "L28": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1301",
+    "B": "p4_1233",
+    "Z": "p4_1220"
+   },
+   "type": "XOR_2"
+  },
+  "L29": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1233",
+    "B": "p4_1221",
+    "Z": "p4_918"
+   },
+   "type": "NAND_2"
+  },
+  "L3": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1608",
+    "B": "p4_1689",
+    "Z": "p4_1612"
+   },
+   "type": "XOR_2"
+  },
+  "L30": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1301",
+    "B": "p4_1221",
+    "Z": "p4_919"
+   },
+   "type": "NAND_2"
+  },
+  "L31": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1233",
+    "B": "p4_1301",
+    "Z": "p4_917"
+   },
+   "type": "NAND_2"
+  },
+  "L32": {
+   "page": 4,
+   "pins": {
+    "A": "p4_918",
+    "B": "p4_919",
+    "C": "p4_917",
+    "Z": "p4_921"
+   },
+   "type": "NAND_3"
+  },
+  "L33": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_467",
+    "/RESET": "p3_464",
+    "CLK": "p3_885",
+    "D": "p3_464",
+    "Q": "p3_472"
+   },
+   "type": "DFFR"
+  },
+  "L34": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_475",
+    "/RESET": "p3_472",
+    "CLK": "p3_885",
+    "D": "p3_472",
+    "Q": "p3_480"
+   },
+   "type": "DFFR"
+  },
+  "L35": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_515",
+    "/RESET": "p3_512",
+    "CLK": "p3_887",
+    "D": "p3_512",
+    "Q": "p3_520"
+   },
+   "type": "DFFR"
+  },
+  "L36": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_507",
+    "/RESET": "p3_504",
+    "CLK": "p3_887",
+    "D": "p3_504",
+    "Q": "p3_512"
+   },
+   "type": "DFFR"
+  },
+  "L4": {
+   "page": 4,
+   "pins": {
+    "/LD": "p4_1619",
+    "/Q": "p4_1608",
+    "CLK": "PCCLK",
+    "CLR": "p4_1572",
+    "D": "p4_1730",
+    "IN": "p4_1612",
+    "Q": "ROM_A7"
+   },
+   "type": "CNTCELL"
+  },
+  "L5": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1674",
+    "B": "p4_1672",
+    "Z": "p4_1652"
+   },
+   "type": "XOR_2"
+  },
+  "L6": {
+   "page": 4,
+   "pins": {
+    "/LD": "p4_1619",
+    "/Q": "p4_1674",
+    "CLK": "PCCLK",
+    "CLR": "p4_1572",
+    "D": "IR1",
+    "IN": "p4_1652",
+    "Q": "ROM_A1"
+   },
+   "type": "CNTCELL"
+  },
+  "L7": {
+   "page": 1,
+   "pins": {
+    "A": "ROM_A1",
+    "B": "ROM_A5",
+    "S": "p1_589",
+    "Z": "p1_659"
+   },
+   "type": "MUX21"
+  },
+  "L8": {
+   "page": 2,
+   "pins": {
+    "D": "CPU_D7_IN",
+    "LE": "/WR_REG5",
+    "Q": "REG5_D7",
+    "XQ": "p2_840"
+   },
+   "type": "LATCH"
+  },
+  "L9": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D4",
+    "LE": "p4_1015",
+    "Q": "IR4",
+    "XQ": "p4_1036"
+   },
+   "type": "LATCH"
+  },
+  "M1": {
+   "page": 1,
+   "pins": {
+    "A": "p1_520",
+    "Z": "/PIN_NC_14_15"
+   },
+   "type": "INV"
+  },
+  "M10": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_PPU_A10",
+    "Z": "PPU_A10"
+   },
+   "type": "BUF"
+  },
+  "M11": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D5",
+    "LE": "p4_1015",
+    "Q": "IR5",
+    "XQ": "p4_1041"
+   },
+   "type": "LATCH"
+  },
+  "M12": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D1",
+    "LE": "p4_1015",
+    "Q": "IR1",
+    "XQ": "/IR1"
+   },
+   "type": "LATCH"
+  },
+  "M13": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1828",
+    "B": "CICRST",
+    "Z": "/CICRST2"
+   },
+   "type": "NAND_2"
+  },
+  "M14": {
+   "page": 4,
+   "pins": {
+    "A": "PIN_CICRST",
+    "Z": "CICRST"
+   },
+   "type": "BUF"
+  },
+  "M15": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D3",
+    "LE": "p4_1015",
+    "Q": "IR3",
+    "XQ": "/IR3"
+   },
+   "type": "LATCH"
+  },
+  "M16": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D2",
+    "LE": "p4_1015",
+    "Q": "IR2",
+    "XQ": "/IR2"
+   },
+   "type": "LATCH"
+  },
+  "M17": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1828",
+    "B": "CICRST",
+    "Z": "p4_1491"
+   },
+   "type": "AND_2"
+  },
+  "M17_1": {
+   "page": 4,
+   "pins": {
+    "A": "K17_XQ",
+    "B": "CICRST",
+    "Z": "p4_1494"
+   },
+   "type": "AND_2"
+  },
+  "M17_2": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1491",
+    "B": "p4_1494",
+    "Z": "/PCRST"
+   },
+   "type": "NOR_2"
+  },
+  "M18": {
+   "page": 4,
+   "pins": {
+    "A": "PIN_NC_19",
+    "Z": "p4_1828"
+   },
+   "type": "BUF"
+  },
+  "M19": {
+   "page": 4,
+   "pins": {
+    "/R": "/PCRST",
+    "D": "CARRY",
+    "LE": "p4_1524",
+    "Q": "p4_1522",
+    "XQ": "p4_1523"
+   },
+   "type": "LATCHR"
+  },
+  "M2": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_PPU_A12",
+    "Z": "PPU_A12"
+   },
+   "type": "BUF"
+  },
+  "M20": {
+   "page": 4,
+   "pins": {
+    "A": "CARRY",
+    "B": "IR0",
+    "Z": "p4_1752"
+   },
+   "type": "NAND_2"
+  },
+  "M21": {
+   "page": 4,
+   "pins": {
+    "A": "IR0",
+    "B": "OP2",
+    "C": "K17_XQ",
+    "Z": "p4_1555"
+   },
+   "type": "NAND_3"
+  },
+  "M22": {
+   "page": 4,
+   "pins": {
+    "A": "IR1",
+    "B": "OP2",
+    "C": "K17_XQ",
+    "Z": "p4_1524"
+   },
+   "type": "NAND_3"
+  },
+  "M23": {
+   "page": 4,
+   "pins": {
+    "A": "/IR1",
+    "B": "p4_1086",
+    "Z": "p4_1085"
+   },
+   "type": "NOR_2"
+  },
+  "M24": {
+   "page": 4,
+   "pins": {
+    "A": "OP2",
+    "B": "IR2",
+    "Z": "p4_854"
+   },
+   "type": "NAND_2"
+  },
+  "M25": {
+   "page": 4,
+   "pins": {
+    "A": "/IR3",
+    "B": "p4_1086",
+    "Z": "p4_1075"
+   },
+   "type": "NOR_2"
+  },
+  "M26": {
+   "page": 4,
+   "pins": {
+    "D": "p4_1331",
+    "LE": "p4_1266",
+    "Q": "p4_1456",
+    "XQ": "M26_XQ"
+   },
+   "type": "LATCH"
+  },
+  "M28": {
+   "page": 4,
+   "pins": {
+    "A": "PIN_CICCLK",
+    "Z": "p4_1266"
+   },
+   "type": "BUF"
+  },
+  "M29": {
+   "page": 4,
+   "pins": {
+    "/Q": "p4_1326",
+    "/RESET": "/CICRST2",
+    "CLK": "p4_1266",
+    "D": "L21_XQ",
+    "Q": "M29"
+   },
+   "type": "DFFR"
+  },
+  "M3": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1522",
+    "Z": "/PIN_CICDOUT"
+   },
+   "type": "INV"
+  },
+  "M30": {
+   "page": 4,
+   "pins": {
+    "A": "M29",
+    "B": "L21_XQ",
+    "Z": "p4_1331"
+   },
+   "type": "NAND_2"
+  },
+  "M31": {
+   "page": 4,
+   "pins": {
+    "A": "/PCRST",
+    "B": "p4_1782",
+    "Z": "ROM_EN?"
+   },
+   "type": "NAND_2"
+  },
+  "M32": {
+   "page": 4,
+   "pins": {
+    "D": "RAM_D1_OUT",
+    "LE": "p4_562",
+    "Q": "p4_1389",
+    "XQ": "p4_1390"
+   },
+   "type": "LATCH"
+  },
+  "M33": {
+   "page": 4,
+   "pins": {
+    "D": "RAM_D2_OUT",
+    "LE": "p4_562",
+    "Q": "p4_1393",
+    "XQ": "p4_1394"
+   },
+   "type": "LATCH"
+  },
+  "M34": {
+   "page": 4,
+   "pins": {
+    "D": "RAM_D3_OUT",
+    "LE": "p4_562",
+    "Q": "p4_1397",
+    "XQ": "p4_1398"
+   },
+   "type": "LATCH"
+  },
+  "M35": {
+   "page": 4,
+   "pins": {
+    "/R": "/PCRST",
+    "D": "RAM_D3_IN",
+    "LE": "p4_1476",
+    "Q": "p4_1535",
+    "XQ": "p4_863"
+   },
+   "type": "LATCHR"
+  },
+  "M36": {
+   "page": 4,
+   "pins": {
+    "D": "RAM_D0_OUT",
+    "LE": "p4_562",
+    "Q": "p4_1401",
+    "XQ": "p4_1402"
+   },
+   "type": "LATCH"
+  },
+  "M37": {
+   "page": 4,
+   "pins": {
+    "A": "p4_854",
+    "Z": "p4_876"
+   },
+   "type": "INV"
+  },
+  "M38": {
+   "page": 4,
+   "pins": {
+    "A": "p4_876",
+    "B": "p4_863",
+    "Z": "RAM_A3"
+   },
+   "type": "NOR_2"
+  },
+  "M39": {
+   "page": 4,
+   "pins": {
+    "/R": "/PCRST",
+    "D": "RAM_D1_IN",
+    "LE": "p4_1476",
+    "Q": "p4_1542",
+    "XQ": "p4_873"
+   },
+   "type": "LATCHR"
+  },
+  "M4": {
+   "page": 4,
+   "pins": {
+    "A": "PIN_CICDIN",
+    "Z": "p4_1769"
+   },
+   "type": "BUF"
+  },
+  "M40": {
+   "page": 4,
+   "pins": {
+    "A": "p4_876",
+    "B": "p4_868",
+    "Z": "RAM_A2"
+   },
+   "type": "NOR_2"
+  },
+  "M41": {
+   "page": 5,
+   "pins": {
+    "A": "p5_357",
+    "Z": "/PIN_CHR_A17"
+   },
+   "type": "INV"
+  },
+  "M42": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_483",
+    "/RESET": "p3_480",
+    "CLK": "p3_885",
+    "D": "p3_480",
+    "Q": "p3_488"
+   },
+   "type": "DFFR"
+  },
+  "M43": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_491",
+    "/RESET": "p3_488",
+    "CLK": "p3_887",
+    "D": "p3_488",
+    "Q": "p3_496"
+   },
+   "type": "DFFR"
+  },
+  "M44": {
+   "page": 4,
+   "pins": {
+    "A": "p4_876",
+    "B": "p4_873",
+    "Z": "RAM_A1"
+   },
+   "type": "NOR_2"
+  },
+  "M45": {
+   "page": 4,
+   "pins": {
+    "A": "p4_876",
+    "B": "p4_878",
+    "Z": "RAM_A0"
+   },
+   "type": "NOR_2"
+  },
+  "M46": {
+   "page": 5,
+   "pins": {
+    "A": "p5_329",
+    "Z": "/PIN_CHR_A13"
+   },
+   "type": "INV"
+  },
+  "M47": {
+   "page": 3,
+   "pins": {
+    "A": "/WR_C001",
+    "Z": "p3_724"
+   },
+   "type": "INV"
+  },
+  "M48": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_499",
+    "/RESET": "p3_496",
+    "CLK": "p3_887",
+    "D": "p3_496",
+    "Q": "p3_504"
+   },
+   "type": "DFFR"
+  },
+  "M6": {
+   "page": 4,
+   "pins": {
+    "D": "ROM_D0",
+    "LE": "p4_1015",
+    "Q": "IR0",
+    "XQ": "/IR0"
+   },
+   "type": "LATCH"
+  },
+  "M7": {
+   "page": 4,
+   "pins": {
+    "A": "p4_1693",
+    "B": "ROM_A6",
+    "Z": "p4_1689"
+   },
+   "type": "NAND_2"
+  },
+  "M8": {
+   "page": 4,
+   "pins": {
+    "A": "M26_XQ",
+    "Z": "PCCLK"
+   },
+   "type": "INV"
+  },
+  "M9": {
+   "page": 1,
+   "pins": {
+    "A": "PIN_NC_12-13",
+    "Z": "p1_578"
+   },
+   "type": "BUF"
+  },
+  "N1": {
+   "page": 3,
+   "pins": {
+    "/LD": "p3_654",
+    "/Q": "p3_231",
+    "CLK": "p3_378",
+    "CLR": "p3_724",
+    "D": "IRQL_D1",
+    "IN": "p3_696",
+    "Q": "p3_694"
+   },
+   "type": "CNTCELL"
+  },
+  "N2": {
+   "page": 3,
+   "pins": {
+    "/LD": "p3_654",
+    "/Q": "p3_686",
+    "CLK": "p3_378",
+    "CLR": "p3_724",
+    "D": "IRQL_D0",
+    "IN": "p3_686",
+    "Q": "p3_704"
+   },
+   "type": "CNTCELL"
+  },
+  "N3": {
+   "page": 3,
+   "pins": {
+    "A": "p3_231",
+    "B": "p3_686",
+    "Z": "p3_696"
+   },
+   "type": "XOR_2"
+  },
+  "P1": {
+   "page": 3,
+   "pins": {
+    "/LD": "p3_654",
+    "/Q": "p3_353",
+    "CLK": "p3_378",
+    "CLR": "p3_724",
+    "D": "IRQL_D7",
+    "IN": "p3_722",
+    "Q": "p3_720"
+   },
+   "type": "CNTCELL"
+  },
+  "P2": {
+   "page": 3,
+   "pins": {
+    "A": "p3_712",
+    "B": "p3_353",
+    "Z": "p3_624"
+   },
+   "type": "NOR_2"
+  },
+  "P3": {
+   "page": 3,
+   "pins": {
+    "A": "p3_353",
+    "B": "p3_712",
+    "Z": "p3_722"
+   },
+   "type": "XOR_2"
+  },
+  "P4": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_630",
+    "/RESET": "/WR_C001",
+    "CLK": "p3_593",
+    "D": "p3_137",
+    "Q": "p3_592"
+   },
+   "type": "DFFR"
+  },
+  "R1": {
+   "page": 3,
+   "pins": {
+    "A": "p3_624",
+    "B": "p3_137",
+    "Z": "p3_644"
+   },
+   "type": "NOR_2"
+  },
+  "R2": {
+   "page": 3,
+   "pins": {
+    "/R": "p3_630",
+    "/S": "/WR_C001",
+    "Q": "p3_629"
+   },
+   "type": "LATCHSR"
+  },
+  "R3": {
+   "page": 3,
+   "pins": {
+    "A": "p3_644",
+    "Z": "p3_654"
+   },
+   "type": "INV"
+  },
+  "R4": {
+   "page": 3,
+   "pins": {
+    "/Q": "p3_582",
+    "/RESET": "/WR_C001",
+    "CLK": "p3_378",
+    "D": "p3_629",
+    "Q": "p3_137"
+   },
+   "type": "DFFR"
+  },
+  "R6": {
+   "page": 3,
+   "pins": {
+    "A": "p3_593",
+    "Z": "p3_378"
+   },
+   "type": "INV"
+  },
+  "R7": {
+   "page": 3,
+   "pins": {
+    "/LD": "p3_654",
+    "/Q": "p3_208",
+    "CLK": "p3_378",
+    "CLR": "p3_724",
+    "D": "IRQL_D3",
+    "IN": "p3_739",
+    "Q": "p3_737"
+   },
+   "type": "CNTCELL"
+  },
+  "S1": {
+   "page": 3,
+   "pins": {
+    "/LD": "p3_654",
+    "/Q": "p3_746",
+    "CLK": "p3_378",
+    "CLR": "p3_724",
+    "D": "IRQL_D2",
+    "IN": "p3_747",
+    "Q": "p3_748"
+   },
+   "type": "CNTCELL"
+  },
+  "S2": {
+   "page": 3,
+   "pins": {
+    "A": "p3_746",
+    "B": "p3_745",
+    "Z": "p3_747"
+   },
+   "type": "XNOR"
+  },
+  "S3": {
+   "page": 3,
+   "pins": {
+    "A": "p3_745",
+    "B": "p3_748",
+    "Z": "p3_781"
+   },
+   "type": "NAND_2"
+  },
+  "S4": {
+   "page": 3,
+   "pins": {
+    "A": "p3_208",
+    "B": "p3_781",
+    "Z": "p3_739"
+   },
+   "type": "XOR_2"
+  },
+  "S5": {
+   "page": 3,
+   "pins": {
+    "A": "p3_686",
+    "B": "p3_231",
+    "Z": "p3_745"
+   },
+   "type": "NOR_2"
+  },
+  "S6": {
+   "page": 3,
+   "pins": {
+    "A": "p3_781",
+    "B": "p3_208",
+    "Z": "p3_766"
+   },
+   "type": "NOR_2"
+  },
+  "T1": {
+   "page": 3,
+   "pins": {
+    "/LD": "p3_654",
+    "/Q": "p3_755",
+    "CLK": "p3_378",
+    "CLR": "p3_724",
+    "D": "IRQL_D6",
+    "IN": "p3_756",
+    "Q": "p3_788"
+   },
+   "type": "CNTCELL"
+  },
+  "T2": {
+   "page": 3,
+   "pins": {
+    "A": "p3_754",
+    "B": "p3_788",
+    "Z": "p3_712"
+   },
+   "type": "NAND_2"
+  },
+  "T3": {
+   "page": 3,
+   "pins": {
+    "/LD": "p3_654",
+    "/Q": "p3_798",
+    "CLK": "p3_378",
+    "CLR": "p3_724",
+    "D": "IRQL_D5",
+    "IN": "p3_802",
+    "Q": "p3_800"
+   },
+   "type": "CNTCELL"
+  },
+  "V1": {
+   "page": 3,
+   "pins": {
+    "A": "p3_755",
+    "B": "p3_754",
+    "Z": "p3_756"
+   },
+   "type": "XNOR"
+  },
+  "V2": {
+   "page": 3,
+   "pins": {
+    "A": "p3_798",
+    "B": "p3_774",
+    "Z": "p3_802"
+   },
+   "type": "XOR_2"
+  },
+  "V3": {
+   "page": 3,
+   "pins": {
+    "A": "p3_767",
+    "B": "p3_766",
+    "Z": "p3_768"
+   },
+   "type": "XNOR"
+  },
+  "V4": {
+   "page": 3,
+   "pins": {
+    "A": "p3_774",
+    "B": "p3_798",
+    "Z": "p3_754"
+   },
+   "type": "NOR_2"
+  },
+  "V5": {
+   "page": 3,
+   "pins": {
+    "/LD": "p3_654",
+    "/Q": "p3_767",
+    "CLK": "p3_378",
+    "CLR": "p3_724",
+    "D": "IRQL_D4",
+    "IN": "p3_768",
+    "Q": "p3_769"
+   },
+   "type": "CNTCELL"
+  },
+  "V6": {
+   "page": 3,
+   "pins": {
+    "A": "p3_766",
+    "B": "p3_769",
+    "Z": "p3_774"
+   },
+   "type": "NAND_2"
+  }
+ },
+ "issues": [],
+ "nets": {
+  "/CICRST2": {
+   "pins": [
+    "L21./RESET",
+    "M29./RESET",
+    "K18./RESET",
+    "M13.Z"
+   ],
+   "ports": [
+    "p4:/CICRST2",
+    "p4:/CICRST2",
+    "p4:/CICRST2"
+   ]
+  },
+  "/IR0": {
+   "pins": [
+    "M6.XQ",
+    "J11.A"
+   ],
+   "ports": [
+    "p4:/IR0",
+    "p4:/IR0"
+   ]
+  },
+  "/IR1": {
+   "pins": [
+    "M12.XQ",
+    "M23.A"
+   ],
+   "ports": [
+    "p4:/IR1",
+    "p4:/IR1"
+   ]
+  },
+  "/IR10": {
+   "pins": [
+    "H10.XQ",
+    "J10.C",
+    "J9.B"
+   ],
+   "ports": [
+    "p4:/IR10",
+    "p4:/IR10",
+    "p4:/IR10"
+   ]
+  },
+  "/IR11": {
+   "pins": [
+    "H12.XQ",
+    "J12.C",
+    "H11.A",
+    "H9.A",
+    "J9.A"
+   ],
+   "ports": [
+    "p4:/IR11",
+    "p4:/IR11",
+    "p4:/IR11",
+    "p4:/IR11",
+    "p4:/IR11"
+   ]
+  },
+  "/IR2": {
+   "pins": [
+    "H15.B",
+    "M16.XQ",
+    "K15.A"
+   ],
+   "ports": [
+    "p4:/IR2",
+    "p4:/IR2",
+    "p4:/IR2"
+   ]
+  },
+  "/IR3": {
+   "pins": [
+    "M15.XQ",
+    "M25.A"
+   ],
+   "ports": [
+    "p4:/IR3",
+    "p4:/IR3"
+   ]
+  },
+  "/IR6": {
+   "pins": [
+    "L16.XQ",
+    "K16.A"
+   ],
+   "ports": [
+    "p4:/IR6",
+    "p4:/IR6"
+   ]
+  },
+  "/IR7": {
+   "pins": [
+    "K13.XQ",
+    "J24.A",
+    "J14.B",
+    "K12.A"
+   ],
+   "ports": [
+    "p4:/IR7",
+    "p4:/IR7",
+    "p4:/IR7",
+    "p4:/IR7"
+   ]
+  },
+  "/IR8": {
+   "pins": [
+    "J13.XQ",
+    "J14.A"
+   ],
+   "ports": [
+    "p4:/IR8",
+    "p4:/IR8"
+   ]
+  },
+  "/IR9": {
+   "pins": [
+    "K11.XQ",
+    "K28.A",
+    "K29.A",
+    "K27.A",
+    "K32.A"
+   ],
+   "ports": [
+    "p4:/IR9",
+    "p4:/IR9"
+   ]
+  },
+  "/OP3": {
+   "pins": [
+    "J10.B",
+    "J12.B",
+    "J25.B",
+    "J24.D",
+    "J26.A",
+    "K14_1.B",
+    "J8.Z"
+   ],
+   "ports": [
+    "p4:/OP3",
+    "p4:/OP3",
+    "p4:/OP3",
+    "p4:/OP3",
+    "p4:/OP3",
+    "p4:/OP3",
+    "p4:/OP3"
+   ]
+  },
+  "/PCRST": {
+   "pins": [
+    "H18./RESET",
+    "M17_2.Z",
+    "M19./R",
+    "M35./R",
+    "M39./R",
+    "L25./R",
+    "K24./R",
+    "K26./R",
+    "G21.A",
+    "M31.A"
+   ],
+   "ports": [
+    "p4:/PCRST",
+    "p4:/PCRST",
+    "p4:/PCRST",
+    "p4:/PCRST",
+    "p4:/PCRST",
+    "p4:/PCRST"
+   ]
+  },
+  "/PIN_CHR_A10": {
+   "pins": [
+    "L2.Z"
+   ],
+   "ports": [
+    "p5:/PIN_CHR_A10"
+   ]
+  },
+  "/PIN_CHR_A11": {
+   "pins": [
+    "B36.Z"
+   ],
+   "ports": [
+    "p5:/PIN_CHR_A11"
+   ]
+  },
+  "/PIN_CHR_A12": {
+   "pins": [
+    "B30.Z"
+   ],
+   "ports": [
+    "p5:/PIN_CHR_A12"
+   ]
+  },
+  "/PIN_CHR_A13": {
+   "pins": [
+    "M46.Z"
+   ],
+   "ports": [
+    "p5:/PIN_CHR_A13"
+   ]
+  },
+  "/PIN_CHR_A14": {
+   "pins": [
+    "C28.Z"
+   ],
+   "ports": [
+    "p5:/PIN_CHR_A14"
+   ]
+  },
+  "/PIN_CHR_A15": {
+   "pins": [
+    "C31.Z"
+   ],
+   "ports": [
+    "p5:/PIN_CHR_A15"
+   ]
+  },
+  "/PIN_CHR_A16": {
+   "pins": [
+    "B34.Z"
+   ],
+   "ports": [
+    "p5:/PIN_CHR_A16"
+   ]
+  },
+  "/PIN_CHR_A17": {
+   "pins": [
+    "M41.Z"
+   ],
+   "ports": [
+    "p5:/PIN_CHR_A17"
+   ]
+  },
+  "/PIN_CICDOUT": {
+   "pins": [
+    "M3.Z"
+   ],
+   "ports": [
+    "p4:/PIN_CICDOUT"
+   ]
+  },
+  "/PIN_CIRAM_A10": {
+   "pins": [
+    "H38.Z"
+   ],
+   "ports": [
+    "p1:/PIN_CIRAM_A10"
+   ]
+  },
+  "/PIN_NC_11_12": {
+   "pins": [
+    "H4.Z"
+   ],
+   "ports": [
+    "p1:/PIN_NC_11_12"
+   ]
+  },
+  "/PIN_NC_14_15": {
+   "pins": [
+    "M1.Z"
+   ],
+   "ports": [
+    "p1:/PIN_NC_14_15"
+   ]
+  },
+  "/PIN_NC_28_29": {
+   "pins": [
+    "H33.Z"
+   ],
+   "ports": [
+    "p1:/PIN_NC_28_29"
+   ]
+  },
+  "/PIN_NC_39_40": {
+   "pins": [
+    "A23.Z"
+   ],
+   "ports": [
+    "p5:/PIN_NC_39_40"
+   ]
+  },
+  "/PIN_PRGCE": {
+   "pins": [
+    "A6.Z"
+   ],
+   "ports": [
+    "p1:/PIN_PRGCE"
+   ]
+  },
+  "/PIN_PRG_A13": {
+   "pins": [
+    "E6.Z"
+   ],
+   "ports": [
+    "p5:/PIN_PRG_A13"
+   ]
+  },
+  "/PIN_PRG_A14": {
+   "pins": [
+    "A33.Z"
+   ],
+   "ports": [
+    "p5:/PIN_PRG_A14"
+   ]
+  },
+  "/PIN_PRG_A15": {
+   "pins": [
+    "A9.Z"
+   ],
+   "ports": [
+    "p5:/PIN_PRG_A15"
+   ]
+  },
+  "/PIN_PRG_A16": {
+   "pins": [
+    "A20.Z"
+   ],
+   "ports": [
+    "p5:/PIN_PRG_A16"
+   ]
+  },
+  "/PIN_PRG_A17": {
+   "pins": [
+    "A30.Z"
+   ],
+   "ports": [
+    "p5:/PIN_PRG_A17"
+   ]
+  },
+  "/WR_A000": {
+   "pins": [
+    "D19.X2",
+    "F22.LE",
+    "F17.LE"
+   ],
+   "ports": [
+    "p1:/WR_A000",
+    "p1:/WR_A000"
+   ]
+  },
+  "/WR_C000": {
+   "pins": [
+    "F28.Z",
+    "B37.CLK",
+    "C32.CLK",
+    "C33.CLK",
+    "D20.CLK",
+    "E40.CLK",
+    "F24.CLK",
+    "F25.CLK",
+    "F29.CLK"
+   ],
+   "ports": [
+    "p1:/WR_C000",
+    "p3:/WR_C000"
+   ]
+  },
+  "/WR_C001": {
+   "pins": [
+    "D19.X5",
+    "G52./RESET",
+    "H40./RESET",
+    "R4./RESET",
+    "P4./RESET",
+    "R2./S",
+    "F30.CLK",
+    "M47.A"
+   ],
+   "ports": [
+    "p1:/WR_C001",
+    "p3:/WR_C001",
+    "p3:/WR_C001",
+    "p3:/WR_C001",
+    "p3:/WR_C001",
+    "p3:/WR_C001"
+   ]
+  },
+  "/WR_E000": {
+   "pins": [
+    "D19.X6",
+    "E38./R"
+   ],
+   "ports": [
+    "p1:/WR_E000",
+    "p3:/WR_E000"
+   ]
+  },
+  "/WR_E001": {
+   "pins": [
+    "D19.X7",
+    "E38./S"
+   ],
+   "ports": [
+    "p1:/WR_E001",
+    "p3:/WR_E001"
+   ]
+  },
+  "/WR_REG0": {
+   "pins": [
+    "C17.Z",
+    "B9.LE",
+    "F1.LE",
+    "B7.LE",
+    "F3.LE",
+    "A16.LE",
+    "A3.LE",
+    "E4.LE",
+    "F6.LE"
+   ],
+   "ports": [
+    "p1:/WR_REG0",
+    "p2:/WR_REG0"
+   ]
+  },
+  "/WR_REG1": {
+   "pins": [
+    "A22.Z",
+    "A10.LE",
+    "E3.LE",
+    "C6.LE",
+    "D3.LE",
+    "A17.LE",
+    "A7.LE",
+    "E5.LE",
+    "F5.LE"
+   ],
+   "ports": [
+    "p1:/WR_REG1",
+    "p2:/WR_REG1"
+   ]
+  },
+  "/WR_REG2": {
+   "pins": [
+    "G11.Z",
+    "K7.LE",
+    "E11.LE",
+    "C13.LE",
+    "H6.LE",
+    "F11.LE",
+    "A13.LE",
+    "E14.LE",
+    "E9.LE"
+   ],
+   "ports": [
+    "p1:/WR_REG2",
+    "p2:/WR_REG2"
+   ]
+  },
+  "/WR_REG3": {
+   "pins": [
+    "E16.Z",
+    "J7.LE",
+    "D6.LE",
+    "B6.LE",
+    "H7.LE",
+    "C19.LE",
+    "A14.LE",
+    "D11.LE",
+    "E10.LE"
+   ],
+   "ports": [
+    "p1:/WR_REG3",
+    "p2:/WR_REG3"
+   ]
+  },
+  "/WR_REG4": {
+   "pins": [
+    "G12.Z",
+    "L1.LE",
+    "C5.LE",
+    "C10.LE",
+    "J6.LE",
+    "F12.LE",
+    "B11.LE",
+    "E12.LE",
+    "F9.LE"
+   ],
+   "ports": [
+    "p1:/WR_REG4",
+    "p2:/WR_REG4"
+   ]
+  },
+  "/WR_REG5": {
+   "pins": [
+    "G15.Z",
+    "L8.LE",
+    "C15.LE",
+    "C14.LE",
+    "J5.LE",
+    "C16.LE",
+    "A15.LE",
+    "E13.LE",
+    "F10.LE"
+   ],
+   "ports": [
+    "p1:/WR_REG5",
+    "p2:/WR_REG5"
+   ]
+  },
+  "/WR_REG6": {
+   "pins": [
+    "C24.Z",
+    "B27.CLK",
+    "D15.CLK",
+    "C25.CLK",
+    "C23.CLK",
+    "C29.CLK",
+    "B32.CLK"
+   ],
+   "ports": [
+    "p1:/WR_REG6",
+    "p2:/WR_REG6"
+   ]
+  },
+  "/WR_REG7": {
+   "pins": [
+    "B21.Z",
+    "A35.CLK",
+    "E36.CLK",
+    "A36.CLK",
+    "A21.CLK",
+    "E31.CLK",
+    "C20.CLK"
+   ],
+   "ports": [
+    "p1:/WR_REG7",
+    "p2:/WR_REG7"
+   ]
+  },
+  "/WR_REG8": {
+   "pins": [
+    "A18.Z",
+    "A11.LE",
+    "F2.LE",
+    "C7.LE",
+    "E1.LE",
+    "A19.LE",
+    "B4.LE",
+    "E7.LE",
+    "F4.LE"
+   ],
+   "ports": [
+    "p1:/WR_REG8",
+    "p2:/WR_REG8"
+   ]
+  },
+  "/WR_REG9": {
+   "pins": [
+    "B17.Z",
+    "B10.LE",
+    "B1.LE",
+    "B8.LE",
+    "B3.LE",
+    "B14.LE",
+    "B5.LE",
+    "D4.LE",
+    "E8.LE"
+   ],
+   "ports": [
+    "p1:/WR_REG9",
+    "p2:/WR_REG9"
+   ]
+  },
+  "/WR_REGF": {
+   "pins": [
+    "B23.Z",
+    "B29.CLK",
+    "B25.CLK",
+    "B33.CLK",
+    "C30.CLK",
+    "C26.CLK",
+    "D17.CLK"
+   ],
+   "ports": [
+    "p1:/WR_REGF",
+    "p2:/WR_REGF"
+   ]
+  },
+  "CARRY": {
+   "pins": [
+    "K14.B",
+    "M19.D",
+    "L25.D",
+    "M20.A",
+    "J23.Z"
+   ],
+   "ports": [
+    "p4:CARRY",
+    "p4:CARRY",
+    "p4:CARRY"
+   ]
+  },
+  "CFG_D6": {
+   "pins": [
+    "E28.Q",
+    "F23.A"
+   ],
+   "ports": [
+    "p2:CFG_D6",
+    "p5:CFG_D6"
+   ]
+  },
+  "CFG_D7": {
+   "pins": [
+    "G16.Q",
+    "G20.A"
+   ],
+   "ports": [
+    "p2:CFG_D7",
+    "p5:CFG_D7"
+   ]
+  },
+  "CHRMODE": {
+   "pins": [
+    "G17.Q",
+    "G9.S",
+    "G14.S",
+    "K6.A"
+   ],
+   "ports": [
+    "p2:CHRMODE",
+    "p5:CHRMODE",
+    "p5:CHRMODE"
+   ]
+  },
+  "CHRMUXA0": {
+   "pins": [
+    "G10.Z",
+    "G13.A"
+   ],
+   "ports": [
+    "p5:CHRMUXA0",
+    "p5:CHRMUXA0"
+   ]
+  },
+  "CHRMUXA1": {
+   "pins": [
+    "D5.Z",
+    "D10.A"
+   ],
+   "ports": [
+    "p5:CHRMUXA1",
+    "p5:CHRMUXA1"
+   ]
+  },
+  "CHRMUXA2": {
+   "pins": [
+    "A8.Z",
+    "B13.A"
+   ],
+   "ports": [
+    "p5:CHRMUXA2",
+    "p5:CHRMUXA2"
+   ]
+  },
+  "CHRMUXA3": {
+   "pins": [
+    "B15.Z",
+    "G26.A"
+   ],
+   "ports": [
+    "p5:CHRMUXA3",
+    "p5:CHRMUXA3"
+   ]
+  },
+  "CHRMUXA4": {
+   "pins": [
+    "D2.Z",
+    "F8.A"
+   ],
+   "ports": [
+    "p5:CHRMUXA4",
+    "p5:CHRMUXA4"
+   ]
+  },
+  "CHRMUXA5": {
+   "pins": [
+    "C8.Z",
+    "C12.A"
+   ],
+   "ports": [
+    "p5:CHRMUXA5",
+    "p5:CHRMUXA5"
+   ]
+  },
+  "CHRMUXA6": {
+   "pins": [
+    "E2.Z",
+    "D8.A"
+   ],
+   "ports": [
+    "p5:CHRMUXA6",
+    "p5:CHRMUXA6"
+   ]
+  },
+  "CHRMUXA7": {
+   "pins": [
+    "A12.Z",
+    "G19.A"
+   ],
+   "ports": [
+    "p5:CHRMUXA7",
+    "p5:CHRMUXA7"
+   ]
+  },
+  "CHRMUXB0": {
+   "pins": [
+    "F7.Z",
+    "G13.B"
+   ],
+   "ports": [
+    "p5:CHRMUXB0",
+    "p5:CHRMUXB0"
+   ]
+  },
+  "CHRMUXB1": {
+   "pins": [
+    "D9.Z",
+    "D10.B"
+   ],
+   "ports": [
+    "p5:CHRMUXB1",
+    "p5:CHRMUXB1"
+   ]
+  },
+  "CHRMUXB2": {
+   "pins": [
+    "B12.Z",
+    "B13.B"
+   ],
+   "ports": [
+    "p5:CHRMUXB2",
+    "p5:CHRMUXB2"
+   ]
+  },
+  "CHRMUXB3": {
+   "pins": [
+    "F14.Z",
+    "G26.B"
+   ],
+   "ports": [
+    "p5:CHRMUXB3",
+    "p5:CHRMUXB3"
+   ]
+  },
+  "CHRMUXB4": {
+   "pins": [
+    "H8.Z",
+    "F8.B"
+   ],
+   "ports": [
+    "p5:CHRMUXB4",
+    "p5:CHRMUXB4"
+   ]
+  },
+  "CHRMUXB5": {
+   "pins": [
+    "C11.Z",
+    "C12.B"
+   ],
+   "ports": [
+    "p5:CHRMUXB5",
+    "p5:CHRMUXB5"
+   ]
+  },
+  "CHRMUXB6": {
+   "pins": [
+    "D7.Z",
+    "D8.B"
+   ],
+   "ports": [
+    "p5:CHRMUXB6",
+    "p5:CHRMUXB6"
+   ]
+  },
+  "CHRMUXB7": {
+   "pins": [
+    "K9.Z",
+    "G19.B"
+   ],
+   "ports": [
+    "p5:CHRMUXB7",
+    "p5:CHRMUXB7"
+   ]
+  },
+  "CICRST": {
+   "pins": [
+    "M17.B",
+    "M17_1.B",
+    "M13.B",
+    "M14.Z"
+   ],
+   "ports": [
+    "p4:CICRST",
+    "p4:CICRST"
+   ]
+  },
+  "CPU_A0": {
+   "pins": [
+    "A4.Z",
+    "D19.C"
+   ],
+   "ports": [
+    "p1:CPU_A0",
+    "p1:CPU_A0"
+   ]
+  },
+  "CPU_A13": {
+   "pins": [
+    "A28.Z",
+    "D19.B",
+    "A32.S",
+    "A34.S",
+    "A27.S",
+    "A24.S",
+    "A29.S",
+    "E35.S"
+   ],
+   "ports": [
+    "p1:CPU_A13",
+    "p1:CPU_A13",
+    "p5:CPU_A13"
+   ]
+  },
+  "CPU_A14": {
+   "pins": [
+    "A31.Z",
+    "D19.A",
+    "A38.A",
+    "A40.A",
+    "A25.A",
+    "A26.A",
+    "E32.A",
+    "E37.A",
+    "F23.B"
+   ],
+   "ports": [
+    "p1:CPU_A14",
+    "p1:CPU_A14",
+    "p5:CPU_A14",
+    "p5:CPU_A14"
+   ]
+  },
+  "CPU_D0_IN": {
+   "pins": [
+    "E42.Z",
+    "F22.D",
+    "F13.D",
+    "F6.D",
+    "F5.D",
+    "E9.D",
+    "E10.D",
+    "F9.D",
+    "F10.D",
+    "F4.D",
+    "E8.D",
+    "B32.D",
+    "A36.D",
+    "B33.D",
+    "F30.D",
+    "E40.D"
+   ],
+   "ports": [
+    "p1:CPU_D0_IN",
+    "p1:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p2:CPU_D0_IN",
+    "p3:CPU_D0_IN",
+    "p3:CPU_D0_IN"
+   ]
+  },
+  "CPU_D1_IN": {
+   "pins": [
+    "F26.Z",
+    "F17.D",
+    "E15.D",
+    "E4.D",
+    "E5.D",
+    "E14.D",
+    "D11.D",
+    "E12.D",
+    "E13.D",
+    "E7.D",
+    "D4.D",
+    "C29.D",
+    "E36.D",
+    "C30.D",
+    "F29.D"
+   ],
+   "ports": [
+    "p1:CPU_D1_IN",
+    "p1:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p2:CPU_D1_IN",
+    "p3:CPU_D1_IN"
+   ]
+  },
+  "CPU_D2_IN": {
+   "pins": [
+    "B2.Z",
+    "D13.D",
+    "A3.D",
+    "A7.D",
+    "A13.D",
+    "A14.D",
+    "B11.D",
+    "A15.D",
+    "B4.D",
+    "B5.D",
+    "C23.D",
+    "A21.D",
+    "B25.D",
+    "C33.D"
+   ],
+   "ports": [
+    "p1:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p2:CPU_D2_IN",
+    "p3:CPU_D2_IN"
+   ]
+  },
+  "CPU_D3_IN": {
+   "pins": [
+    "E39.Z",
+    "D14.D",
+    "A16.D",
+    "A17.D",
+    "F11.D",
+    "C19.D",
+    "F12.D",
+    "C16.D",
+    "A19.D",
+    "B14.D",
+    "C25.D",
+    "C20.D",
+    "C26.D",
+    "D20.D"
+   ],
+   "ports": [
+    "p1:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p2:CPU_D3_IN",
+    "p3:CPU_D3_IN"
+   ]
+  },
+  "CPU_D4_IN": {
+   "pins": [
+    "C1.Z",
+    "E30.D",
+    "F3.D",
+    "D3.D",
+    "H6.D",
+    "H7.D",
+    "J6.D",
+    "J5.D",
+    "E1.D",
+    "B3.D",
+    "D15.D",
+    "E31.D",
+    "D17.D",
+    "F25.D"
+   ],
+   "ports": [
+    "p1:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p2:CPU_D4_IN",
+    "p3:CPU_D4_IN"
+   ]
+  },
+  "CPU_D5_IN": {
+   "pins": [
+    "A39.Z",
+    "B27.D",
+    "G17.D",
+    "B7.D",
+    "C6.D",
+    "C13.D",
+    "B6.D",
+    "C10.D",
+    "C14.D",
+    "C7.D",
+    "B8.D",
+    "A35.D",
+    "B29.D",
+    "B37.D"
+   ],
+   "ports": [
+    "p1:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p2:CPU_D5_IN",
+    "p3:CPU_D5_IN"
+   ]
+  },
+  "CPU_D6_IN": {
+   "pins": [
+    "A5.Z",
+    "E28.D",
+    "F1.D",
+    "E3.D",
+    "E11.D",
+    "D6.D",
+    "C5.D",
+    "C15.D",
+    "F2.D",
+    "B1.D",
+    "F24.D"
+   ],
+   "ports": [
+    "p1:CPU_D6_IN",
+    "p2:CPU_D6_IN",
+    "p2:CPU_D6_IN",
+    "p2:CPU_D6_IN",
+    "p2:CPU_D6_IN",
+    "p2:CPU_D6_IN",
+    "p2:CPU_D6_IN",
+    "p2:CPU_D6_IN",
+    "p2:CPU_D6_IN",
+    "p2:CPU_D6_IN",
+    "p3:CPU_D6_IN"
+   ]
+  },
+  "CPU_D7_IN": {
+   "pins": [
+    "A37.Z",
+    "G16.D",
+    "B9.D",
+    "A10.D",
+    "K7.D",
+    "J7.D",
+    "L1.D",
+    "L8.D",
+    "A11.D",
+    "B10.D",
+    "C32.D"
+   ],
+   "ports": [
+    "p1:CPU_D7_IN",
+    "p2:CPU_D7_IN",
+    "p2:CPU_D7_IN",
+    "p2:CPU_D7_IN",
+    "p2:CPU_D7_IN",
+    "p2:CPU_D7_IN",
+    "p2:CPU_D7_IN",
+    "p2:CPU_D7_IN",
+    "p2:CPU_D7_IN",
+    "p2:CPU_D7_IN",
+    "p3:CPU_D7_IN"
+   ]
+  },
+  "IR0": {
+   "pins": [
+    "M6.Q",
+    "K5.D",
+    "M20.B",
+    "M21.A"
+   ],
+   "ports": [
+    "p4:IR0",
+    "p4:IR0",
+    "p4:IR0",
+    "p4:IR0"
+   ]
+  },
+  "IR1": {
+   "pins": [
+    "M12.Q",
+    "L6.D",
+    "L12.B",
+    "M22.A"
+   ],
+   "ports": [
+    "p4:IR1",
+    "p4:IR1",
+    "p4:IR1",
+    "p4:IR1"
+   ]
+  },
+  "IR10": {
+   "pins": [
+    "H13.B",
+    "H10.Q",
+    "H11.B",
+    "H9.B"
+   ],
+   "ports": [
+    "p4:IR10",
+    "p4:IR10",
+    "p4:IR10",
+    "p4:IR10"
+   ]
+  },
+  "IR11": {
+   "pins": [
+    "H13.A",
+    "H12.Q"
+   ],
+   "ports": [
+    "p4:IR11",
+    "p4:IR11"
+   ]
+  },
+  "IR2": {
+   "pins": [
+    "M24.B",
+    "M16.Q",
+    "J2.D"
+   ],
+   "ports": [
+    "p4:IR2",
+    "p4:IR2",
+    "p4:IR2"
+   ]
+  },
+  "IR3": {
+   "pins": [
+    "M15.Q",
+    "J10.A",
+    "H2.D"
+   ],
+   "ports": [
+    "p4:IR3",
+    "p4:IR3",
+    "p4:IR3"
+   ]
+  },
+  "IR4": {
+   "pins": [
+    "L9.Q",
+    "J12.A",
+    "J4.D",
+    "L10.C"
+   ],
+   "ports": [
+    "p4:IR4",
+    "p4:IR4",
+    "p4:IR4",
+    "p4:IR4"
+   ]
+  },
+  "IR5": {
+   "pins": [
+    "M11.Q",
+    "L22.S",
+    "L23.S",
+    "H22.S",
+    "G34.S",
+    "H5.D"
+   ],
+   "ports": [
+    "p4:IR5",
+    "p4:IR5",
+    "p4:IR5"
+   ]
+  },
+  "IR6": {
+   "pins": [
+    "L16.Q",
+    "H31.S",
+    "J34.S",
+    "K25.S",
+    "J35.S"
+   ],
+   "ports": [
+    "p4:IR6",
+    "p4:IR6"
+   ]
+  },
+  "IR7": {
+   "pins": [
+    "K13.Q",
+    "J15.A"
+   ],
+   "ports": [
+    "p4:IR7",
+    "p4:IR7"
+   ]
+  },
+  "IR8": {
+   "pins": [
+    "J13.Q",
+    "J16.B",
+    "J15.B"
+   ],
+   "ports": [
+    "p4:IR8",
+    "p4:IR8",
+    "p4:IR8"
+   ]
+  },
+  "IR9": {
+   "pins": [
+    "K11.Q",
+    "J15.C",
+    "K14.A"
+   ],
+   "ports": [
+    "p4:IR9",
+    "p4:IR9",
+    "p4:IR9"
+   ]
+  },
+  "IRQL_D0": {
+   "pins": [
+    "N2.D",
+    "E40./Q"
+   ],
+   "ports": [
+    "p3:IRQL_D0",
+    "p3:IRQL_D0"
+   ]
+  },
+  "IRQL_D1": {
+   "pins": [
+    "N1.D",
+    "F29./Q"
+   ],
+   "ports": [
+    "p3:IRQL_D1",
+    "p3:IRQL_D1"
+   ]
+  },
+  "IRQL_D2": {
+   "pins": [
+    "S1.D",
+    "C33./Q"
+   ],
+   "ports": [
+    "p3:IRQL_D2",
+    "p3:IRQL_D2"
+   ]
+  },
+  "IRQL_D3": {
+   "pins": [
+    "R7.D",
+    "D20./Q"
+   ],
+   "ports": [
+    "p3:IRQL_D3",
+    "p3:IRQL_D3"
+   ]
+  },
+  "IRQL_D4": {
+   "pins": [
+    "V5.D",
+    "F25./Q"
+   ],
+   "ports": [
+    "p3:IRQL_D4",
+    "p3:IRQL_D4"
+   ]
+  },
+  "IRQL_D5": {
+   "pins": [
+    "T3.D",
+    "B37./Q"
+   ],
+   "ports": [
+    "p3:IRQL_D5",
+    "p3:IRQL_D5"
+   ]
+  },
+  "IRQL_D6": {
+   "pins": [
+    "T1.D",
+    "F24./Q"
+   ],
+   "ports": [
+    "p3:IRQL_D6",
+    "p3:IRQL_D6"
+   ]
+  },
+  "IRQL_D7": {
+   "pins": [
+    "P1.D",
+    "C32./Q"
+   ],
+   "ports": [
+    "p3:IRQL_D7",
+    "p3:IRQL_D7"
+   ]
+  },
+  "J18": {
+   "pins": [
+    "J19.A",
+    "J18.Q"
+   ],
+   "ports": [
+    "p1:J18",
+    "p4:J18"
+   ]
+  },
+  "J18_XQ": {
+   "pins": [
+    "J18.XQ",
+    "H21.B",
+    "H20.A",
+    "J26.B"
+   ],
+   "ports": [
+    "p4:J18_XQ",
+    "p4:J18_XQ",
+    "p4:J18_XQ",
+    "p4:J18_XQ"
+   ]
+  },
+  "J20": {
+   "pins": [
+    "J20.Z",
+    "J21.A",
+    "J17.A",
+    "G24.B",
+    "G28.A"
+   ],
+   "ports": [
+    "p4:J20",
+    "p4:J20"
+   ]
+  },
+  "K17": {
+   "pins": [
+    "H18.CLK",
+    "K17.Q"
+   ],
+   "ports": [
+    "p4:K17",
+    "p4:K17"
+   ]
+  },
+  "K17_XQ": {
+   "pins": [
+    "J25.A",
+    "K17.XQ",
+    "M17_1.A",
+    "M21.C",
+    "M22.C"
+   ],
+   "ports": [
+    "p4:K17_XQ",
+    "p4:K17_XQ",
+    "p4:K17_XQ",
+    "p4:K17_XQ"
+   ]
+  },
+  "L14": {
+   "pins": [
+    "G31.B",
+    "L14.Z"
+   ],
+   "ports": [
+    "p4:L14",
+    "p4:L14"
+   ]
+  },
+  "L19": {
+   "pins": [
+    "L19.Q",
+    "L17.A"
+   ],
+   "ports": [
+    "p4:L19",
+    "p4:L19"
+   ]
+  },
+  "L19_XQ": {
+   "pins": [
+    "K19.A",
+    "L18.B",
+    "L19.XQ"
+   ],
+   "ports": [
+    "p1:L19_XQ",
+    "p4:L19_XQ",
+    "p4:L19_XQ"
+   ]
+  },
+  "L21": {
+   "pins": [
+    "K22.A",
+    "K20.A",
+    "J28.A",
+    "L21.Q"
+   ],
+   "ports": [
+    "p1:L21",
+    "p4:L21"
+   ]
+  },
+  "L21_XQ": {
+   "pins": [
+    "L20.B",
+    "M30.B",
+    "L21./Q",
+    "M29.D",
+    "K18.CLK"
+   ],
+   "ports": [
+    "p4:L21_XQ",
+    "p4:L21_XQ"
+   ]
+  },
+  "M2": {
+   "pins": [
+    "E25.B",
+    "E24.B",
+    "E22.Z",
+    "E29.A"
+   ],
+   "ports": [
+    "p1:M2",
+    "p1:M2",
+    "p1:M2"
+   ]
+  },
+  "M26_XQ": {
+   "pins": [
+    "J20.A",
+    "M8.A",
+    "M26.XQ"
+   ],
+   "ports": [
+    "p4:M26_XQ",
+    "p4:M26_XQ"
+   ]
+  },
+  "M29": {
+   "pins": [
+    "L18.A",
+    "K20.B",
+    "M30.A",
+    "L21.D",
+    "M29.Q"
+   ],
+   "ports": [
+    "p4:M29",
+    "p4:M29"
+   ]
+  },
+  "M29_XQ": {
+   "pins": [
+    "J21.B",
+    "J27.B",
+    "J24.C"
+   ],
+   "ports": [
+    "p4:M29_XQ",
+    "p4:M29_XQ",
+    "p4:M29_XQ"
+   ]
+  },
+  "M2_BUF": {
+   "pins": [
+    "E27.A",
+    "E29.Z",
+    "H40.CLK",
+    "G46.A",
+    "H41.CLK",
+    "H36.A",
+    "H39.A"
+   ],
+   "ports": [
+    "p1:M2_BUF",
+    "p1:M2_BUF",
+    "p3:M2_BUF",
+    "p3:M2_BUF",
+    "p3:M2_BUF",
+    "p3:M2_BUF"
+   ]
+  },
+  "NREG_D0": {
+   "pins": [
+    "D12.C",
+    "F13.Q"
+   ],
+   "ports": [
+    "p1:NREG_D0",
+    "p2:NREG_D0"
+   ]
+  },
+  "NREG_D1": {
+   "pins": [
+    "D12.B",
+    "E15.Q"
+   ],
+   "ports": [
+    "p1:NREG_D1",
+    "p2:NREG_D1"
+   ]
+  },
+  "NREG_D2": {
+   "pins": [
+    "D12.A",
+    "D13.Q"
+   ],
+   "ports": [
+    "p1:NREG_D2",
+    "p2:NREG_D2"
+   ]
+  },
+  "NREG_D3": {
+   "pins": [
+    "B16.A",
+    "C21.A",
+    "E17.A",
+    "C22.A",
+    "E19.A",
+    "C18.A",
+    "B22.A",
+    "B24.A",
+    "E20.A",
+    "E18.A",
+    "D18.Z"
+   ],
+   "ports": [
+    "p1:NREG_D3",
+    "p1:NREG_D3",
+    "p1:NREG_D3",
+    "p2:NREG_D3"
+   ]
+  },
+  "OP0": {
+   "pins": [
+    "H13.Z",
+    "H14.A",
+    "L13.B"
+   ],
+   "ports": [
+    "p4:OP0",
+    "p4:OP0"
+   ]
+  },
+  "OP2": {
+   "pins": [
+    "M24.A",
+    "H11.Z",
+    "L10.B",
+    "M21.B",
+    "M22.B"
+   ],
+   "ports": [
+    "p4:OP2",
+    "p4:OP2",
+    "p4:OP2"
+   ]
+  },
+  "OP3": {
+   "pins": [
+    "J16.C",
+    "J8.A",
+    "J9.Z"
+   ],
+   "ports": [
+    "p4:OP3",
+    "p4:OP3"
+   ]
+  },
+  "OPX0": {
+   "pins": [
+    "G36.S",
+    "J16.A",
+    "J15.Z",
+    "J22.A"
+   ],
+   "ports": [
+    "p4:OPX0",
+    "p4:OPX0",
+    "p4:OPX0"
+   ]
+  },
+  "OPX3": {
+   "pins": [
+    "J27.A",
+    "J26.C",
+    "J14.Z"
+   ],
+   "ports": [
+    "p4:OPX3",
+    "p4:OPX3",
+    "p4:OPX3"
+   ]
+  },
+  "PCCLK": {
+   "pins": [
+    "M8.Z",
+    "H2.CLK",
+    "J2.CLK",
+    "K4.CLK",
+    "L4.CLK",
+    "K5.CLK",
+    "J4.CLK",
+    "H5.CLK",
+    "L6.CLK"
+   ],
+   "ports": [
+    "p4:PCCLK",
+    "p4:PCCLK"
+   ]
+  },
+  "PIN_CICCLK": {
+   "pins": [
+    "M28.A"
+   ],
+   "ports": [
+    "p4:PIN_CICCLK"
+   ]
+  },
+  "PIN_CICDIN": {
+   "pins": [
+    "M4.A"
+   ],
+   "ports": [
+    "p4:PIN_CICDIN"
+   ]
+  },
+  "PIN_CICRST": {
+   "pins": [
+    "M14.A"
+   ],
+   "ports": [
+    "p4:PIN_CICRST"
+   ]
+  },
+  "PIN_CPU_A0": {
+   "pins": [
+    "A4.A"
+   ],
+   "ports": [
+    "p1:PIN_CPU_A0"
+   ]
+  },
+  "PIN_CPU_A13": {
+   "pins": [
+    "A28.A"
+   ],
+   "ports": [
+    "p1:PIN_CPU_A13"
+   ]
+  },
+  "PIN_CPU_A14": {
+   "pins": [
+    "A31.A"
+   ],
+   "ports": [
+    "p1:PIN_CPU_A14"
+   ]
+  },
+  "PIN_CPU_D0_IN": {
+   "pins": [
+    "E41.A"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D0_IN"
+   ]
+  },
+  "PIN_CPU_D0_OUT": {
+   "pins": [
+    "D21.Z"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D0_OUT"
+   ]
+  },
+  "PIN_CPU_D1_IN": {
+   "pins": [
+    "F31.A"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D1_IN"
+   ]
+  },
+  "PIN_CPU_D1_OUT": {
+   "pins": [
+    "F27.Z"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D1_OUT"
+   ]
+  },
+  "PIN_CPU_D2_IN": {
+   "pins": [
+    "D1.A"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D2_IN"
+   ]
+  },
+  "PIN_CPU_D2_OUT": {
+   "pins": [
+    "C3.Z"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D2_OUT"
+   ]
+  },
+  "PIN_CPU_D3_IN": {
+   "pins": [
+    "G53.A"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D3_IN"
+   ]
+  },
+  "PIN_CPU_D3_OUT": {
+   "pins": [
+    "G51.Z"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D3_OUT"
+   ]
+  },
+  "PIN_CPU_D4_IN": {
+   "pins": [
+    "C2.A"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D4_IN"
+   ]
+  },
+  "PIN_CPU_D4_OUT": {
+   "pins": [
+    "C4.Z"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D4_OUT"
+   ]
+  },
+  "PIN_CPU_D5_IN": {
+   "pins": [
+    "A41.A"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D5_IN"
+   ]
+  },
+  "PIN_CPU_D5_OUT": {
+   "pins": [
+    "B35.Z"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D5_OUT"
+   ]
+  },
+  "PIN_CPU_D6_IN": {
+   "pins": [
+    "A1.A"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D6_IN"
+   ]
+  },
+  "PIN_CPU_D6_OUT": {
+   "pins": [
+    "A2.Z"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D6_OUT"
+   ]
+  },
+  "PIN_CPU_D7_IN": {
+   "pins": [
+    "A42.A"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D7_IN"
+   ]
+  },
+  "PIN_CPU_D7_OUT": {
+   "pins": [
+    "A43.Z"
+   ],
+   "ports": [
+    "p1:PIN_CPU_D7_OUT"
+   ]
+  },
+  "PIN_CPU_D_OE": {
+   "pins": [
+    "G18.Z"
+   ],
+   "ports": [
+    "p4:PIN_CPU_D_OE"
+   ]
+  },
+  "PIN_IRQ_OC": {
+   "pins": [
+    "G44.Z"
+   ],
+   "ports": [
+    "p3:PIN_IRQ_OC"
+   ]
+  },
+  "PIN_M2": {
+   "pins": [
+    "E22.A"
+   ],
+   "ports": [
+    "p1:PIN_M2"
+   ]
+  },
+  "PIN_NC_12-13": {
+   "pins": [
+    "M9.A"
+   ],
+   "ports": [
+    "p1:PIN_NC_12-13"
+   ]
+  },
+  "PIN_NC_19": {
+   "pins": [
+    "M18.A"
+   ],
+   "ports": [
+    "p4:PIN_NC_19"
+   ]
+  },
+  "PIN_NC_20-21_IN": {
+   "pins": [
+    "H17.A"
+   ],
+   "ports": [
+    "p1:PIN_NC_20-21_IN"
+   ]
+  },
+  "PIN_PPU_A10": {
+   "pins": [
+    "M10.A"
+   ],
+   "ports": [
+    "p1:PIN_PPU_A10"
+   ]
+  },
+  "PIN_PPU_A11": {
+   "pins": [
+    "H34.A"
+   ],
+   "ports": [
+    "p1:PIN_PPU_A11"
+   ]
+  },
+  "PIN_PPU_A12": {
+   "pins": [
+    "M2.A"
+   ],
+   "ports": [
+    "p1:PIN_PPU_A12"
+   ]
+  },
+  "PIN_ROMSEL": {
+   "pins": [
+    "G4.A"
+   ],
+   "ports": [
+    "p1:PIN_ROMSEL"
+   ]
+  },
+  "PIN_RW": {
+   "pins": [
+    "C9.A"
+   ],
+   "ports": [
+    "p1:PIN_RW"
+   ]
+  },
+  "PPU_A10": {
+   "pins": [
+    "M10.Z",
+    "G41.A",
+    "K6.B",
+    "K8.A"
+   ],
+   "ports": [
+    "p1:PPU_A10",
+    "p1:PPU_A10",
+    "p5:PPU_A10",
+    "p5:PPU_A10"
+   ]
+  },
+  "PPU_A10_BUF": {
+   "pins": [
+    "G9.A",
+    "G14.A",
+    "K8.Z",
+    "F7.A",
+    "H8.A",
+    "D7.A",
+    "B12.A",
+    "C11.A",
+    "K9.A",
+    "D9.A",
+    "F14.A"
+   ],
+   "ports": [
+    "p5:PPU_A10_BUF",
+    "p5:PPU_A10_BUF"
+   ]
+  },
+  "PPU_A11": {
+   "pins": [
+    "G22.A",
+    "G23.A"
+   ],
+   "ports": [
+    "p5:PPU_A11",
+    "p5:PPU_A11"
+   ]
+  },
+  "PPU_A12": {
+   "pins": [
+    "M2.Z",
+    "J30.A",
+    "G20.B"
+   ],
+   "ports": [
+    "p1:PPU_A12",
+    "p3:PPU_A12",
+    "p5:PPU_A12"
+   ]
+  },
+  "RAMBANK": {
+   "pins": [
+    "L25.Q",
+    "L24.D"
+   ],
+   "ports": [
+    "p4:RAMBANK",
+    "p4:RAMBANK"
+   ]
+  },
+  "RAM_A0": {
+   "pins": [
+    "M45.Z"
+   ],
+   "ports": [
+    "p4:RAM_A0"
+   ]
+  },
+  "RAM_A1": {
+   "pins": [
+    "M44.Z"
+   ],
+   "ports": [
+    "p4:RAM_A1"
+   ]
+  },
+  "RAM_A2": {
+   "pins": [
+    "M40.Z"
+   ],
+   "ports": [
+    "p4:RAM_A2"
+   ]
+  },
+  "RAM_A3": {
+   "pins": [
+    "M38.Z"
+   ],
+   "ports": [
+    "p4:RAM_A3"
+   ]
+  },
+  "RAM_A4": {
+   "pins": [
+    "L24.Q"
+   ],
+   "ports": [
+    "p4:RAM_A4"
+   ]
+  },
+  "RAM_CTRL1": {
+   "pins": [
+    "J32.A",
+    "G24.Z",
+    "L17.B"
+   ],
+   "ports": [
+    "p1:RAM_CTRL1",
+    "p4:RAM_CTRL1"
+   ]
+  },
+  "RAM_CTRL2": {
+   "pins": [
+    "J29.A",
+    "J24.Z"
+   ],
+   "ports": [
+    "p1:RAM_CTRL2",
+    "p4:RAM_CTRL2"
+   ]
+  },
+  "RAM_D0_IN": {
+   "pins": [
+    "J29.B",
+    "H29.D",
+    "K26.D",
+    "J31.Q"
+   ],
+   "ports": [
+    "p1:RAM_D0_IN",
+    "p4:RAM_D0_IN"
+   ]
+  },
+  "RAM_D0_OUT": {
+   "pins": [
+    "M36.D"
+   ],
+   "ports": [
+    "p4:RAM_D0_OUT"
+   ]
+  },
+  "RAM_D1_IN": {
+   "pins": [
+    "J32.B",
+    "J36.D",
+    "M39.D",
+    "J33.Q"
+   ],
+   "ports": [
+    "p1:RAM_D1_IN",
+    "p4:RAM_D1_IN"
+   ]
+  },
+  "RAM_D1_OUT": {
+   "pins": [
+    "M32.D"
+   ],
+   "ports": [
+    "p4:RAM_D1_OUT"
+   ]
+  },
+  "RAM_D2_IN": {
+   "pins": [
+    "K19.B",
+    "J37.D",
+    "K24.D",
+    "K23.Q"
+   ],
+   "ports": [
+    "p1:RAM_D2_IN",
+    "p4:RAM_D2_IN"
+   ]
+  },
+  "RAM_D2_OUT": {
+   "pins": [
+    "M33.D"
+   ],
+   "ports": [
+    "p4:RAM_D2_OUT"
+   ]
+  },
+  "RAM_D3_IN": {
+   "pins": [
+    "K22.B",
+    "H30.D",
+    "M35.D",
+    "K21.Q"
+   ],
+   "ports": [
+    "p1:RAM_D3_IN",
+    "p4:RAM_D3_IN"
+   ]
+  },
+  "RAM_D3_OUT": {
+   "pins": [
+    "M34.D"
+   ],
+   "ports": [
+    "p4:RAM_D3_OUT"
+   ]
+  },
+  "REG0_D0": {
+   "pins": [
+    "F6.Q",
+    "G9.B"
+   ],
+   "ports": [
+    "p2:REG0_D0",
+    "p5:REG0_D0"
+   ]
+  },
+  "REG0_D1": {
+   "pins": [
+    "E4.Q",
+    "D5.D0"
+   ],
+   "ports": [
+    "p2:REG0_D1",
+    "p5:REG0_D1"
+   ]
+  },
+  "REG0_D2": {
+   "pins": [
+    "A3.Q",
+    "A8.D0"
+   ],
+   "ports": [
+    "p2:REG0_D2",
+    "p5:REG0_D2"
+   ]
+  },
+  "REG0_D3": {
+   "pins": [
+    "A16.Q",
+    "B15.D0"
+   ],
+   "ports": [
+    "p2:REG0_D3",
+    "p5:REG0_D3"
+   ]
+  },
+  "REG0_D4": {
+   "pins": [
+    "F3.Q",
+    "D2.D0"
+   ],
+   "ports": [
+    "p2:REG0_D4",
+    "p5:REG0_D4"
+   ]
+  },
+  "REG0_D5": {
+   "pins": [
+    "B7.Q",
+    "C8.D0"
+   ],
+   "ports": [
+    "p2:REG0_D5",
+    "p5:REG0_D5"
+   ]
+  },
+  "REG0_D6": {
+   "pins": [
+    "F1.Q",
+    "E2.D0"
+   ],
+   "ports": [
+    "p2:REG0_D6",
+    "p5:REG0_D6"
+   ]
+  },
+  "REG0_D7": {
+   "pins": [
+    "B9.Q",
+    "A12.D0"
+   ],
+   "ports": [
+    "p2:REG0_D7",
+    "p5:REG0_D7"
+   ]
+  },
+  "REG1_D0": {
+   "pins": [
+    "F5.Q",
+    "G14.B"
+   ],
+   "ports": [
+    "p2:REG1_D0",
+    "p5:REG1_D0"
+   ]
+  },
+  "REG1_D1": {
+   "pins": [
+    "E5.Q",
+    "D5.D2"
+   ],
+   "ports": [
+    "p2:REG1_D1",
+    "p5:REG1_D1"
+   ]
+  },
+  "REG1_D2": {
+   "pins": [
+    "A7.Q",
+    "A8.D2"
+   ],
+   "ports": [
+    "p2:REG1_D2",
+    "p5:REG1_D2"
+   ]
+  },
+  "REG1_D3": {
+   "pins": [
+    "A17.Q",
+    "B15.D2"
+   ],
+   "ports": [
+    "p2:REG1_D3",
+    "p5:REG1_D3"
+   ]
+  },
+  "REG1_D4": {
+   "pins": [
+    "D3.Q",
+    "D2.D2"
+   ],
+   "ports": [
+    "p2:REG1_D4",
+    "p5:REG1_D4"
+   ]
+  },
+  "REG1_D5": {
+   "pins": [
+    "C6.Q",
+    "C8.D2"
+   ],
+   "ports": [
+    "p2:REG1_D5",
+    "p5:REG1_D5"
+   ]
+  },
+  "REG1_D6": {
+   "pins": [
+    "E3.Q",
+    "E2.D2"
+   ],
+   "ports": [
+    "p2:REG1_D6",
+    "p5:REG1_D6"
+   ]
+  },
+  "REG1_D7": {
+   "pins": [
+    "A10.Q",
+    "A12.D2"
+   ],
+   "ports": [
+    "p2:REG1_D7",
+    "p5:REG1_D7"
+   ]
+  },
+  "REG2_D0": {
+   "pins": [
+    "E9.Q",
+    "F7.D0"
+   ],
+   "ports": [
+    "p2:REG2_D0",
+    "p5:REG2_D0"
+   ]
+  },
+  "REG2_D1": {
+   "pins": [
+    "E14.Q",
+    "D9.D0"
+   ],
+   "ports": [
+    "p2:REG2_D1",
+    "p5:REG2_D1"
+   ]
+  },
+  "REG2_D2": {
+   "pins": [
+    "A13.Q",
+    "B12.D0"
+   ],
+   "ports": [
+    "p2:REG2_D2",
+    "p5:REG2_D2"
+   ]
+  },
+  "REG2_D3": {
+   "pins": [
+    "F11.Q",
+    "F14.D0"
+   ],
+   "ports": [
+    "p2:REG2_D3",
+    "p5:REG2_D3"
+   ]
+  },
+  "REG2_D4": {
+   "pins": [
+    "H6.Q",
+    "H8.D0"
+   ],
+   "ports": [
+    "p2:REG2_D4",
+    "p5:REG2_D4"
+   ]
+  },
+  "REG2_D5": {
+   "pins": [
+    "C13.Q",
+    "C11.D0"
+   ],
+   "ports": [
+    "p2:REG2_D5",
+    "p5:REG2_D5"
+   ]
+  },
+  "REG2_D6": {
+   "pins": [
+    "E11.Q",
+    "D7.D0"
+   ],
+   "ports": [
+    "p2:REG2_D6",
+    "p5:REG2_D6"
+   ]
+  },
+  "REG2_D7": {
+   "pins": [
+    "K7.Q",
+    "K9.D0"
+   ],
+   "ports": [
+    "p2:REG2_D7",
+    "p5:REG2_D7"
+   ]
+  },
+  "REG3_D0": {
+   "pins": [
+    "E10.Q",
+    "F7.D1"
+   ],
+   "ports": [
+    "p2:REG3_D0",
+    "p5:REG3_D0"
+   ]
+  },
+  "REG3_D1": {
+   "pins": [
+    "D11.Q",
+    "D9.D1"
+   ],
+   "ports": [
+    "p2:REG3_D1",
+    "p5:REG3_D1"
+   ]
+  },
+  "REG3_D2": {
+   "pins": [
+    "A14.Q",
+    "B12.D1"
+   ],
+   "ports": [
+    "p2:REG3_D2",
+    "p5:REG3_D2"
+   ]
+  },
+  "REG3_D3": {
+   "pins": [
+    "C19.Q",
+    "F14.D1"
+   ],
+   "ports": [
+    "p2:REG3_D3",
+    "p5:REG3_D3"
+   ]
+  },
+  "REG3_D4": {
+   "pins": [
+    "H7.Q",
+    "H8.D1"
+   ],
+   "ports": [
+    "p2:REG3_D4",
+    "p5:REG3_D4"
+   ]
+  },
+  "REG3_D5": {
+   "pins": [
+    "B6.Q",
+    "C11.D1"
+   ],
+   "ports": [
+    "p2:REG3_D5",
+    "p5:REG3_D5"
+   ]
+  },
+  "REG3_D6": {
+   "pins": [
+    "D6.Q",
+    "D7.D1"
+   ],
+   "ports": [
+    "p2:REG3_D6",
+    "p5:REG3_D6"
+   ]
+  },
+  "REG3_D7": {
+   "pins": [
+    "J7.Q",
+    "K9.D1"
+   ],
+   "ports": [
+    "p2:REG3_D7",
+    "p5:REG3_D7"
+   ]
+  },
+  "REG4_D0": {
+   "pins": [
+    "F9.Q",
+    "F7.D2"
+   ],
+   "ports": [
+    "p2:REG4_D0",
+    "p5:REG4_D0"
+   ]
+  },
+  "REG4_D1": {
+   "pins": [
+    "E12.Q",
+    "D9.D2"
+   ],
+   "ports": [
+    "p2:REG4_D1",
+    "p5:REG4_D1"
+   ]
+  },
+  "REG4_D2": {
+   "pins": [
+    "B11.Q",
+    "B12.D2"
+   ],
+   "ports": [
+    "p2:REG4_D2",
+    "p5:REG4_D2"
+   ]
+  },
+  "REG4_D3": {
+   "pins": [
+    "F12.Q",
+    "F14.D2"
+   ],
+   "ports": [
+    "p2:REG4_D3",
+    "p5:REG4_D3"
+   ]
+  },
+  "REG4_D4": {
+   "pins": [
+    "J6.Q",
+    "H8.D2"
+   ],
+   "ports": [
+    "p2:REG4_D4",
+    "p5:REG4_D4"
+   ]
+  },
+  "REG4_D5": {
+   "pins": [
+    "C10.Q",
+    "C11.D2"
+   ],
+   "ports": [
+    "p2:REG4_D5",
+    "p5:REG4_D5"
+   ]
+  },
+  "REG4_D6": {
+   "pins": [
+    "C5.Q",
+    "D7.D2"
+   ],
+   "ports": [
+    "p2:REG4_D6",
+    "p5:REG4_D6"
+   ]
+  },
+  "REG4_D7": {
+   "pins": [
+    "L1.Q",
+    "K9.D2"
+   ],
+   "ports": [
+    "p2:REG4_D7",
+    "p5:REG4_D7"
+   ]
+  },
+  "REG5_D0": {
+   "pins": [
+    "F10.Q",
+    "F7.D3"
+   ],
+   "ports": [
+    "p2:REG5_D0",
+    "p5:REG5_D0"
+   ]
+  },
+  "REG5_D1": {
+   "pins": [
+    "E13.Q",
+    "D9.D3"
+   ],
+   "ports": [
+    "p2:REG5_D1",
+    "p5:REG5_D1"
+   ]
+  },
+  "REG5_D2": {
+   "pins": [
+    "A15.Q",
+    "B12.D3"
+   ],
+   "ports": [
+    "p2:REG5_D2",
+    "p5:REG5_D2"
+   ]
+  },
+  "REG5_D3": {
+   "pins": [
+    "C16.Q",
+    "F14.D3"
+   ],
+   "ports": [
+    "p2:REG5_D3",
+    "p5:REG5_D3"
+   ]
+  },
+  "REG5_D4": {
+   "pins": [
+    "J5.Q",
+    "H8.D3"
+   ],
+   "ports": [
+    "p2:REG5_D4",
+    "p5:REG5_D4"
+   ]
+  },
+  "REG5_D5": {
+   "pins": [
+    "C14.Q",
+    "C11.D3"
+   ],
+   "ports": [
+    "p2:REG5_D5",
+    "p5:REG5_D5"
+   ]
+  },
+  "REG5_D6": {
+   "pins": [
+    "C15.Q",
+    "D7.D3"
+   ],
+   "ports": [
+    "p2:REG5_D6",
+    "p5:REG5_D6"
+   ]
+  },
+  "REG5_D7": {
+   "pins": [
+    "L8.Q",
+    "K9.D3"
+   ],
+   "ports": [
+    "p2:REG5_D7",
+    "p5:REG5_D7"
+   ]
+  },
+  "REG6_D0": {
+   "pins": [
+    "B32.Q",
+    "B31.A"
+   ],
+   "ports": [
+    "p2:REG6_D0",
+    "p5:REG6_D0"
+   ]
+  },
+  "REG6_D1": {
+   "pins": [
+    "C29.Q",
+    "C28B.A"
+   ],
+   "ports": [
+    "p2:REG6_D1",
+    "p5:REG6_D1"
+   ]
+  },
+  "REG6_D2": {
+   "pins": [
+    "C23.Q",
+    "B26.A"
+   ],
+   "ports": [
+    "p2:REG6_D2",
+    "p5:REG6_D2"
+   ]
+  },
+  "REG6_D3": {
+   "pins": [
+    "C25.Q",
+    "C27.A"
+   ],
+   "ports": [
+    "p2:REG6_D3",
+    "p5:REG6_D3"
+   ]
+  },
+  "REG6_D4": {
+   "pins": [
+    "D15.Q",
+    "D16.A"
+   ],
+   "ports": [
+    "p2:REG6_D4",
+    "p5:REG6_D4"
+   ]
+  },
+  "REG6_D5": {
+   "pins": [
+    "B27.Q",
+    "B28.A"
+   ],
+   "ports": [
+    "p2:REG6_D5",
+    "p5:REG6_D5"
+   ]
+  },
+  "REG7_D0": {
+   "pins": [
+    "A36.Q",
+    "A40.B"
+   ],
+   "ports": [
+    "p2:REG7_D0",
+    "p5:REG7_D0"
+   ]
+  },
+  "REG7_D1": {
+   "pins": [
+    "E36.Q",
+    "E37.B"
+   ],
+   "ports": [
+    "p2:REG7_D1",
+    "p5:REG7_D1"
+   ]
+  },
+  "REG7_D2": {
+   "pins": [
+    "A21.Q",
+    "A25.B"
+   ],
+   "ports": [
+    "p2:REG7_D2",
+    "p5:REG7_D2"
+   ]
+  },
+  "REG7_D3": {
+   "pins": [
+    "C20.Q",
+    "A26.B"
+   ],
+   "ports": [
+    "p2:REG7_D3",
+    "p5:REG7_D3"
+   ]
+  },
+  "REG7_D4": {
+   "pins": [
+    "E31.Q",
+    "E32.B"
+   ],
+   "ports": [
+    "p2:REG7_D4",
+    "p5:REG7_D4"
+   ]
+  },
+  "REG7_D5": {
+   "pins": [
+    "A35.Q",
+    "A38.B"
+   ],
+   "ports": [
+    "p2:REG7_D5",
+    "p5:REG7_D5"
+   ]
+  },
+  "REG8_D0": {
+   "pins": [
+    "F4.Q",
+    "G10.D1"
+   ],
+   "ports": [
+    "p2:REG8_D0",
+    "p5:REG8_D0"
+   ]
+  },
+  "REG8_D1": {
+   "pins": [
+    "E7.Q",
+    "D5.D1"
+   ],
+   "ports": [
+    "p2:REG8_D1",
+    "p5:REG8_D1"
+   ]
+  },
+  "REG8_D2": {
+   "pins": [
+    "B4.Q",
+    "A8.D1"
+   ],
+   "ports": [
+    "p2:REG8_D2",
+    "p5:REG8_D2"
+   ]
+  },
+  "REG8_D3": {
+   "pins": [
+    "A19.Q",
+    "B15.D1"
+   ],
+   "ports": [
+    "p2:REG8_D3",
+    "p5:REG8_D3"
+   ]
+  },
+  "REG8_D4": {
+   "pins": [
+    "E1.Q",
+    "D2.D1"
+   ],
+   "ports": [
+    "p2:REG8_D4",
+    "p5:REG8_D4"
+   ]
+  },
+  "REG8_D5": {
+   "pins": [
+    "C7.Q",
+    "C8.D1"
+   ],
+   "ports": [
+    "p2:REG8_D5",
+    "p5:REG8_D5"
+   ]
+  },
+  "REG8_D6": {
+   "pins": [
+    "F2.Q",
+    "E2.D1"
+   ],
+   "ports": [
+    "p2:REG8_D6",
+    "p5:REG8_D6"
+   ]
+  },
+  "REG8_D7": {
+   "pins": [
+    "A11.Q",
+    "A12.D1"
+   ],
+   "ports": [
+    "p2:REG8_D7",
+    "p5:REG8_D7"
+   ]
+  },
+  "REG9_D0": {
+   "pins": [
+    "E8.Q",
+    "G10.D3"
+   ],
+   "ports": [
+    "p2:REG9_D0",
+    "p5:REG9_D0"
+   ]
+  },
+  "REG9_D1": {
+   "pins": [
+    "D4.Q",
+    "D5.D3"
+   ],
+   "ports": [
+    "p2:REG9_D1",
+    "p5:REG9_D1"
+   ]
+  },
+  "REG9_D2": {
+   "pins": [
+    "B5.Q",
+    "A8.D3"
+   ],
+   "ports": [
+    "p2:REG9_D2",
+    "p5:REG9_D2"
+   ]
+  },
+  "REG9_D3": {
+   "pins": [
+    "B14.Q",
+    "B15.D3"
+   ],
+   "ports": [
+    "p2:REG9_D3",
+    "p5:REG9_D3"
+   ]
+  },
+  "REG9_D4": {
+   "pins": [
+    "B3.Q",
+    "D2.D3"
+   ],
+   "ports": [
+    "p2:REG9_D4",
+    "p5:REG9_D4"
+   ]
+  },
+  "REG9_D5": {
+   "pins": [
+    "B8.Q",
+    "C8.D3"
+   ],
+   "ports": [
+    "p2:REG9_D5",
+    "p5:REG9_D5"
+   ]
+  },
+  "REG9_D6": {
+   "pins": [
+    "B1.Q",
+    "E2.D3"
+   ],
+   "ports": [
+    "p2:REG9_D6",
+    "p5:REG9_D6"
+   ]
+  },
+  "REG9_D7": {
+   "pins": [
+    "B10.Q",
+    "A12.D3"
+   ],
+   "ports": [
+    "p2:REG9_D7",
+    "p5:REG9_D7"
+   ]
+  },
+  "REGF_D0": {
+   "pins": [
+    "B33.Q",
+    "B31.B"
+   ],
+   "ports": [
+    "p2:REGF_D0",
+    "p5:REGF_D0"
+   ]
+  },
+  "REGF_D1": {
+   "pins": [
+    "C30.Q",
+    "C28B.B"
+   ],
+   "ports": [
+    "p2:REGF_D1",
+    "p5:REGF_D1"
+   ]
+  },
+  "REGF_D2": {
+   "pins": [
+    "B25.Q",
+    "B26.B"
+   ],
+   "ports": [
+    "p2:REGF_D2",
+    "p5:REGF_D2"
+   ]
+  },
+  "REGF_D3": {
+   "pins": [
+    "C26.Q",
+    "C27.B"
+   ],
+   "ports": [
+    "p2:REGF_D3",
+    "p5:REGF_D3"
+   ]
+  },
+  "REGF_D4": {
+   "pins": [
+    "D17.Q",
+    "D16.B"
+   ],
+   "ports": [
+    "p2:REGF_D4",
+    "p5:REGF_D4"
+   ]
+  },
+  "REGF_D5": {
+   "pins": [
+    "B29.Q",
+    "B28.B"
+   ],
+   "ports": [
+    "p2:REGF_D5",
+    "p5:REGF_D5"
+   ]
+  },
+  "ROM_A0": {
+   "pins": [
+    "H3.A",
+    "K5.Q"
+   ],
+   "ports": [
+    "p1:ROM_A0",
+    "p4:ROM_A0"
+   ]
+  },
+  "ROM_A1": {
+   "pins": [
+    "L7.A",
+    "L6.Q"
+   ],
+   "ports": [
+    "p1:ROM_A1",
+    "p4:ROM_A1"
+   ]
+  },
+  "ROM_A2": {
+   "pins": [
+    "G7.A",
+    "J2.Q",
+    "G1.B"
+   ],
+   "ports": [
+    "p1:ROM_A2",
+    "p4:ROM_A2"
+   ]
+  },
+  "ROM_A3": {
+   "pins": [
+    "H1.A",
+    "H2.Q"
+   ],
+   "ports": [
+    "p1:ROM_A3",
+    "p4:ROM_A3"
+   ]
+  },
+  "ROM_A4": {
+   "pins": [
+    "H3.B",
+    "J4.Q",
+    "G8.B"
+   ],
+   "ports": [
+    "p1:ROM_A4",
+    "p4:ROM_A4"
+   ]
+  },
+  "ROM_A5": {
+   "pins": [
+    "L7.B",
+    "H5.Q"
+   ],
+   "ports": [
+    "p1:ROM_A5",
+    "p4:ROM_A5"
+   ]
+  },
+  "ROM_A6": {
+   "pins": [
+    "G7.B",
+    "K4.Q",
+    "M7.B"
+   ],
+   "ports": [
+    "p1:ROM_A6",
+    "p4:ROM_A6"
+   ]
+  },
+  "ROM_A7": {
+   "pins": [
+    "H1.B",
+    "L4.Q"
+   ],
+   "ports": [
+    "p1:ROM_A7",
+    "p4:ROM_A7"
+   ]
+  },
+  "ROM_D0": {
+   "pins": [
+    "M6.D"
+   ],
+   "ports": [
+    "p4:ROM_D0"
+   ]
+  },
+  "ROM_D1": {
+   "pins": [
+    "M12.D"
+   ],
+   "ports": [
+    "p4:ROM_D1"
+   ]
+  },
+  "ROM_D10": {
+   "pins": [
+    "H10.D"
+   ],
+   "ports": [
+    "p4:ROM_D10"
+   ]
+  },
+  "ROM_D11": {
+   "pins": [
+    "H12.D"
+   ],
+   "ports": [
+    "p4:ROM_D11"
+   ]
+  },
+  "ROM_D2": {
+   "pins": [
+    "M16.D"
+   ],
+   "ports": [
+    "p4:ROM_D2"
+   ]
+  },
+  "ROM_D3": {
+   "pins": [
+    "M15.D"
+   ],
+   "ports": [
+    "p4:ROM_D3"
+   ]
+  },
+  "ROM_D4": {
+   "pins": [
+    "L9.D"
+   ],
+   "ports": [
+    "p4:ROM_D4"
+   ]
+  },
+  "ROM_D5": {
+   "pins": [
+    "M11.D"
+   ],
+   "ports": [
+    "p4:ROM_D5"
+   ]
+  },
+  "ROM_D6": {
+   "pins": [
+    "L16.D"
+   ],
+   "ports": [
+    "p4:ROM_D6"
+   ]
+  },
+  "ROM_D7": {
+   "pins": [
+    "K13.D"
+   ],
+   "ports": [
+    "p4:ROM_D7"
+   ]
+  },
+  "ROM_D8": {
+   "pins": [
+    "J13.D"
+   ],
+   "ports": [
+    "p4:ROM_D8"
+   ]
+  },
+  "ROM_D9": {
+   "pins": [
+    "K11.D"
+   ],
+   "ports": [
+    "p4:ROM_D9"
+   ]
+  },
+  "ROM_EN?": {
+   "pins": [
+    "M31.Z"
+   ],
+   "ports": [
+    "p4:ROM_EN?"
+   ]
+  },
+  "RW": {
+   "pins": [
+    "C9.Z",
+    "E23.B",
+    "E27.B"
+   ],
+   "ports": [
+    "p1:RW",
+    "p1:RW",
+    "p1:RW"
+   ]
+  },
+  "VCC": {
+   "pins": [
+    "J38./RESET",
+    "G50.D",
+    "K14.C",
+    "K18.D"
+   ],
+   "ports": [
+    "p3:VCC",
+    "p3:VCC",
+    "p4:VCC",
+    "p4:VCC"
+   ]
+  },
+  "WR_8000": {
+   "pins": [
+    "E33.Z",
+    "E30.CLK",
+    "G17.CLK",
+    "G16.CLK",
+    "E28.CLK",
+    "F13.CLK",
+    "E15.CLK",
+    "D13.CLK",
+    "D14.CLK"
+   ],
+   "ports": [
+    "p1:WR_8000",
+    "p2:WR_8000"
+   ]
+  },
+  "WR_8001": {
+   "pins": [
+    "E25.A",
+    "E34.Z"
+   ],
+   "ports": [
+    "p1:WR_8001",
+    "p1:WR_8001"
+   ]
+  },
+  "p1_288": {
+   "pins": [
+    "E41.Z",
+    "E42.A"
+   ],
+   "ports": []
+  },
+  "p1_290": {
+   "pins": [
+    "F31.Z",
+    "F26.A"
+   ],
+   "ports": []
+  },
+  "p1_292": {
+   "pins": [
+    "D1.Z",
+    "B2.A"
+   ],
+   "ports": []
+  },
+  "p1_294": {
+   "pins": [
+    "G53.Z",
+    "E39.A"
+   ],
+   "ports": []
+  },
+  "p1_296": {
+   "pins": [
+    "C2.Z",
+    "C1.A"
+   ],
+   "ports": []
+  },
+  "p1_298": {
+   "pins": [
+    "A41.Z",
+    "A39.A"
+   ],
+   "ports": []
+  },
+  "p1_300": {
+   "pins": [
+    "A1.Z",
+    "A5.A"
+   ],
+   "ports": []
+  },
+  "p1_302": {
+   "pins": [
+    "A42.Z",
+    "A37.A"
+   ],
+   "ports": []
+  },
+  "p1_343": {
+   "pins": [
+    "D12./E",
+    "E25.Z"
+   ],
+   "ports": []
+  },
+  "p1_347": {
+   "pins": [
+    "B16.Z",
+    "B21.A"
+   ],
+   "ports": []
+  },
+  "p1_356": {
+   "pins": [
+    "B23.A",
+    "B20.Z"
+   ],
+   "ports": []
+  },
+  "p1_357": {
+   "pins": [
+    "D12.X7",
+    "B16.B",
+    "B20.B"
+   ],
+   "ports": []
+  },
+  "p1_361": {
+   "pins": [
+    "C21.Z",
+    "C17.A"
+   ],
+   "ports": []
+  },
+  "p1_362": {
+   "pins": [
+    "D12.X0",
+    "C21.B",
+    "B18.B"
+   ],
+   "ports": []
+  },
+  "p1_370": {
+   "pins": [
+    "A18.A",
+    "B18.Z"
+   ],
+   "ports": []
+  },
+  "p1_375": {
+   "pins": [
+    "E17.Z",
+    "G12.A"
+   ],
+   "ports": []
+  },
+  "p1_376": {
+   "pins": [
+    "D12.X4",
+    "E17.B"
+   ],
+   "ports": []
+  },
+  "p1_382": {
+   "pins": [
+    "C22.Z",
+    "C24.A"
+   ],
+   "ports": []
+  },
+  "p1_383": {
+   "pins": [
+    "D12.X6",
+    "C22.B"
+   ],
+   "ports": []
+  },
+  "p1_389": {
+   "pins": [
+    "E19.Z",
+    "G11.A"
+   ],
+   "ports": []
+  },
+  "p1_390": {
+   "pins": [
+    "D12.X2",
+    "E19.B"
+   ],
+   "ports": []
+  },
+  "p1_398": {
+   "pins": [
+    "B17.A",
+    "B19.Z"
+   ],
+   "ports": []
+  },
+  "p1_400": {
+   "pins": [
+    "B18.A",
+    "B19.A",
+    "C18.Z"
+   ],
+   "ports": []
+  },
+  "p1_406": {
+   "pins": [
+    "B22.Z",
+    "A22.A"
+   ],
+   "ports": []
+  },
+  "p1_407": {
+   "pins": [
+    "D12.X1",
+    "B19.B",
+    "B22.B"
+   ],
+   "ports": []
+  },
+  "p1_410": {
+   "pins": [
+    "B20.A",
+    "B24.Z"
+   ],
+   "ports": []
+  },
+  "p1_420": {
+   "pins": [
+    "E20.Z",
+    "G15.A"
+   ],
+   "ports": []
+  },
+  "p1_421": {
+   "pins": [
+    "D12.X5",
+    "E20.B"
+   ],
+   "ports": []
+  },
+  "p1_428": {
+   "pins": [
+    "D12.X3",
+    "E18.B"
+   ],
+   "ports": []
+  },
+  "p1_430": {
+   "pins": [
+    "E18.Z",
+    "E16.A"
+   ],
+   "ports": []
+  },
+  "p1_434": {
+   "pins": [
+    "G30.B",
+    "G35.Z"
+   ],
+   "ports": []
+  },
+  "p1_437": {
+   "pins": [
+    "G30.Z",
+    "H33.A"
+   ],
+   "ports": []
+  },
+  "p1_477": {
+   "pins": [
+    "E33.A",
+    "D19.X0"
+   ],
+   "ports": []
+  },
+  "p1_479": {
+   "pins": [
+    "F28.A",
+    "D19.X4"
+   ],
+   "ports": []
+  },
+  "p1_486": {
+   "pins": [
+    "E24.Z",
+    "D19./E"
+   ],
+   "ports": []
+  },
+  "p1_491": {
+   "pins": [
+    "E34.A",
+    "D19.X1"
+   ],
+   "ports": []
+  },
+  "p1_496": {
+   "pins": [
+    "E24.A",
+    "E23.Z"
+   ],
+   "ports": []
+  },
+  "p1_507": {
+   "pins": [
+    "D19.X3"
+   ],
+   "ports": []
+  },
+  "p1_520": {
+   "pins": [
+    "M1.A",
+    "G29.Z"
+   ],
+   "ports": []
+  },
+  "p1_536": {
+   "pins": [
+    "H38.A",
+    "G41.Z"
+   ],
+   "ports": []
+  },
+  "p1_538": {
+   "pins": [
+    "G35.B",
+    "H34.Z",
+    "G29.C",
+    "G41.B"
+   ],
+   "ports": []
+  },
+  "p1_543": {
+   "pins": [
+    "G41.S",
+    "F22.Q"
+   ],
+   "ports": []
+  },
+  "p1_544": {
+   "pins": [
+    "F22.XQ"
+   ],
+   "ports": []
+  },
+  "p1_548": {
+   "pins": [
+    "G35.A",
+    "G29.B",
+    "F17.Q"
+   ],
+   "ports": []
+  },
+  "p1_549": {
+   "pins": [
+    "F17.XQ"
+   ],
+   "ports": []
+  },
+  "p1_558": {
+   "pins": [
+    "E27.Z",
+    "E26.A"
+   ],
+   "ports": []
+  },
+  "p1_559": {
+   "pins": [
+    "E26.B",
+    "E21.Z"
+   ],
+   "ports": []
+  },
+  "p1_560": {
+   "pins": [
+    "A6.A",
+    "E26.Z"
+   ],
+   "ports": []
+  },
+  "p1_564": {
+   "pins": [
+    "G4.Z",
+    "E23.A",
+    "E21.A"
+   ],
+   "ports": []
+  },
+  "p1_572": {
+   "pins": [
+    "H17.Z",
+    "H16.B"
+   ],
+   "ports": []
+  },
+  "p1_575": {
+   "pins": [
+    "H4.A",
+    "H16.Z"
+   ],
+   "ports": []
+  },
+  "p1_578": {
+   "pins": [
+    "G30.A",
+    "M9.Z",
+    "G29.A",
+    "H16.A"
+   ],
+   "ports": []
+  },
+  "p1_589": {
+   "pins": [
+    "H1.S",
+    "H3.S",
+    "G7.S",
+    "J29.S",
+    "K22.S",
+    "K19.S",
+    "L7.S",
+    "J32.S",
+    "J19.Z"
+   ],
+   "ports": []
+  },
+  "p1_590": {
+   "pins": [
+    "H1.Z",
+    "A43.A"
+   ],
+   "ports": []
+  },
+  "p1_598": {
+   "pins": [
+    "H3.Z",
+    "C4.A"
+   ],
+   "ports": []
+  },
+  "p1_602": {
+   "pins": [
+    "A2.A",
+    "G7.Z"
+   ],
+   "ports": []
+  },
+  "p1_625": {
+   "pins": [
+    "J29.Z",
+    "D21.A"
+   ],
+   "ports": []
+  },
+  "p1_632": {
+   "pins": [
+    "K22.Z",
+    "G51.A"
+   ],
+   "ports": []
+  },
+  "p1_639": {
+   "pins": [
+    "K19.Z",
+    "C3.A"
+   ],
+   "ports": []
+  },
+  "p1_659": {
+   "pins": [
+    "B35.A",
+    "L7.Z"
+   ],
+   "ports": []
+  },
+  "p1_669": {
+   "pins": [
+    "F27.A",
+    "J32.Z"
+   ],
+   "ports": []
+  },
+  "p2_1002": {
+   "pins": [
+    "E36./Q"
+   ],
+   "ports": []
+  },
+  "p2_1007": {
+   "pins": [
+    "A36./Q"
+   ],
+   "ports": []
+  },
+  "p2_1012": {
+   "pins": [
+    "A21./Q"
+   ],
+   "ports": []
+  },
+  "p2_1017": {
+   "pins": [
+    "E31./Q"
+   ],
+   "ports": []
+  },
+  "p2_1022": {
+   "pins": [
+    "C20./Q"
+   ],
+   "ports": []
+  },
+  "p2_1027": {
+   "pins": [
+    "B25./Q"
+   ],
+   "ports": []
+  },
+  "p2_1032": {
+   "pins": [
+    "B33./Q"
+   ],
+   "ports": []
+  },
+  "p2_1037": {
+   "pins": [
+    "C30./Q"
+   ],
+   "ports": []
+  },
+  "p2_1042": {
+   "pins": [
+    "C26./Q"
+   ],
+   "ports": []
+  },
+  "p2_1047": {
+   "pins": [
+    "D17./Q"
+   ],
+   "ports": []
+  },
+  "p2_463": {
+   "pins": [
+    "B27./Q"
+   ],
+   "ports": []
+  },
+  "p2_528": {
+   "pins": [
+    "E30./Q"
+   ],
+   "ports": []
+  },
+  "p2_530": {
+   "pins": [
+    "E30.Q"
+   ],
+   "ports": []
+  },
+  "p2_539": {
+   "pins": [
+    "G17./Q"
+   ],
+   "ports": []
+  },
+  "p2_545": {
+   "pins": [
+    "G16./Q"
+   ],
+   "ports": []
+  },
+  "p2_551": {
+   "pins": [
+    "E28./Q"
+   ],
+   "ports": []
+  },
+  "p2_557": {
+   "pins": [
+    "F13./Q"
+   ],
+   "ports": []
+  },
+  "p2_563": {
+   "pins": [
+    "E15./Q"
+   ],
+   "ports": []
+  },
+  "p2_569": {
+   "pins": [
+    "D13./Q"
+   ],
+   "ports": []
+  },
+  "p2_575": {
+   "pins": [
+    "D14./Q"
+   ],
+   "ports": []
+  },
+  "p2_577": {
+   "pins": [
+    "D18.A",
+    "D14.Q"
+   ],
+   "ports": []
+  },
+  "p2_593": {
+   "pins": [
+    "B9.XQ"
+   ],
+   "ports": []
+  },
+  "p2_598": {
+   "pins": [
+    "F1.XQ"
+   ],
+   "ports": []
+  },
+  "p2_603": {
+   "pins": [
+    "B7.XQ"
+   ],
+   "ports": []
+  },
+  "p2_608": {
+   "pins": [
+    "F3.XQ"
+   ],
+   "ports": []
+  },
+  "p2_616": {
+   "pins": [
+    "A16.XQ"
+   ],
+   "ports": []
+  },
+  "p2_620": {
+   "pins": [
+    "A3.XQ"
+   ],
+   "ports": []
+  },
+  "p2_624": {
+   "pins": [
+    "E4.XQ"
+   ],
+   "ports": []
+  },
+  "p2_628": {
+   "pins": [
+    "F6.XQ"
+   ],
+   "ports": []
+  },
+  "p2_648": {
+   "pins": [
+    "A10.XQ"
+   ],
+   "ports": []
+  },
+  "p2_652": {
+   "pins": [
+    "E3.XQ"
+   ],
+   "ports": []
+  },
+  "p2_656": {
+   "pins": [
+    "C6.XQ"
+   ],
+   "ports": []
+  },
+  "p2_660": {
+   "pins": [
+    "D3.XQ"
+   ],
+   "ports": []
+  },
+  "p2_664": {
+   "pins": [
+    "A17.XQ"
+   ],
+   "ports": []
+  },
+  "p2_668": {
+   "pins": [
+    "A7.XQ"
+   ],
+   "ports": []
+  },
+  "p2_672": {
+   "pins": [
+    "E5.XQ"
+   ],
+   "ports": []
+  },
+  "p2_676": {
+   "pins": [
+    "F5.XQ"
+   ],
+   "ports": []
+  },
+  "p2_696": {
+   "pins": [
+    "K7.XQ"
+   ],
+   "ports": []
+  },
+  "p2_700": {
+   "pins": [
+    "E11.XQ"
+   ],
+   "ports": []
+  },
+  "p2_704": {
+   "pins": [
+    "C13.XQ"
+   ],
+   "ports": []
+  },
+  "p2_708": {
+   "pins": [
+    "H6.XQ"
+   ],
+   "ports": []
+  },
+  "p2_712": {
+   "pins": [
+    "F11.XQ"
+   ],
+   "ports": []
+  },
+  "p2_716": {
+   "pins": [
+    "A13.XQ"
+   ],
+   "ports": []
+  },
+  "p2_720": {
+   "pins": [
+    "E14.XQ"
+   ],
+   "ports": []
+  },
+  "p2_724": {
+   "pins": [
+    "E9.XQ"
+   ],
+   "ports": []
+  },
+  "p2_744": {
+   "pins": [
+    "J7.XQ"
+   ],
+   "ports": []
+  },
+  "p2_748": {
+   "pins": [
+    "D6.XQ"
+   ],
+   "ports": []
+  },
+  "p2_752": {
+   "pins": [
+    "B6.XQ"
+   ],
+   "ports": []
+  },
+  "p2_756": {
+   "pins": [
+    "H7.XQ"
+   ],
+   "ports": []
+  },
+  "p2_760": {
+   "pins": [
+    "C19.XQ"
+   ],
+   "ports": []
+  },
+  "p2_764": {
+   "pins": [
+    "A14.XQ"
+   ],
+   "ports": []
+  },
+  "p2_768": {
+   "pins": [
+    "D11.XQ"
+   ],
+   "ports": []
+  },
+  "p2_772": {
+   "pins": [
+    "E10.XQ"
+   ],
+   "ports": []
+  },
+  "p2_792": {
+   "pins": [
+    "L1.XQ"
+   ],
+   "ports": []
+  },
+  "p2_796": {
+   "pins": [
+    "C5.XQ"
+   ],
+   "ports": []
+  },
+  "p2_800": {
+   "pins": [
+    "C10.XQ"
+   ],
+   "ports": []
+  },
+  "p2_804": {
+   "pins": [
+    "J6.XQ"
+   ],
+   "ports": []
+  },
+  "p2_808": {
+   "pins": [
+    "F12.XQ"
+   ],
+   "ports": []
+  },
+  "p2_812": {
+   "pins": [
+    "B11.XQ"
+   ],
+   "ports": []
+  },
+  "p2_816": {
+   "pins": [
+    "E12.XQ"
+   ],
+   "ports": []
+  },
+  "p2_820": {
+   "pins": [
+    "F9.XQ"
+   ],
+   "ports": []
+  },
+  "p2_840": {
+   "pins": [
+    "L8.XQ"
+   ],
+   "ports": []
+  },
+  "p2_844": {
+   "pins": [
+    "C15.XQ"
+   ],
+   "ports": []
+  },
+  "p2_848": {
+   "pins": [
+    "C14.XQ"
+   ],
+   "ports": []
+  },
+  "p2_852": {
+   "pins": [
+    "J5.XQ"
+   ],
+   "ports": []
+  },
+  "p2_856": {
+   "pins": [
+    "C16.XQ"
+   ],
+   "ports": []
+  },
+  "p2_860": {
+   "pins": [
+    "A15.XQ"
+   ],
+   "ports": []
+  },
+  "p2_864": {
+   "pins": [
+    "E13.XQ"
+   ],
+   "ports": []
+  },
+  "p2_868": {
+   "pins": [
+    "F10.XQ"
+   ],
+   "ports": []
+  },
+  "p2_888": {
+   "pins": [
+    "A11.XQ"
+   ],
+   "ports": []
+  },
+  "p2_892": {
+   "pins": [
+    "F2.XQ"
+   ],
+   "ports": []
+  },
+  "p2_896": {
+   "pins": [
+    "C7.XQ"
+   ],
+   "ports": []
+  },
+  "p2_900": {
+   "pins": [
+    "E1.XQ"
+   ],
+   "ports": []
+  },
+  "p2_904": {
+   "pins": [
+    "A19.XQ"
+   ],
+   "ports": []
+  },
+  "p2_908": {
+   "pins": [
+    "B4.XQ"
+   ],
+   "ports": []
+  },
+  "p2_912": {
+   "pins": [
+    "E7.XQ"
+   ],
+   "ports": []
+  },
+  "p2_916": {
+   "pins": [
+    "F4.XQ"
+   ],
+   "ports": []
+  },
+  "p2_936": {
+   "pins": [
+    "B10.XQ"
+   ],
+   "ports": []
+  },
+  "p2_940": {
+   "pins": [
+    "B1.XQ"
+   ],
+   "ports": []
+  },
+  "p2_944": {
+   "pins": [
+    "B8.XQ"
+   ],
+   "ports": []
+  },
+  "p2_948": {
+   "pins": [
+    "B3.XQ"
+   ],
+   "ports": []
+  },
+  "p2_952": {
+   "pins": [
+    "B14.XQ"
+   ],
+   "ports": []
+  },
+  "p2_956": {
+   "pins": [
+    "B5.XQ"
+   ],
+   "ports": []
+  },
+  "p2_960": {
+   "pins": [
+    "D4.XQ"
+   ],
+   "ports": []
+  },
+  "p2_964": {
+   "pins": [
+    "E8.XQ"
+   ],
+   "ports": []
+  },
+  "p2_967": {
+   "pins": [
+    "D15./Q"
+   ],
+   "ports": []
+  },
+  "p2_972": {
+   "pins": [
+    "C25./Q"
+   ],
+   "ports": []
+  },
+  "p2_977": {
+   "pins": [
+    "C23./Q"
+   ],
+   "ports": []
+  },
+  "p2_982": {
+   "pins": [
+    "C29./Q"
+   ],
+   "ports": []
+  },
+  "p2_987": {
+   "pins": [
+    "B32./Q"
+   ],
+   "ports": []
+  },
+  "p2_992": {
+   "pins": [
+    "A35./Q"
+   ],
+   "ports": []
+  },
+  "p2_997": {
+   "pins": [
+    "B29./Q"
+   ],
+   "ports": []
+  },
+  "p3_137": {
+   "pins": [
+    "R4.Q",
+    "P4.D",
+    "R1.B"
+   ],
+   "ports": []
+  },
+  "p3_208": {
+   "pins": [
+    "S4.A",
+    "R7./Q",
+    "S6.B"
+   ],
+   "ports": []
+  },
+  "p3_231": {
+   "pins": [
+    "N3.A",
+    "N1./Q",
+    "S5.B"
+   ],
+   "ports": []
+  },
+  "p3_353": {
+   "pins": [
+    "P3.A",
+    "P1./Q",
+    "P2.B"
+   ],
+   "ports": []
+  },
+  "p3_378": {
+   "pins": [
+    "R6.Z",
+    "R4.CLK",
+    "S1.CLK",
+    "T1.CLK",
+    "V5.CLK",
+    "N1.CLK",
+    "N2.CLK",
+    "P1.CLK",
+    "R7.CLK",
+    "T3.CLK"
+   ],
+   "ports": []
+  },
+  "p3_426": {
+   "pins": [
+    "J38.D",
+    "J30.Z"
+   ],
+   "ports": []
+  },
+  "p3_427": {
+   "pins": [
+    "J38./Q"
+   ],
+   "ports": []
+  },
+  "p3_432": {
+   "pins": [
+    "J38.Q",
+    "H35.D",
+    "H35./RESET"
+   ],
+   "ports": []
+  },
+  "p3_435": {
+   "pins": [
+    "H35./Q"
+   ],
+   "ports": []
+  },
+  "p3_440": {
+   "pins": [
+    "H35.Q",
+    "J39.D",
+    "J39./RESET"
+   ],
+   "ports": []
+  },
+  "p3_443": {
+   "pins": [
+    "J39./Q"
+   ],
+   "ports": []
+  },
+  "p3_448": {
+   "pins": [
+    "J39.Q",
+    "K30.D",
+    "K30./RESET"
+   ],
+   "ports": []
+  },
+  "p3_451": {
+   "pins": [
+    "K30./Q"
+   ],
+   "ports": []
+  },
+  "p3_456": {
+   "pins": [
+    "K30.Q",
+    "K31.D",
+    "K31./RESET"
+   ],
+   "ports": []
+  },
+  "p3_459": {
+   "pins": [
+    "K31./Q"
+   ],
+   "ports": []
+  },
+  "p3_464": {
+   "pins": [
+    "K31.Q",
+    "L33.D",
+    "L33./RESET"
+   ],
+   "ports": []
+  },
+  "p3_467": {
+   "pins": [
+    "L33./Q"
+   ],
+   "ports": []
+  },
+  "p3_472": {
+   "pins": [
+    "L33.Q",
+    "L34.D",
+    "L34./RESET"
+   ],
+   "ports": []
+  },
+  "p3_475": {
+   "pins": [
+    "L34./Q"
+   ],
+   "ports": []
+  },
+  "p3_480": {
+   "pins": [
+    "L34.Q",
+    "M42.D",
+    "M42./RESET"
+   ],
+   "ports": []
+  },
+  "p3_483": {
+   "pins": [
+    "M42./Q"
+   ],
+   "ports": []
+  },
+  "p3_488": {
+   "pins": [
+    "M42.Q",
+    "M43.D",
+    "M43./RESET"
+   ],
+   "ports": []
+  },
+  "p3_491": {
+   "pins": [
+    "M43./Q"
+   ],
+   "ports": []
+  },
+  "p3_496": {
+   "pins": [
+    "M43.Q",
+    "M48.D",
+    "M48./RESET"
+   ],
+   "ports": []
+  },
+  "p3_499": {
+   "pins": [
+    "M48./Q"
+   ],
+   "ports": []
+  },
+  "p3_504": {
+   "pins": [
+    "M48.Q",
+    "L36.D",
+    "L36./RESET"
+   ],
+   "ports": []
+  },
+  "p3_507": {
+   "pins": [
+    "L36./Q"
+   ],
+   "ports": []
+  },
+  "p3_512": {
+   "pins": [
+    "L36.Q",
+    "L35.D",
+    "L35./RESET"
+   ],
+   "ports": []
+  },
+  "p3_515": {
+   "pins": [
+    "L35./Q"
+   ],
+   "ports": []
+  },
+  "p3_520": {
+   "pins": [
+    "L35.Q",
+    "K33.D",
+    "K33./RESET"
+   ],
+   "ports": []
+  },
+  "p3_523": {
+   "pins": [
+    "K33./Q"
+   ],
+   "ports": []
+  },
+  "p3_528": {
+   "pins": [
+    "K33.Q",
+    "K34.D",
+    "K34./RESET"
+   ],
+   "ports": []
+  },
+  "p3_531": {
+   "pins": [
+    "K34./Q"
+   ],
+   "ports": []
+  },
+  "p3_536": {
+   "pins": [
+    "K34.Q",
+    "J40.D",
+    "J40./RESET"
+   ],
+   "ports": []
+  },
+  "p3_539": {
+   "pins": [
+    "J40./Q"
+   ],
+   "ports": []
+  },
+  "p3_544": {
+   "pins": [
+    "J40.Q",
+    "J41.D",
+    "J41./RESET"
+   ],
+   "ports": []
+  },
+  "p3_547": {
+   "pins": [
+    "J41./Q"
+   ],
+   "ports": []
+  },
+  "p3_555": {
+   "pins": [
+    "G52.D",
+    "G52./Q"
+   ],
+   "ports": []
+  },
+  "p3_563": {
+   "pins": [
+    "G52.CLK",
+    "H40.D",
+    "H40./Q"
+   ],
+   "ports": []
+  },
+  "p3_565": {
+   "pins": [
+    "H40.Q"
+   ],
+   "ports": []
+  },
+  "p3_573": {
+   "pins": [
+    "G52.Q",
+    "H37.B"
+   ],
+   "ports": []
+  },
+  "p3_582": {
+   "pins": [
+    "R4./Q"
+   ],
+   "ports": []
+  },
+  "p3_592": {
+   "pins": [
+    "P4.Q"
+   ],
+   "ports": []
+  },
+  "p3_593": {
+   "pins": [
+    "H37.Z",
+    "R6.A",
+    "P4.CLK"
+   ],
+   "ports": []
+  },
+  "p3_600": {
+   "pins": [
+    "G50.Q"
+   ],
+   "ports": []
+  },
+  "p3_605": {
+   "pins": [
+    "G49./Q"
+   ],
+   "ports": []
+  },
+  "p3_607": {
+   "pins": [
+    "G50.CLK",
+    "G49.Q"
+   ],
+   "ports": []
+  },
+  "p3_609": {
+   "pins": [
+    "G49.CLK",
+    "G46.Z"
+   ],
+   "ports": []
+  },
+  "p3_613": {
+   "pins": [
+    "G50./Q",
+    "G44.A"
+   ],
+   "ports": []
+  },
+  "p3_616": {
+   "pins": [
+    "J41.Q",
+    "H41.D"
+   ],
+   "ports": []
+  },
+  "p3_617": {
+   "pins": [
+    "H37.A",
+    "H41./Q"
+   ],
+   "ports": []
+  },
+  "p3_619": {
+   "pins": [
+    "H41.Q"
+   ],
+   "ports": []
+  },
+  "p3_624": {
+   "pins": [
+    "G49.D",
+    "R1.A",
+    "P2.Z"
+   ],
+   "ports": []
+  },
+  "p3_629": {
+   "pins": [
+    "R4.D",
+    "R2.Q"
+   ],
+   "ports": []
+  },
+  "p3_630": {
+   "pins": [
+    "P4./Q",
+    "R2./R"
+   ],
+   "ports": []
+  },
+  "p3_636": {
+   "pins": [
+    "G50./RESET",
+    "E38.Q"
+   ],
+   "ports": []
+  },
+  "p3_644": {
+   "pins": [
+    "R1.Z",
+    "R3.A"
+   ],
+   "ports": []
+  },
+  "p3_647": {
+   "pins": [
+    "F30./Q"
+   ],
+   "ports": []
+  },
+  "p3_649": {
+   "pins": [
+    "H37.S",
+    "F30.Q"
+   ],
+   "ports": []
+  },
+  "p3_654": {
+   "pins": [
+    "R3.Z",
+    "S1./LD",
+    "T1./LD",
+    "V5./LD",
+    "N1./LD",
+    "N2./LD",
+    "P1./LD",
+    "R7./LD",
+    "T3./LD"
+   ],
+   "ports": []
+  },
+  "p3_686": {
+   "pins": [
+    "N3.B",
+    "N2.IN",
+    "N2./Q",
+    "S5.A"
+   ],
+   "ports": []
+  },
+  "p3_694": {
+   "pins": [
+    "N1.Q"
+   ],
+   "ports": []
+  },
+  "p3_696": {
+   "pins": [
+    "N3.Z",
+    "N1.IN"
+   ],
+   "ports": []
+  },
+  "p3_704": {
+   "pins": [
+    "N2.Q"
+   ],
+   "ports": []
+  },
+  "p3_712": {
+   "pins": [
+    "P3.B",
+    "T2.Z",
+    "P2.A"
+   ],
+   "ports": []
+  },
+  "p3_720": {
+   "pins": [
+    "P1.Q"
+   ],
+   "ports": []
+  },
+  "p3_722": {
+   "pins": [
+    "P3.Z",
+    "P1.IN"
+   ],
+   "ports": []
+  },
+  "p3_724": {
+   "pins": [
+    "S1.CLR",
+    "T1.CLR",
+    "V5.CLR",
+    "N1.CLR",
+    "N2.CLR",
+    "P1.CLR",
+    "R7.CLR",
+    "T3.CLR",
+    "M47.Z"
+   ],
+   "ports": []
+  },
+  "p3_737": {
+   "pins": [
+    "R7.Q"
+   ],
+   "ports": []
+  },
+  "p3_739": {
+   "pins": [
+    "S4.Z",
+    "R7.IN"
+   ],
+   "ports": []
+  },
+  "p3_745": {
+   "pins": [
+    "S2.B",
+    "S3.A",
+    "S5.Z"
+   ],
+   "ports": []
+  },
+  "p3_746": {
+   "pins": [
+    "S1./Q",
+    "S2.A"
+   ],
+   "ports": []
+  },
+  "p3_747": {
+   "pins": [
+    "S1.IN",
+    "S2.Z"
+   ],
+   "ports": []
+  },
+  "p3_748": {
+   "pins": [
+    "S1.Q",
+    "S3.B"
+   ],
+   "ports": []
+  },
+  "p3_754": {
+   "pins": [
+    "V1.B",
+    "V4.Z",
+    "T2.A"
+   ],
+   "ports": []
+  },
+  "p3_755": {
+   "pins": [
+    "T1./Q",
+    "V1.A"
+   ],
+   "ports": []
+  },
+  "p3_756": {
+   "pins": [
+    "T1.IN",
+    "V1.Z"
+   ],
+   "ports": []
+  },
+  "p3_766": {
+   "pins": [
+    "V3.B",
+    "V6.A",
+    "S6.Z"
+   ],
+   "ports": []
+  },
+  "p3_767": {
+   "pins": [
+    "V5./Q",
+    "V3.A"
+   ],
+   "ports": []
+  },
+  "p3_768": {
+   "pins": [
+    "V5.IN",
+    "V3.Z"
+   ],
+   "ports": []
+  },
+  "p3_769": {
+   "pins": [
+    "V5.Q",
+    "V6.B"
+   ],
+   "ports": []
+  },
+  "p3_774": {
+   "pins": [
+    "V2.B",
+    "V6.Z",
+    "V4.A"
+   ],
+   "ports": []
+  },
+  "p3_781": {
+   "pins": [
+    "S4.B",
+    "S3.Z",
+    "S6.A"
+   ],
+   "ports": []
+  },
+  "p3_788": {
+   "pins": [
+    "T1.Q",
+    "T2.B"
+   ],
+   "ports": []
+  },
+  "p3_798": {
+   "pins": [
+    "V2.A",
+    "V4.B",
+    "T3./Q"
+   ],
+   "ports": []
+  },
+  "p3_800": {
+   "pins": [
+    "T3.Q"
+   ],
+   "ports": []
+  },
+  "p3_802": {
+   "pins": [
+    "V2.Z",
+    "T3.IN"
+   ],
+   "ports": []
+  },
+  "p3_834": {
+   "pins": [
+    "B37.Q"
+   ],
+   "ports": []
+  },
+  "p3_839": {
+   "pins": [
+    "C32.Q"
+   ],
+   "ports": []
+  },
+  "p3_844": {
+   "pins": [
+    "C33.Q"
+   ],
+   "ports": []
+  },
+  "p3_849": {
+   "pins": [
+    "D20.Q"
+   ],
+   "ports": []
+  },
+  "p3_858": {
+   "pins": [
+    "E40.Q"
+   ],
+   "ports": []
+  },
+  "p3_863": {
+   "pins": [
+    "F24.Q"
+   ],
+   "ports": []
+  },
+  "p3_868": {
+   "pins": [
+    "F25.Q"
+   ],
+   "ports": []
+  },
+  "p3_873": {
+   "pins": [
+    "F29.Q"
+   ],
+   "ports": []
+  },
+  "p3_885": {
+   "pins": [
+    "J38.CLK",
+    "H35.CLK",
+    "J39.CLK",
+    "K30.CLK",
+    "K31.CLK",
+    "L33.CLK",
+    "L34.CLK",
+    "M42.CLK",
+    "H36.Z"
+   ],
+   "ports": []
+  },
+  "p3_887": {
+   "pins": [
+    "M43.CLK",
+    "M48.CLK",
+    "L36.CLK",
+    "L35.CLK",
+    "K33.CLK",
+    "K34.CLK",
+    "J40.CLK",
+    "J41.CLK",
+    "H39.Z"
+   ],
+   "ports": []
+  },
+  "p4_1015": {
+   "pins": [
+    "L11.Z",
+    "M15.LE",
+    "M16.LE",
+    "M6.LE",
+    "M12.LE",
+    "L9.LE",
+    "M11.LE"
+   ],
+   "ports": []
+  },
+  "p4_1036": {
+   "pins": [
+    "L9.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1041": {
+   "pins": [
+    "M11.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1075": {
+   "pins": [
+    "L22.A",
+    "M25.Z"
+   ],
+   "ports": []
+  },
+  "p4_1080": {
+   "pins": [
+    "L23.A",
+    "K15.Z"
+   ],
+   "ports": []
+  },
+  "p4_1085": {
+   "pins": [
+    "H22.A",
+    "M23.Z"
+   ],
+   "ports": []
+  },
+  "p4_1086": {
+   "pins": [
+    "M25.B",
+    "K15.B",
+    "M23.B",
+    "J11.B",
+    "H9.Z"
+   ],
+   "ports": []
+  },
+  "p4_1090": {
+   "pins": [
+    "G34.A",
+    "J11.Z"
+   ],
+   "ports": []
+  },
+  "p4_1102": {
+   "pins": [
+    "G42.Z",
+    "G39.B"
+   ],
+   "ports": []
+  },
+  "p4_1105": {
+   "pins": [
+    "G45.Z",
+    "G39.C"
+   ],
+   "ports": []
+  },
+  "p4_1113": {
+   "pins": [
+    "G37.B",
+    "H15.Z",
+    "G47.B",
+    "G31.A",
+    "G38.B"
+   ],
+   "ports": []
+  },
+  "p4_1114": {
+   "pins": [
+    "G32.A",
+    "G31.Z"
+   ],
+   "ports": []
+  },
+  "p4_1118": {
+   "pins": [
+    "F21.Z",
+    "F20.C"
+   ],
+   "ports": []
+  },
+  "p4_1122": {
+   "pins": [
+    "F20.B",
+    "F18.Z"
+   ],
+   "ports": []
+  },
+  "p4_1125": {
+   "pins": [
+    "F20.A",
+    "F19.Z"
+   ],
+   "ports": []
+  },
+  "p4_1131": {
+   "pins": [
+    "J10.D",
+    "J17.Z"
+   ],
+   "ports": []
+  },
+  "p4_1162": {
+   "pins": [
+    "G40.Z",
+    "G39.A"
+   ],
+   "ports": []
+  },
+  "p4_1165": {
+   "pins": [
+    "F20.Z",
+    "G38.A"
+   ],
+   "ports": []
+  },
+  "p4_1166": {
+   "pins": [
+    "G33.A",
+    "G38.Z"
+   ],
+   "ports": []
+  },
+  "p4_1178": {
+   "pins": [
+    "J12.Z",
+    "H19.S"
+   ],
+   "ports": []
+  },
+  "p4_1181": {
+   "pins": [
+    "G36.Z",
+    "H19.B"
+   ],
+   "ports": []
+  },
+  "p4_1185": {
+   "pins": [
+    "G36.A",
+    "G39.Z"
+   ],
+   "ports": []
+  },
+  "p4_1188": {
+   "pins": [
+    "H19.Z",
+    "H18.D"
+   ],
+   "ports": []
+  },
+  "p4_1191": {
+   "pins": [
+    "H19.A",
+    "H18.Q"
+   ],
+   "ports": []
+  },
+  "p4_1208": {
+   "pins": [
+    "H28.A",
+    "H23.Z"
+   ],
+   "ports": []
+  },
+  "p4_1209": {
+   "pins": [
+    "H24.B",
+    "H25.B",
+    "G33.Z",
+    "H28.B"
+   ],
+   "ports": []
+  },
+  "p4_1214": {
+   "pins": [
+    "F15.A",
+    "F16.Z"
+   ],
+   "ports": []
+  },
+  "p4_1215": {
+   "pins": [
+    "F21.A",
+    "G32.Z",
+    "F18.A",
+    "F15.B"
+   ],
+   "ports": []
+  },
+  "p4_1220": {
+   "pins": [
+    "L27.A",
+    "L28.Z"
+   ],
+   "ports": []
+  },
+  "p4_1221": {
+   "pins": [
+    "L29.B",
+    "L30.B",
+    "L26.Z",
+    "L27.B"
+   ],
+   "ports": []
+  },
+  "p4_1226": {
+   "pins": [
+    "H32.A",
+    "G48.Z"
+   ],
+   "ports": []
+  },
+  "p4_1227": {
+   "pins": [
+    "G43.Z",
+    "G42.B",
+    "G40.A",
+    "H32.B"
+   ],
+   "ports": []
+  },
+  "p4_1233": {
+   "pins": [
+    "L31.A",
+    "L29.A",
+    "L23.Z",
+    "L28.B"
+   ],
+   "ports": []
+  },
+  "p4_1239": {
+   "pins": [
+    "L22.Z",
+    "G42.A",
+    "G45.A",
+    "G48.B"
+   ],
+   "ports": []
+  },
+  "p4_1245": {
+   "pins": [
+    "G34.Z",
+    "F18.B",
+    "F19.A",
+    "G36.B",
+    "F16.B"
+   ],
+   "ports": []
+  },
+  "p4_1251": {
+   "pins": [
+    "H27.B",
+    "H25.A",
+    "H22.Z",
+    "H23.B"
+   ],
+   "ports": []
+  },
+  "p4_1255": {
+   "pins": [
+    "J25.Z",
+    "K21.LE",
+    "J31.LE",
+    "K23.LE",
+    "J33.LE"
+   ],
+   "ports": []
+  },
+  "p4_1266": {
+   "pins": [
+    "K17.LE",
+    "L19.LE",
+    "M28.Z",
+    "J18.LE",
+    "L21.CLK",
+    "M29.CLK",
+    "M26.LE"
+   ],
+   "ports": []
+  },
+  "p4_1277": {
+   "pins": [
+    "G45.B",
+    "G40.B",
+    "G48.A",
+    "H31.Z"
+   ],
+   "ports": []
+  },
+  "p4_1283": {
+   "pins": [
+    "H31.A",
+    "K28.Z"
+   ],
+   "ports": []
+  },
+  "p4_1289": {
+   "pins": [
+    "F21.B",
+    "F19.B",
+    "F16.A",
+    "J34.Z"
+   ],
+   "ports": []
+  },
+  "p4_1295": {
+   "pins": [
+    "J34.A",
+    "K29.Z"
+   ],
+   "ports": []
+  },
+  "p4_1301": {
+   "pins": [
+    "L31.B",
+    "L30.A",
+    "L28.A",
+    "K25.Z"
+   ],
+   "ports": []
+  },
+  "p4_1307": {
+   "pins": [
+    "K25.A",
+    "K27.Z"
+   ],
+   "ports": []
+  },
+  "p4_1313": {
+   "pins": [
+    "H27.A",
+    "H24.A",
+    "H23.A",
+    "J35.Z"
+   ],
+   "ports": []
+  },
+  "p4_1319": {
+   "pins": [
+    "J35.A",
+    "K32.Z"
+   ],
+   "ports": []
+  },
+  "p4_1326": {
+   "pins": [
+    "L20.A",
+    "J28.B",
+    "M29./Q"
+   ],
+   "ports": []
+  },
+  "p4_1328": {
+   "pins": [
+    "L19.D",
+    "L20.Z"
+   ],
+   "ports": []
+  },
+  "p4_1331": {
+   "pins": [
+    "M30.Z",
+    "M26.D"
+   ],
+   "ports": []
+  },
+  "p4_1334": {
+   "pins": [
+    "J18.D",
+    "J28.Z"
+   ],
+   "ports": []
+  },
+  "p4_1353": {
+   "pins": [
+    "H20.B",
+    "J27.Z"
+   ],
+   "ports": []
+  },
+  "p4_1355": {
+   "pins": [
+    "H20.Z",
+    "G27.A"
+   ],
+   "ports": []
+  },
+  "p4_1362": {
+   "pins": [
+    "H21.A",
+    "J16.Z"
+   ],
+   "ports": []
+  },
+  "p4_1380": {
+   "pins": [
+    "J20.B",
+    "J21.Z"
+   ],
+   "ports": []
+  },
+  "p4_1389": {
+   "pins": [
+    "H22.B",
+    "M32.Q"
+   ],
+   "ports": []
+  },
+  "p4_1390": {
+   "pins": [
+    "M32.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1393": {
+   "pins": [
+    "L23.B",
+    "M33.Q"
+   ],
+   "ports": []
+  },
+  "p4_1394": {
+   "pins": [
+    "M33.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1397": {
+   "pins": [
+    "L22.B",
+    "M34.Q"
+   ],
+   "ports": []
+  },
+  "p4_1398": {
+   "pins": [
+    "M34.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1401": {
+   "pins": [
+    "G34.B",
+    "M36.Q"
+   ],
+   "ports": []
+  },
+  "p4_1402": {
+   "pins": [
+    "M36.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1412": {
+   "pins": [
+    "G24.A",
+    "G25.Z"
+   ],
+   "ports": []
+  },
+  "p4_1416": {
+   "pins": [
+    "H31.B",
+    "H30.Q"
+   ],
+   "ports": []
+  },
+  "p4_1417": {
+   "pins": [
+    "H30.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1421": {
+   "pins": [
+    "J34.B",
+    "H29.Q"
+   ],
+   "ports": []
+  },
+  "p4_1422": {
+   "pins": [
+    "H29.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1426": {
+   "pins": [
+    "K25.B",
+    "J37.Q"
+   ],
+   "ports": []
+  },
+  "p4_1427": {
+   "pins": [
+    "J37.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1431": {
+   "pins": [
+    "J35.B",
+    "J36.Q"
+   ],
+   "ports": []
+  },
+  "p4_1432": {
+   "pins": [
+    "J36.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1437": {
+   "pins": [
+    "G25.A",
+    "G27.Z"
+   ],
+   "ports": []
+  },
+  "p4_1456": {
+   "pins": [
+    "M26.Q"
+   ],
+   "ports": []
+  },
+  "p4_1467": {
+   "pins": [
+    "J24.B",
+    "J22.Z"
+   ],
+   "ports": []
+  },
+  "p4_1470": {
+   "pins": [
+    "G28.Z",
+    "J24.E"
+   ],
+   "ports": []
+  },
+  "p4_1476": {
+   "pins": [
+    "J26.Z",
+    "M35.LE",
+    "M39.LE",
+    "K24.LE",
+    "K26.LE"
+   ],
+   "ports": []
+  },
+  "p4_1491": {
+   "pins": [
+    "M17.Z",
+    "M17_2.A"
+   ],
+   "ports": []
+  },
+  "p4_1494": {
+   "pins": [
+    "M17_1.Z",
+    "M17_2.B"
+   ],
+   "ports": []
+  },
+  "p4_1508": {
+   "pins": [
+    "K10.A",
+    "K14_1.Z"
+   ],
+   "ports": []
+  },
+  "p4_1514": {
+   "pins": [
+    "K14.Z",
+    "K14_1.A"
+   ],
+   "ports": []
+  },
+  "p4_1522": {
+   "pins": [
+    "M19.Q",
+    "M3.A"
+   ],
+   "ports": []
+  },
+  "p4_1523": {
+   "pins": [
+    "M19.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1524": {
+   "pins": [
+    "M19.LE",
+    "M22.Z"
+   ],
+   "ports": []
+  },
+  "p4_1535": {
+   "pins": [
+    "M35.Q"
+   ],
+   "ports": []
+  },
+  "p4_1542": {
+   "pins": [
+    "M39.Q"
+   ],
+   "ports": []
+  },
+  "p4_1554": {
+   "pins": [
+    "L25.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1555": {
+   "pins": [
+    "L25.LE",
+    "M21.Z"
+   ],
+   "ports": []
+  },
+  "p4_1560": {
+   "pins": [
+    "K24.Q"
+   ],
+   "ports": []
+  },
+  "p4_1567": {
+   "pins": [
+    "K26.Q"
+   ],
+   "ports": []
+  },
+  "p4_1572": {
+   "pins": [
+    "G21.Z",
+    "H2.CLR",
+    "J2.CLR",
+    "K4.CLR",
+    "L4.CLR",
+    "K5.CLR",
+    "J4.CLR",
+    "H5.CLR",
+    "L6.CLR"
+   ],
+   "ports": []
+  },
+  "p4_1581": {
+   "pins": [
+    "H2.IN",
+    "G3.Z"
+   ],
+   "ports": []
+  },
+  "p4_1586": {
+   "pins": [
+    "J2./Q",
+    "J1.A"
+   ],
+   "ports": []
+  },
+  "p4_1590": {
+   "pins": [
+    "J2.IN",
+    "J1.Z"
+   ],
+   "ports": []
+  },
+  "p4_1599": {
+   "pins": [
+    "K4./Q",
+    "K1.A"
+   ],
+   "ports": []
+  },
+  "p4_1603": {
+   "pins": [
+    "K4.IN",
+    "K1.Z"
+   ],
+   "ports": []
+  },
+  "p4_1608": {
+   "pins": [
+    "L4./Q",
+    "L3.A"
+   ],
+   "ports": []
+  },
+  "p4_1612": {
+   "pins": [
+    "L4.IN",
+    "L3.Z"
+   ],
+   "ports": []
+  },
+  "p4_1619": {
+   "pins": [
+    "K10.Z",
+    "H2./LD",
+    "J2./LD",
+    "K4./LD",
+    "L4./LD",
+    "K5./LD",
+    "J4./LD",
+    "H5./LD",
+    "L6./LD"
+   ],
+   "ports": []
+  },
+  "p4_1630": {
+   "pins": [
+    "J4./Q",
+    "J3.A"
+   ],
+   "ports": []
+  },
+  "p4_1634": {
+   "pins": [
+    "J4.IN",
+    "J3.Z"
+   ],
+   "ports": []
+  },
+  "p4_1643": {
+   "pins": [
+    "H5.IN",
+    "G5.Z"
+   ],
+   "ports": []
+  },
+  "p4_1652": {
+   "pins": [
+    "L6.IN",
+    "L5.Z"
+   ],
+   "ports": []
+  },
+  "p4_1672": {
+   "pins": [
+    "K5.IN",
+    "K5./Q",
+    "K3.A",
+    "L5.B"
+   ],
+   "ports": []
+  },
+  "p4_1673": {
+   "pins": [
+    "G1.A",
+    "J1.B",
+    "K3.Z"
+   ],
+   "ports": []
+  },
+  "p4_1674": {
+   "pins": [
+    "L6./Q",
+    "K3.B",
+    "L5.A"
+   ],
+   "ports": []
+  },
+  "p4_1683": {
+   "pins": [
+    "H5./Q",
+    "G2.B",
+    "G5.A"
+   ],
+   "ports": []
+  },
+  "p4_1685": {
+   "pins": [
+    "G2.A",
+    "G5.B",
+    "G8.Z"
+   ],
+   "ports": []
+  },
+  "p4_1689": {
+   "pins": [
+    "L3.B",
+    "M7.Z"
+   ],
+   "ports": []
+  },
+  "p4_1693": {
+   "pins": [
+    "K1.B",
+    "G2.Z",
+    "M7.A"
+   ],
+   "ports": []
+  },
+  "p4_1712": {
+   "pins": [
+    "H2./Q",
+    "G3.A",
+    "G6.B"
+   ],
+   "ports": []
+  },
+  "p4_1714": {
+   "pins": [
+    "G3.B",
+    "G1.Z",
+    "G6.A"
+   ],
+   "ports": []
+  },
+  "p4_1718": {
+   "pins": [
+    "G8.A",
+    "G6.Z",
+    "J3.B"
+   ],
+   "ports": []
+  },
+  "p4_1725": {
+   "pins": [
+    "K4.D",
+    "K16.Z"
+   ],
+   "ports": []
+  },
+  "p4_1730": {
+   "pins": [
+    "L4.D",
+    "K12.Z"
+   ],
+   "ports": []
+  },
+  "p4_1746": {
+   "pins": [
+    "K18./Q"
+   ],
+   "ports": []
+  },
+  "p4_1748": {
+   "pins": [
+    "K16.B",
+    "K12.B",
+    "K18.Q"
+   ],
+   "ports": []
+  },
+  "p4_1752": {
+   "pins": [
+    "M20.Z",
+    "L12.A"
+   ],
+   "ports": []
+  },
+  "p4_1754": {
+   "pins": [
+    "H18./Q",
+    "J23.A"
+   ],
+   "ports": []
+  },
+  "p4_1760": {
+   "pins": [
+    "L12.Z",
+    "L13.A"
+   ],
+   "ports": []
+  },
+  "p4_1764": {
+   "pins": [
+    "L13.Z",
+    "L14.A"
+   ],
+   "ports": []
+  },
+  "p4_1766": {
+   "pins": [
+    "L14.B",
+    "L10.Z"
+   ],
+   "ports": []
+  },
+  "p4_1769": {
+   "pins": [
+    "L10.A",
+    "M4.Z"
+   ],
+   "ports": []
+  },
+  "p4_1782": {
+   "pins": [
+    "K17.D",
+    "K20.Z",
+    "M31.B"
+   ],
+   "ports": []
+  },
+  "p4_1810": {
+   "pins": [
+    "L24.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1811": {
+   "pins": [
+    "L17.Z",
+    "L24.LE"
+   ],
+   "ports": []
+  },
+  "p4_1828": {
+   "pins": [
+    "M17.A",
+    "M18.Z",
+    "G18.A",
+    "M13.A"
+   ],
+   "ports": []
+  },
+  "p4_1857": {
+   "pins": [
+    "H32.Z",
+    "K21.D"
+   ],
+   "ports": []
+  },
+  "p4_1859": {
+   "pins": [
+    "K21.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1861": {
+   "pins": [
+    "F15.Z",
+    "J31.D"
+   ],
+   "ports": []
+  },
+  "p4_1863": {
+   "pins": [
+    "J31.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1865": {
+   "pins": [
+    "L27.Z",
+    "K23.D"
+   ],
+   "ports": []
+  },
+  "p4_1867": {
+   "pins": [
+    "K23.XQ"
+   ],
+   "ports": []
+  },
+  "p4_1869": {
+   "pins": [
+    "H28.Z",
+    "J33.D"
+   ],
+   "ports": []
+  },
+  "p4_1871": {
+   "pins": [
+    "J33.XQ"
+   ],
+   "ports": []
+  },
+  "p4_536": {
+   "pins": [
+    "H21.Z",
+    "H30.LE",
+    "H29.LE",
+    "J37.LE",
+    "J36.LE"
+   ],
+   "ports": []
+  },
+  "p4_562": {
+   "pins": [
+    "J10.Z",
+    "M32.LE",
+    "M33.LE",
+    "M34.LE",
+    "M36.LE"
+   ],
+   "ports": []
+  },
+  "p4_687": {
+   "pins": [
+    "H10.LE",
+    "H12.LE",
+    "J13.LE",
+    "K11.LE",
+    "K13.LE",
+    "L16.LE",
+    "L15.Z"
+   ],
+   "ports": []
+  },
+  "p4_854": {
+   "pins": [
+    "M37.A",
+    "M24.Z"
+   ],
+   "ports": []
+  },
+  "p4_863": {
+   "pins": [
+    "M38.B",
+    "K28.B",
+    "M35.XQ"
+   ],
+   "ports": []
+  },
+  "p4_868": {
+   "pins": [
+    "M40.B",
+    "K27.B",
+    "K24.XQ"
+   ],
+   "ports": []
+  },
+  "p4_873": {
+   "pins": [
+    "M44.B",
+    "K32.B",
+    "M39.XQ"
+   ],
+   "ports": []
+  },
+  "p4_876": {
+   "pins": [
+    "M37.Z",
+    "M38.A",
+    "M40.A",
+    "M44.A",
+    "M45.A"
+   ],
+   "ports": []
+  },
+  "p4_878": {
+   "pins": [
+    "M45.B",
+    "K29.B",
+    "K26.XQ"
+   ],
+   "ports": []
+  },
+  "p4_883": {
+   "pins": [
+    "H27.Z",
+    "H26.C"
+   ],
+   "ports": []
+  },
+  "p4_884": {
+   "pins": [
+    "H26.A",
+    "H24.Z"
+   ],
+   "ports": []
+  },
+  "p4_885": {
+   "pins": [
+    "H26.B",
+    "H25.Z"
+   ],
+   "ports": []
+  },
+  "p4_887": {
+   "pins": [
+    "H26.Z",
+    "G37.A"
+   ],
+   "ports": []
+  },
+  "p4_891": {
+   "pins": [
+    "G37.Z",
+    "L26.A"
+   ],
+   "ports": []
+  },
+  "p4_911": {
+   "pins": [
+    "H15.A",
+    "H14.Z"
+   ],
+   "ports": []
+  },
+  "p4_917": {
+   "pins": [
+    "L31.Z",
+    "L32.C"
+   ],
+   "ports": []
+  },
+  "p4_918": {
+   "pins": [
+    "L32.A",
+    "L29.Z"
+   ],
+   "ports": []
+  },
+  "p4_919": {
+   "pins": [
+    "L32.B",
+    "L30.Z"
+   ],
+   "ports": []
+  },
+  "p4_921": {
+   "pins": [
+    "L32.Z",
+    "G47.A"
+   ],
+   "ports": []
+  },
+  "p4_925": {
+   "pins": [
+    "G47.Z",
+    "G43.A"
+   ],
+   "ports": []
+  },
+  "p4_940": {
+   "pins": [
+    "L11.A",
+    "L15.A",
+    "L18.Z"
+   ],
+   "ports": []
+  },
+  "p5_125": {
+   "pins": [
+    "B28.S",
+    "B26.S",
+    "B31.S",
+    "D16.S",
+    "C28B.S",
+    "C27.S",
+    "F23.Z"
+   ],
+   "ports": []
+  },
+  "p5_255": {
+   "pins": [
+    "K2.Z",
+    "A8.A",
+    "A12.A",
+    "C8.A",
+    "D2.A",
+    "E2.A",
+    "D5.A",
+    "B15.A",
+    "G10.A"
+   ],
+   "ports": []
+  },
+  "p5_269": {
+   "pins": [
+    "G23.Z",
+    "A8.B",
+    "A12.B",
+    "C8.B",
+    "D2.B",
+    "E2.B",
+    "D5.B",
+    "B15.B",
+    "G10.B"
+   ],
+   "ports": []
+  },
+  "p5_329": {
+   "pins": [
+    "M46.A",
+    "G26.Z"
+   ],
+   "ports": []
+  },
+  "p5_333": {
+   "pins": [
+    "C28.A",
+    "F8.Z"
+   ],
+   "ports": []
+  },
+  "p5_337": {
+   "pins": [
+    "L2.A",
+    "G13.Z"
+   ],
+   "ports": []
+  },
+  "p5_345": {
+   "pins": [
+    "B36.A",
+    "D10.Z"
+   ],
+   "ports": []
+  },
+  "p5_357": {
+   "pins": [
+    "M41.A",
+    "G19.Z"
+   ],
+   "ports": []
+  },
+  "p5_434": {
+   "pins": [
+    "G9.Z",
+    "G10.D0"
+   ],
+   "ports": []
+  },
+  "p5_441": {
+   "pins": [
+    "G14.Z",
+    "G10.D2"
+   ],
+   "ports": []
+  },
+  "p5_478": {
+   "pins": [
+    "A32.B",
+    "A38.Z"
+   ],
+   "ports": []
+  },
+  "p5_483": {
+   "pins": [
+    "A34.B",
+    "A40.Z"
+   ],
+   "ports": []
+  },
+  "p5_504": {
+   "pins": [
+    "A27.B",
+    "A25.Z"
+   ],
+   "ports": []
+  },
+  "p5_509": {
+   "pins": [
+    "A24.B",
+    "A26.Z"
+   ],
+   "ports": []
+  },
+  "p5_522": {
+   "pins": [
+    "A29.B",
+    "E32.Z"
+   ],
+   "ports": []
+  },
+  "p5_524": {
+   "pins": [
+    "A29.Z",
+    "A30.A"
+   ],
+   "ports": []
+  },
+  "p5_539": {
+   "pins": [
+    "E35.B",
+    "E37.Z"
+   ],
+   "ports": []
+  },
+  "p5_541": {
+   "pins": [
+    "E35.Z",
+    "A33.A"
+   ],
+   "ports": []
+  },
+  "p5_545": {
+   "pins": [
+    "A24.Z",
+    "A20.A"
+   ],
+   "ports": []
+  },
+  "p5_549": {
+   "pins": [
+    "A27.Z",
+    "A9.A"
+   ],
+   "ports": []
+  },
+  "p5_553": {
+   "pins": [
+    "A34.Z",
+    "E6.A"
+   ],
+   "ports": []
+  },
+  "p5_557": {
+   "pins": [
+    "A32.Z",
+    "A23.A"
+   ],
+   "ports": []
+  },
+  "p5_564": {
+   "pins": [
+    "A32.A",
+    "B28.Z"
+   ],
+   "ports": []
+  },
+  "p5_573": {
+   "pins": [
+    "A27.A",
+    "B26.Z"
+   ],
+   "ports": []
+  },
+  "p5_582": {
+   "pins": [
+    "A34.A",
+    "B31.Z"
+   ],
+   "ports": []
+  },
+  "p5_591": {
+   "pins": [
+    "A29.A",
+    "D16.Z"
+   ],
+   "ports": []
+  },
+  "p5_600": {
+   "pins": [
+    "E35.A",
+    "C28B.Z"
+   ],
+   "ports": []
+  },
+  "p5_609": {
+   "pins": [
+    "A24.A",
+    "C27.Z"
+   ],
+   "ports": []
+  },
+  "p5_618": {
+   "pins": [
+    "K2.A",
+    "K6.Z"
+   ],
+   "ports": []
+  },
+  "p5_654": {
+   "pins": [
+    "A8./Z"
+   ],
+   "ports": []
+  },
+  "p5_664": {
+   "pins": [
+    "A12./Z"
+   ],
+   "ports": []
+  },
+  "p5_683": {
+   "pins": [
+    "F7./Z"
+   ],
+   "ports": []
+  },
+  "p5_697": {
+   "pins": [
+    "H8./Z"
+   ],
+   "ports": []
+  },
+  "p5_706": {
+   "pins": [
+    "D7./Z"
+   ],
+   "ports": []
+  },
+  "p5_715": {
+   "pins": [
+    "B12./Z"
+   ],
+   "ports": []
+  },
+  "p5_724": {
+   "pins": [
+    "C11./Z"
+   ],
+   "ports": []
+  },
+  "p5_733": {
+   "pins": [
+    "K9./Z"
+   ],
+   "ports": []
+  },
+  "p5_737": {
+   "pins": [
+    "G22.Z",
+    "F7.B",
+    "H8.B",
+    "D7.B",
+    "B12.B",
+    "C11.B",
+    "K9.B",
+    "D9.B",
+    "F14.B"
+   ],
+   "ports": []
+  },
+  "p5_742": {
+   "pins": [
+    "D9./Z"
+   ],
+   "ports": []
+  },
+  "p5_751": {
+   "pins": [
+    "F14./Z"
+   ],
+   "ports": []
+  },
+  "p5_760": {
+   "pins": [
+    "C8./Z"
+   ],
+   "ports": []
+  },
+  "p5_769": {
+   "pins": [
+    "D2./Z"
+   ],
+   "ports": []
+  },
+  "p5_778": {
+   "pins": [
+    "E2./Z"
+   ],
+   "ports": []
+  },
+  "p5_787": {
+   "pins": [
+    "D5./Z"
+   ],
+   "ports": []
+  },
+  "p5_796": {
+   "pins": [
+    "B15./Z"
+   ],
+   "ports": []
+  },
+  "p5_805": {
+   "pins": [
+    "G10./Z"
+   ],
+   "ports": []
+  },
+  "p5_811": {
+   "pins": [
+    "C31.A",
+    "C12.Z"
+   ],
+   "ports": []
+  },
+  "p5_818": {
+   "pins": [
+    "B30.A",
+    "B13.Z"
+   ],
+   "ports": []
+  },
+  "p5_825": {
+   "pins": [
+    "B34.A",
+    "D8.Z"
+   ],
+   "ports": []
+  },
+  "p5_845": {
+   "pins": [
+    "G20.Z",
+    "C12.S",
+    "B13.S",
+    "D8.S",
+    "D10.S",
+    "F8.S",
+    "G13.S",
+    "G19.S",
+    "G26.S"
+   ],
+   "ports": []
+  }
+ }
+}
