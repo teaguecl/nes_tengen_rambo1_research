@@ -12,11 +12,11 @@ FROM ubuntu:24.04
 ARG PICO_SDK_VERSION=2.3.1
 ENV DEBIAN_FRONTEND=noninteractive
 
-# cc65 2.19 (the version the README's MD5 sums were made with), Python, make, sigrok, and the ARM bare-metal toolchain for the Pico SDK.
+# cc65 2.19 (the version the README's MD5 sums were made with), Python, make, sigrok, Icarus Verilog (the die netlist checks), and the ARM bare-metal toolchain for the Pico SDK.
 RUN apt-get update && apt-get install -y --no-install-recommends \
         build-essential make cmake ninja-build git ca-certificates \
         cc65=2.19-1 python3 python3-venv python3-pip \
-        sigrok-cli \
+        sigrok-cli iverilog \
         gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib \
         xxd \
     && rm -rf /var/lib/apt/lists/*

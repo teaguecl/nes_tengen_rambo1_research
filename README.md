@@ -10,10 +10,11 @@ Every claim in the documents carries an evidence marker.
 
 | If you want to | Read |
 |---|---|
-| Check a claim | [`docs/findings.md`](docs/findings.md): F-001 to F-090, each with the experiment behind it. This is the heart of the research and everything else is derived from it. |
+| Check a claim | [`docs/findings.md`](docs/findings.md): F-001 to F-100, each with the experiment behind it. This is the heart of the research and everything else is derived from it. |
 | Write or fix a mapper 64 emulator | [`docs/emulator_guide.md`](docs/emulator_guide.md). Section 4A is for people who already have an MMC3. For hardware-verified test ROMs, see [`rom/README.md`](rom/README.md) |
 | Pins, timing figures and an HDL starting point | [`docs/fpga_notes.md`](docs/fpga_notes.md) |
 | Understand how it works | [`docs/functional_description.md`](docs/functional_description.md) |
+| See what the die schematic says, and how it compares with the measurements | [`docs/die_schematics.md`](docs/die_schematics.md), [`docs/inferred_rules.md`](docs/inferred_rules.md), [`hdl/README.md`](hdl/README.md) |
 | Rebuild it in an FPGA or design a cartridge | [`docs/fpga_notes.md`](docs/fpga_notes.md), [`docs/timing_measurements.md`](docs/timing_measurements.md) |
 | See what differs from NESdev Wiki | [`docs/nesdev_verification.md`](docs/nesdev_verification.md) |
 
@@ -23,6 +24,7 @@ Every claim in the documents carries an evidence marker.
 |---|---|
 | `docs/` | The documents above, pin maps (`j2_*.csv`), the cart netlist, the logic-analyser guide, the RP2350 adapter plan and bring-up notes |
 | `reference/` | `rambo1.py`, a small executable model of the chip (about 200 lines, every rule commented with its finding number), and its unit tests (`test_rambo1.py`) |
+| `hdl/`, `tools/netlist/` | **Verilog model of the chip's die schematic** (490 cells, 741 nets), checked against the reference model. |
 | `rom/` | Six test ROMs (G1 to G6, 65 tests) in ca65 assembly. They print PASS or FAIL and run on a real NES. `rom/tools/hwsim.py` runs them on a software model of the chip, and `rom/tools/run_checks.sh` runs everything |
 | `firmware/rambo_jig/` | Arduino Mega 2560 firmware for the first jig |
 | `firmware/rp2350_jig/` | RP2350 adapter firmware (PIO engine) and the host tools for experiments E2 to E10 |
@@ -40,6 +42,13 @@ Every claim in the documents carries an evidence marker.
 - CHR bank registers and `$A000` are transparent during the window. R6, R7 and RF are not (F-089).
 - The IRQ enable flag is tested at the M2 fall (F-071, F-072, F-074, F-090).
 - An A12 to CPU mode switch while the filter is not full expires 4 cycles early (F-087). Test ROM G4 test 13 confirms it on the console.
+
+## The Verilog model of the die
+
+`hdl/rambo1_die.v` is a gate-level Verilog netlist of the whole chip, including its integrated CIC. It runs under Icarus Verilog.
+
+- **What it is for:** an independent check of the measured model. `tools/netlist/regress.py` runs the netlist and `reference/rambo1.py` side by side on random bus traffic, and `rom/tools/run_checks.sh` replays the traffic of all six test ROMs through it, cycle by cycle (zero mismatches). It predicted three things the jig had not tested (the latch re-read 3 cycles after an expiry, F-091; latch 0 giving one expiry, F-093; the power-on `$8000` value, F-096), and all three were then measured.
+- **Use it:** `python3 -I tools/netlist/regress.py` (needs `iverilog`). The testbench and its options are in [`hdl/README.md`](hdl/README.md). The pin 19 CIC test byte is not reproduced: the netlist gives `$05` against `$0B` on the chip, because the CIC's RAM and ROM contents are not in the drawing.
 
 ## The hardware
 
@@ -63,7 +72,7 @@ Every claim in the documents carries an evidence marker.
 ## Building and running
 
 All commands run in a Docker container through `./drun.sh`.
-The first call builds the image: cc65 2.19, Python 3, sigrok-cli, SKiDL, CMake, the Pico SDK 2.3.1 and the Arm toolchain.
+The first call builds the image: cc65 2.19, Python 3, sigrok-cli, Icarus Verilog, SKiDL, CMake, the Pico SDK 2.3.1 and the Arm toolchain.
 
 `./drun.sh --device /dev/ttyACM0 ...` passes the RP2350 adapter's serial port through.
 
@@ -91,6 +100,7 @@ The ready-made images are in `rom/build/` (the six `g*.nes` files).
 
 builds the ROMs and runs them on the software models of the chip (the hardware model and the reference model).
 - **Reference model:** `./drun.sh python3 -I reference/test_rambo1.py`.
+- **Netlist check:** `python3 -I tools/netlist/regress.py` (needs Icarus Verilog, `iverilog`, which the container image installs; run it as `./drun.sh python3 -I tools/netlist/regress.py`).
 - **RP2350 firmware:** `./drun.sh "cmake -S firmware/rp2350_jig -B firmware/rp2350_jig/build -G Ninja && cmake --build firmware/rp2350_jig/build"` gives `firmware/rp2350_jig/build/rp2350_jig.uf2`. (The container uses Ubuntu's Arm toolchain, so the bytes differ from the author's build.)
 - **Netlist generator:** `./drun.sh "cd hardware/generators && python3 rambo1_cart.py"` (SKiDL warns about missing KiCad libraries).
 - **Mega firmware:** open `firmware/rambo_jig/rambo_jig.ino` in the Arduino IDE.
