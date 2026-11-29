@@ -7,6 +7,7 @@
 // CPU data bus D0-D7: PORTA, bit n = Dn (D22-D29).
 #define DATA_PORT   PORTA
 #define DATA_DDR    DDRA
+#define DATA_PIN    PINA
 
 // Control/address bits on PORTC (D30-D37). Bit order is routing order, not signal order.
 #define CTRL_PORT   PORTC

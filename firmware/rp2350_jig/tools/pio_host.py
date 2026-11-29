@@ -134,12 +134,13 @@ def data_bits(v, prefix="D"):
 # bus holds the stale value (the previous bus byte) until the CPU's byte arrives about 100 ns into the window.
 CYCLE_NS = 559.0
 def write_cycle(w, t0, addr, data, stale=0xE0, t_data=100.0, t_rw_fall=-125.0, t_rom_fall=28.0, t_m2_high=363.0, t_rom_rise_after_m2f=13.0, t_rw_rise_after_m2f=83.0,
-                t_data_hold_after_m2f=170.0, next_data=0xFF, tail=True):
+                t_data_hold_after_m2f=170.0, next_data=0xFF, tail=True, m2_pre=0):
     """One CPU write cycle at address `addr` ($8000 and up) with the byte `data`. Times are relative to the M2 rise t0; every one is a parameter.
     t_data = when the CPU's byte replaces the stale one, relative to the /ROMSEL fall. tail=False leaves R/W, the address and the data as they are after the
-    cycle (for a write cycle that follows immediately: consecutive stores keep R/W low)."""
+    cycle (for a write cycle that follows immediately: consecutive stores keep R/W low). m2_pre: M2 level set t_rw_fall before the rise. The default 0 makes M2 FALL there when the
+    line was high (the first cycle after power-on, where M2 idles high): one extra M2 fall that the A12 filter counts. Pass 1 to avoid it."""
     a = {"A0": addr & 1, "A13": (addr >> 13) & 1, "A14": (addr >> 14) & 1}
-    w.at(t0 + t_rw_fall, RW=0, M2=0, ROMSEL=1, **a, **data_bits(stale))
+    w.at(t0 + t_rw_fall, RW=0, M2=m2_pre, ROMSEL=1, **a, **data_bits(stale))    # m2_pre = 1 keeps M2 high from the idle level (no M2 fall before the rise: F-085 note)
     w.at(t0, M2=1)
     w.at(t0 + t_rom_fall, ROMSEL=0)
     w.at(t0 + t_rom_fall + t_data, **data_bits(data))

@@ -33,6 +33,7 @@ def chunk_pulse(first, npulse, lead=20):
 
 def one_start(j, a):
     j.cmd("oe off"); j.cmd("cold %d" % a.off, 1, 20.0 + a.off / 1000.0); j.cmd("oe on"); j.cmd("idle")
+    if getattr(a, 'delay', 0): time.sleep(a.delay)          # F-097: time between power-on and the first bus cycle (default 0, as in F-088)
     done = 0; first = True; result = None; falls = 0
     while result is None and done < (a.cycles if a.mode == 'idle' else a.pulses):
         if a.mode == 'idle': n = min(560, a.cycles - done); w, t, ps = chunk_idle(first, n)
@@ -54,7 +55,7 @@ def one_start(j, a):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--mode', required=True, choices=['idle', 'pulse']); ap.add_argument('--off', type=int, default=500)
-    ap.add_argument('--repeat', type=int, default=1); ap.add_argument('--cycles', type=int, default=4000); ap.add_argument('--pulses', type=int, default=300); ap.add_argument('--gap', type=int, default=17); ap.add_argument('--a12high', action='store_true'); a = ap.parse_args()
+    ap.add_argument('--repeat', type=int, default=1); ap.add_argument('--delay', type=float, default=0.0); ap.add_argument('--cycles', type=int, default=4000); ap.add_argument('--pulses', type=int, default=300); ap.add_argument('--gap', type=int, default=17); ap.add_argument('--a12high', action='store_true'); a = ap.parse_args()
     global GAP, A12HIGH; GAP = a.gap; A12HIGH = a.a12high
     j = H.Jig()
     for r in range(a.repeat):

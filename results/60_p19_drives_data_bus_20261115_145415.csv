@@ -1,0 +1,32 @@
+# script=experiments/60_p19_drives_data_bus.txt
+# date=2026-11-15T14:54:18.029583
+# power=warm
+# note=exp 60: does pin 19 high make the chip drive D0-D7? Mega with dz firmware, flying lead D2-1k-SW1 pin 3, SW1C OFF
+# firmware=''
+t_s,step,command,reply,result,PRG_A13,PRG_A14,PRG_A15,PRG_A16,PRG_A17,PRG_CE_N,CHR_A10,CHR_A11,CHR_A12,CHR_A13,CHR_A14,CHR_A15,CHR_A16,CHR_A17,CIRAM_A10,IRQ_N
+0.156,1,p19 0,"ok,p19,L,net=0",ok,,,,,,,,,,,,,,,,
+0.156,2,mark p19=0 idle bus,p19=0 idle bus,mark,,,,,,,,,,,,,,,,
+0.312,3,dz,"ok,dz,FF,P19=L",ok,,,,,,,,,,,,,,,,
+0.468,4,dz,"ok,dz,FF,P19=L",ok,,,,,,,,,,,,,,,,
+0.623,5,m 4,"ok,m,4",ok,,,,,,,,,,,,,,,,
+0.779,6,dz,"ok,dz,FF,P19=L",ok,,,,,,,,,,,,,,,,
+0.779,7,mark p19=1 idle bus,p19=1 idle bus,mark,,,,,,,,,,,,,,,,
+0.934,8,p19 1,"ok,p19,H,net=1",ok,,,,,,,,,,,,,,,,
+1.090,9,dz,"ok,dz,0B,P19=H",ok,,,,,,,,,,,,,,,,
+1.246,10,dz,"ok,dz,0B,P19=H",ok,,,,,,,,,,,,,,,,
+1.401,11,m 4,"ok,m,4",ok,,,,,,,,,,,,,,,,
+1.557,12,dz,"ok,dz,0B,P19=H",ok,,,,,,,,,,,,,,,,
+1.557,13,mark p19=1 after a CPU read of PRG space,p19=1 after a CPU read of PRG space,mark,,,,,,,,,,,,,,,,
+1.729,14,rd 8000,"ok,rd,8000 | out,001F,0000000000011111,PRG_A13=1,PRG_A14=1,PRG_A15=1,PRG_A16=1,PRG_A17=1,PRG_CE_N=0,CHR_A10=0,CHR_A11=0,CHR_A12=0,CHR_A13=0,CHR_A14=0,CHR_A15=0,CHR_A16=0,CHR_A17=0,CIRAM_A10=0,IRQ_N=0",ok,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+1.885,15,dz,"ok,dz,0B,P19=H",ok,,,,,,,,,,,,,,,,
+2.057,16,rd E000,"ok,rd,E000 | out,001F,0000000000011111,PRG_A13=1,PRG_A14=1,PRG_A15=1,PRG_A16=1,PRG_A17=1,PRG_CE_N=0,CHR_A10=0,CHR_A11=0,CHR_A12=0,CHR_A13=0,CHR_A14=0,CHR_A15=0,CHR_A16=0,CHR_A17=0,CIRAM_A10=0,IRQ_N=0",ok,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+2.212,17,dz,"ok,dz,0B,P19=H",ok,,,,,,,,,,,,,,,,
+2.212,18,mark p19=1 with PPU A12 high and low,p19=1 with PPU A12 high and low,mark,,,,,,,,,,,,,,,,
+2.368,19,a12 1,"ok,a12",ok,,,,,,,,,,,,,,,,
+2.524,20,dz,"ok,dz,0B,P19=H",ok,,,,,,,,,,,,,,,,
+2.679,21,a12 0,"ok,a12",ok,,,,,,,,,,,,,,,,
+2.835,22,dz,"ok,dz,0B,P19=H",ok,,,,,,,,,,,,,,,,
+2.835,23,mark p19=0 again (does it release?),p19=0 again (does it release?),mark,,,,,,,,,,,,,,,,
+2.991,24,p19 0,"ok,p19,L,net=0",ok,,,,,,,,,,,,,,,,
+3.146,25,dz,"ok,dz,FF,P19=L",ok,,,,,,,,,,,,,,,,
+3.302,26,dz,"ok,dz,FF,P19=L",ok,,,,,,,,,,,,,,,,

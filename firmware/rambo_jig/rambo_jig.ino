@@ -215,6 +215,7 @@ static void printHelp() {
     "a12 V         set PPU A12 level (0/1)\n"
     "ppu V10 V11   set PPU A10, A11 levels\n"
     "p19 [0|1|z]   RAMBO pin 19 via D2 + 1k: drive low/high or release; prints state and net level\n"
+    "dz            release D0-D7 for ~10 us, print what the bus reads (the cart's 1k pull-ups give FF if the chip does not drive), restore\n"
     "d             dump bus state and outputs\n"
     "c             clear /IRQ falling-edge counter\n"
     "?             this help"));
@@ -345,6 +346,14 @@ static void runCommand(char *line) {
     }
     Serial.print(F("ok,p19,")); Serial.print(pin19State());
     Serial.print(F(",net=")); Serial.println((P19_PIN & P19_MASK) ? 1 : 0);
+  } else if (!strcmp(cmd, "dz")) {
+    // Sample the data bus with the Mega's drivers off, to see whether the RAMBO itself drives D0-D7 (docs/die_schematics.md, H-1).
+    uint8_t sp = DATA_PORT, sd = DATA_DDR;
+    DATA_PORT = 0x00; DATA_DDR = 0x00;      // inputs, no Mega pull-ups
+    delayMicroseconds(10);
+    uint8_t v = DATA_PIN;
+    DATA_PORT = sp; DATA_DDR = sd;
+    Serial.print(F("ok,dz,")); printHex(v, 2); Serial.print(F(",P19=")); Serial.println(pin19State());
   } else if (!strcmp(cmd, "d")) {
     printState();
   } else if (!strcmp(cmd, "c")) {

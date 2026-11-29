@@ -1,0 +1,31 @@
+# Experiment 60 (proposed, not yet run): does RAMBO pin 19 high make the chip DRIVE D0-D7?
+# Hypothesis H-1 (docs/die_schematics.md): pin 19 enables the CIC test outputs on the CPU data pins (die schematic p.1 "Test outputs",
+# p.4 PIN_CPU_D_OE). If so, with pin 19 high the released bus reads a constant (expected 0B, the value F-046 stores) and with
+# pin 19 low it reads FF (cart pull-ups, R8). Needs firmware with the `dz` command (reads PINA with the Mega's drivers released).
+# Safe: no register is written; pin 19 is returned low at the end. Run after a warm start, SW1C OFF, flying lead fitted.
+p19 0
+mark p19=0 idle bus
+dz
+dz
+m 4
+dz
+mark p19=1 idle bus
+p19 1
+dz
+dz
+m 4
+dz
+mark p19=1 after a CPU read of PRG space
+rd 8000
+dz
+rd E000
+dz
+mark p19=1 with PPU A12 high and low
+a12 1
+dz
+a12 0
+dz
+mark p19=0 again (does it release?)
+p19 0
+dz
+dz

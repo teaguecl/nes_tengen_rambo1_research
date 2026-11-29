@@ -1,0 +1,50 @@
+# Experiment 66 (MANUAL, Mega jig, not run): hypothesis H-PO of docs/die_schematics.md section 12 - the chip's clocked registers capture the data bus when the supply rises.
+# Procedure (the cart is powered from the Mega, so a power cycle is a USB unplug):
+#   control : unplug USB for 20 s or more, plug in, run this script.            expected: PRG 1F in all windows, CHR 0 (1 KB mode), /IRQ asserted until $E000, first /IRQ fall at about M2 fall 1018
+#   test    : unplug USB 20 s or more. Fit a jumper wire from J2 pin 3 (D0) to J2 pin 2 (GND) on the ribbon/adapter side, plug in USB, wait 3 s, REMOVE the jumper
+#             (the Mega drives D0 high after about 1.5 s, which would fight the jumper at 20 mA), then run this script.
+#             prediction (die netlist, hdl/ + tools/netlist/poweron.py): PRG bank 1E at $8000, $A000, $C000 (bit 0 of the captured byte is 0), $E000 still 1F;
+#             the counter does not free-run in CPU mode (D0 = 0 selects A12 mode): NO /IRQ fall in the 1400 idle cycles below. A jumper on D5 (J2 pin 8) instead: CHR A10 follows PPU A10 in the A12 = 1 window.
+# Provenance: the prediction is [S][U]. RESULT 2026-11-15 (F-095): control and test identical, prediction not confirmed; jumper effect not verified at the chip pin.
+mark poweron outputs before any write
+r
+rd 8000
+rd A000
+rd C000
+rd E000
+ppu 1 0
+a12 1
+r
+a12 0
+ppu 0 0
+mark release /IRQ, enable, watch 1400 idle cycles (first fall at about 1018 in the control)
+w E000 00
+w E001 00
+m 100
+r
+m 100
+r
+m 100
+r
+m 100
+r
+m 100
+r
+m 100
+r
+m 100
+r
+m 100
+r
+m 100
+r
+m 100
+r
+m 100
+r
+m 100
+r
+m 100
+r
+m 100
+r

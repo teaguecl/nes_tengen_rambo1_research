@@ -11,7 +11,7 @@
 #include "engine.h"
 #include "pico/stdio_usb.h"
 
-#define FW_VERSION "0.4 (M2: PIO engine: load/run/dump)"
+#define FW_VERSION "0.5 (coldlow: power on with every stimulus line low)"
 
 static bool power_on = false, oe_on = false;
 static uint32_t stim_word = STIM_IDLE;       // what the 17 stimulus pins are currently driven to (bit 0 = D0 = GPIO26)
@@ -101,6 +101,26 @@ static void cold_start(unsigned off_ms) {
     set_power(true);
 }
 
+// Power-on with every stimulus line driven LOW (experiment 66 / F-095, hypothesis H-PO: do the clocked registers capture the data bus when the supply rises?).
+// Driving the lines LOW into the unpowered cart is the same thing discharge() does, so it is safe (driving them HIGH before power would back-power the chip through its
+// clamp diodes, which is why no pattern with high bits is offered). With M2, R/W and /ROMSEL low there is no write window (M2 = 0). After hold_ms the lines are raised in an
+// order that never makes a write window: R/W and /ROMSEL first (M2 still low), then the rest, M2 last; then the drivers are left ON at the idle pattern (like the PPU/idle state of `idle`).
+static void cold_start_low(unsigned off_ms, unsigned hold_ms) {
+    set_power(false);
+    discharge(300);                              // rail discharged; drivers off, lines idle
+    sleep_ms(off_ms);
+    stim_set(0);                                 // every stimulus line low (drivers still off)
+    set_oe(true);                                // drivers on, cart unpowered, all lines low: the discharge condition
+    sleep_ms(2);
+    set_power(true);                             // the supply rises with D0-D7 and every control line low
+    sleep_ms(hold_ms);
+    uint32_t w = stim_word | (1u << S_RW) | (1u << S_ROMSEL);       // no write window: M2 is still low
+    stim_set(w); sleep_us(10);
+    w = STIM_IDLE & ~(1u << S_M2);                                  // everything but M2 high
+    stim_set(w); sleep_us(10);
+    stim_set(STIM_IDLE);                                            // M2 last: R/W and /ROMSEL are already high, so this is an idle cycle edge
+}
+
 // Binary transfers (the stimulus in, the capture out): raw little-endian 32-bit words over the USB serial port.
 static bool read_exact(void *dst, unsigned n) {
     uint8_t *p = (uint8_t *)dst;
@@ -125,6 +145,7 @@ static void cmd_help(void) {
            "  ppu <a12> <a11> <a10>  set the three PPU address lines (0/1)\n"
            "  out                 one line: CHR A17..A10, PRG A17..A13, /CE, CIRAM, /IRQ\n"
            "  discharge [ms]      cart power must be off: drive all stimulus low (drivers on) to discharge the cart's supply rail (default 300 ms)\n"
+           "  coldlow [off_ms] [hold_ms]  cold start with EVERY stimulus line (D0-D7 included) driven low as the supply rises; leaves power ON and drivers ON at idle\n"
            "  cold [ms]           a real cold start: power off, discharge, wait [ms] (default 1000), power on (drivers stay off)\n"
            "  load <n>            then n raw 32-bit words (little endian): the stimulus (bit0 = D0 .. bit16 = PPU A12); first and last word must be 0x1FFFF (idle)\n"
            "  run <ncap> [div]    run the stimulus and capture ncap words from the same cycle (div = PIO clock divider, 1 = 150 MHz; default 1)\n"
@@ -185,6 +206,11 @@ static void handle(char *line) {
     }
     else if (!strcmp(argv[0], "cold")) {
         unsigned ms = argc > 1 ? (unsigned)atoi(argv[1]) : 1000; cold_start(ms); printf("cold start done (off %u ms); power ON, drivers off\n", ms);
+    }
+    else if (!strcmp(argv[0], "coldlow")) {
+        unsigned off = argc > 1 ? (unsigned)atoi(argv[1]) : 500, hold = argc > 2 ? (unsigned)atoi(argv[2]) : 200;
+        cold_start_low(off, hold);
+        printf("cold start with every line low (off %u ms, held %u ms); power ON, drivers ON, idle\n", off, hold);
     }
     else if (!strcmp(argv[0], "load") && argc == 2) {
         unsigned n = (unsigned)strtoul(argv[1], 0, 0);

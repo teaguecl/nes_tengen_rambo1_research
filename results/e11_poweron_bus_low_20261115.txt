@@ -1,0 +1,18 @@
+start 1, variant low (off 500 ms):
+  /IRQ before any write: 0 (0 = asserted)
+  PRG A17..A13 at the windows: {'8000': '$1F', 'A000': '$1F', 'C000': '$1F', 'E000': '$1F'}
+  CHR A17..A10: {'A12=0 A10=0': '00000000', 'A12=0 A10=1': '00000000', 'A12=1 A10=0': '00000000', 'A12=1 A10=1': '00000000'}
+  CIRAM A10: {'A12=0 A10=0': 0, 'A12=0 A10=1': 1, 'A12=1 A10=0': 0, 'A12=1 A10=1': 1}
+  first /IRQ fall: M2 fall number 1018 (the $E000 write is number 1)
+start 2, variant low (off 500 ms):
+  /IRQ before any write: 0 (0 = asserted)
+  PRG A17..A13 at the windows: {'8000': '$1F', 'A000': '$1F', 'C000': '$1F', 'E000': '$1F'}
+  CHR A17..A10: {'A12=0 A10=0': '00000000', 'A12=0 A10=1': '00000000', 'A12=1 A10=0': '00000000', 'A12=1 A10=1': '00000000'}
+  CIRAM A10: {'A12=0 A10=0': 0, 'A12=0 A10=1': 1, 'A12=1 A10=0': 0, 'A12=1 A10=1': 1}
+  first /IRQ fall: M2 fall number 1018 (the $E000 write is number 1)
+start 3, variant low (off 500 ms):
+  /IRQ before any write: 0 (0 = asserted)
+  PRG A17..A13 at the windows: {'8000': '$1F', 'A000': '$1F', 'C000': '$1F', 'E000': '$1F'}
+  CHR A17..A10: {'A12=0 A10=0': '00000000', 'A12=0 A10=1': '00000000', 'A12=1 A10=0': '00000000', 'A12=1 A10=1': '00000000'}
+  CIRAM A10: {'A12=0 A10=0': 0, 'A12=0 A10=1': 1, 'A12=1 A10=0': 0, 'A12=1 A10=1': 1}
+  first /IRQ fall: M2 fall number 1018 (the $E000 write is number 1)
